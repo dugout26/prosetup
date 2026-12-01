@@ -3,7 +3,7 @@
  "lol": {
   "season": "2027",
   "checked": "2026-12-01",
-  "checked_at": "2026-12-01 13:45",
+  "checked_at": "2026-12-01 21:00",
   "fa_open": "2026-11-17",
   "fa_open_time": "09:00",
   "stay": [
@@ -292,12 +292,6 @@
     "status": "계약 종료 오피셜(2026-11-17) · FA"
    },
    {
-    "nickname": "Scout",
-    "team": "NS",
-    "source": "https://www.inven.co.kr/webzine/news/?news=323477",
-    "status": "계약 종료 오피셜(2026-11-17) · FA"
-   },
-   {
     "nickname": "Diable",
     "team": "NS",
     "source": "https://www.inven.co.kr/webzine/news/?news=323477",
@@ -350,12 +344,6 @@
     "team": "BNK",
     "source": "https://www.inven.co.kr/webzine/news/?news=323446",
     "status": "계약 종료 오피셜(2026-11-17) · FA"
-   },
-   {
-    "nickname": "Duro",
-    "team": "GEN",
-    "source": "https://esport.vision/lol/news/geng-2027-lck-roster-complete-siwoo-sharvel-cloud-join-duro-leaves",
-    "status": "GEN 결별 오피셜(2026-11-24) · FA · KRX 합류 보도(구단 발표 전)"
    }
   ],
   "official": [
@@ -1109,6 +1097,61 @@
     "detail": "한화생명 공식 채널 발표(11/28) · 서포터 · 1군 5인 완성(기인·캐니언·제카·구마유시·커리어) · 계약기간 미공개 · OSEN",
     "source": "https://www.osen.co.kr/article/G1112916516",
     "role": "support"
+   },
+   {
+    "date": "2026-12-01",
+    "nickname": "Haetae",
+    "name_kr": "심수현",
+    "type": "영입",
+    "from": "T1 (2군)",
+    "to": "KRX",
+    "detail": "키움 DRX 2027 선수단 합류 확정(해태·루시드·스카웃·바이퍼·듀로 5인)",
+    "source": "https://www.inven.co.kr/webzine/news/?news=323654&site=lol",
+    "role": "top"
+   },
+   {
+    "date": "2026-12-01",
+    "nickname": "Lucid",
+    "name_kr": "최용혁",
+    "type": "이적",
+    "from": "DK",
+    "to": "KRX",
+    "detail": "키움 DRX 2027 선수단 합류 확정(해태·루시드·스카웃·바이퍼·듀로 5인)",
+    "source": "https://www.inven.co.kr/webzine/news/?news=323654&site=lol",
+    "role": "jungle"
+   },
+   {
+    "date": "2026-12-01",
+    "nickname": "Scout",
+    "name_kr": "이예찬",
+    "type": "영입",
+    "from": "FA (前 NS)",
+    "to": "KRX",
+    "detail": "키움 DRX 2027 선수단 합류 확정(해태·루시드·스카웃·바이퍼·듀로 5인)",
+    "source": "https://www.strafe.com/news/read/viper-and-scout-reportedly-set-to-join-drx-for-the-2027-lck-season/",
+    "role": "mid"
+   },
+   {
+    "date": "2026-12-01",
+    "nickname": "Viper",
+    "name_kr": "박도현",
+    "type": "영입",
+    "from": "BLG (LPL)",
+    "to": "KRX",
+    "detail": "키움 DRX 2027 선수단 합류 확정(해태·루시드·스카웃·바이퍼·듀로 5인)",
+    "source": "https://www.strafe.com/news/read/viper-and-scout-reportedly-set-to-join-drx-for-the-2027-lck-season/",
+    "role": "adc"
+   },
+   {
+    "date": "2026-12-01",
+    "nickname": "Duro",
+    "name_kr": "주민규",
+    "type": "영입",
+    "from": "FA (前 GEN)",
+    "to": "KRX",
+    "detail": "키움 DRX 2027 선수단 합류 확정(해태·루시드·스카웃·바이퍼·듀로 5인)",
+    "source": "https://www.inven.co.kr/webzine/news/?news=323654&site=lol",
+    "role": "support"
    }
   ],
   "reports": [
@@ -1292,7 +1335,7 @@
     "role": "adc",
     "note": "접촉은 있었다는 썰 · 아직 미정이라는 반박도 있음 · KRX는 11/17 기존 1군 전원 계약 종료 오피셜",
     "grade": "썰",
-    "status": "보도",
+    "status": "오피셜 확정",
     "seen_at": "2026-11-16 17:55"
    },
    {
@@ -1452,7 +1495,7 @@
     "to": "KRX",
     "outlet": "모든팁 블로그 (topbo.co.kr, 커뮤니티 썰 정리) · udn 遊戲角落 希洛 (대만 매체, 한국 커뮤니티 썰 인용) · 맞말 (인벤 LoL 게시판) · 듀마노 (썰쟁이, 조준이 에펨코리아 LoL 게시판 썰/루머에 전달, 11/18) · 마리마리모 (에펨코리아 LoL 게시판, 찌라시 통합 팀 현황 정리글, 11/18 15:33)",
     "grade": "썰",
-    "status": "보도",
+    "status": "오피셜 확정",
     "source": "https://topbo.co.kr/2027-lck-%eb%a1%9c%ec%8a%a4%ed%84%b0/",
     "role": "mid",
     "seen_at": "2026-11-18 08:50",
@@ -2468,7 +2511,7 @@
     "note": "'KRX는 원딜 빼고 확정이라는 썰만 들린다', 바이퍼를 두고 여러 팀이 다툰다는 전언 · 댓글에서 BLG와 경쟁 추측 · 출처 불명 전언",
     "tier": "community",
     "grade": "썰",
-    "status": "보도",
+    "status": "오피셜 확정",
     "seen_at": "2026-11-19 09:00",
     "date": "2026-11-19"
    },
@@ -2644,7 +2687,7 @@
     "to": "KRX",
     "outlet": "정녕정령 (에펨코리아 LoL 게시판, 11/19 18:20) · 프로핏 (인벤 LoL 게시판, \"루시드 krx썰은 뭐냐\" 11/19 18:20)",
     "grade": "썰",
-    "status": "보도",
+    "status": "오피셜 확정",
     "source": "https://www.fmkorea.com/10574548381",
     "role": "jungle",
     "seen_at": "2026-11-19 18:40",
@@ -2777,7 +2820,7 @@
     "to": "KRX",
     "outlet": "인벤 (단독) · Sheep Esports (소식통)",
     "grade": "소식통",
-    "status": "보도",
+    "status": "오피셜 확정",
     "source": "https://www.inven.co.kr/webzine/news/?news=323654&site=lol",
     "role": "jungle",
     "seen_at": "2026-11-21 10:30",
@@ -2791,7 +2834,7 @@
     "to": "KRX",
     "outlet": "OSEN (단독) · 인벤 인용 · 인벤(11/24 젠지 로스터 오피셜 기사: \"듀로 주민규를 보내고 유망주 위주로 빈자리를 채운 젠지\")",
     "grade": "보도",
-    "status": "보도",
+    "status": "오피셜 확정",
     "source": "https://www.inven.co.kr/webzine/news/?news=323654&site=lol",
     "role": "support",
     "seen_at": "2026-11-25 00:10",
@@ -2896,7 +2939,7 @@
     "to": "KRX",
     "outlet": "인벤 LoL 쉽피셜 글 (inven.co.kr, \"[쉽피셜] Haetae 심수현 키움 DRX 합류예정\") · Sheep Esports 기사 제목 \"Sources: Haetae set to join Kiwoom DRX in the LCK\" (본문 미확인) · 乳摸 (PTT LoL, Sheep Esports X 게시물 인용, 11/22 23:04)",
     "grade": "썰",
-    "status": "보도",
+    "status": "오피셜 확정",
     "source": "https://www.inven.co.kr/board/lol/2778/83696",
     "role": "top",
     "seen_at": "2026-11-23 10:40",
@@ -2955,7 +2998,7 @@
     "to": "KRX",
     "outlet": "Strafe",
     "grade": "보도",
-    "status": "보도",
+    "status": "오피셜 확정",
     "source": "https://www.strafe.com/news/read/viper-and-scout-reportedly-set-to-join-drx-for-the-2027-lck-season/",
     "role": "adc",
     "seen_at": "2026-11-25 11:40",
@@ -2969,7 +3012,7 @@
     "to": "KRX",
     "outlet": "Strafe",
     "grade": "보도",
-    "status": "보도",
+    "status": "오피셜 확정",
     "source": "https://www.strafe.com/news/read/viper-and-scout-reportedly-set-to-join-drx-for-the-2027-lck-season/",
     "role": "mid",
     "seen_at": "2026-11-25 11:40",
@@ -3018,6 +3061,10 @@
    }
   ],
   "updates": [
+   {
+    "at": "2026-12-01 21:00",
+    "text": "KRX 2027 선수단 확정 — 해태·루시드·스카웃·바이퍼·듀로 (10팀 중 9팀 5인 완성, BNK 서포터만 공석)"
+   },
    {
     "at": "2026-11-25 00:10",
     "text": "✅ 오피셜 4건: 캐니언 HLE 입단(11/24) · 젠지 시우·샤벨·클라우드 영입, 2027 로스터 완성(11/24) · T1 코치진(김강희 감독) 발표 · 🟠 썰 2건(제우스 T1 25일 오피셜 예정설 — 인벤) · 듀로 젠지 이탈 언급(인벤 기사, 공식 발표 전) · 막힘: 아카라이브(403), 펨코·디시 목록 파싱 실패"

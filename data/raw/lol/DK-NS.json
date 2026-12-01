@@ -5,17 +5,6 @@
     "team_name": "Dplus KIA",
     "roster_source": "https://www.sheepesports.com/en/articles/lol-dplus-kia-s-completed-2026-lck-roster/en",
     "players": [
-      {"nickname": "Lucid", "name_kr": "최용혁", "role": "jungle",
-       "gear": {
-         "mouse": {"value": "Logitech G Pro X2 Superstrike", "source": "https://prosettings.net/players/lucid/", "confidence": "medium"},
-         "keyboard": {"value": "Logitech G715", "source": "https://prosettings.net/players/lucid/", "confidence": "medium"},
-         "monitor": {"value": "LG UltraGear 25GR75FG", "source": "https://prosettings.net/players/lucid/", "confidence": "medium"},
-         "headset": {"value": "Logitech G733 (Black)", "source": "https://prosettings.net/players/lucid/", "confidence": "medium"},
-         "mousepad": {"value": "Logitech G840", "source": "https://prosettings.net/players/lucid/", "confidence": "medium"}},
-       "settings": {
-         "dpi": {"value": 800, "source": "https://prosettings.net/players/lucid/", "confidence": "medium"},
-         "in_game_sens": {"value": 50, "source": "https://prosettings.net/players/lucid/", "confidence": "medium"},
-         "resolution": {"value": "1920x1080", "source": "https://prosettings.net/players/lucid/", "confidence": "medium"}}},
       {"nickname": "ShowMaker", "name_kr": "허수", "role": "mid",
        "gear": {
          "mouse": {"value": "Logitech G Pro X2 Superstrike", "source": "https://prosettings.net/players/showmaker/", "confidence": "medium"},

@@ -25,18 +25,7 @@
        "settings": {
          "dpi": {"value": 1600, "source": "https://prosettings.net/players/knight-2/", "confidence": "medium"},
          "in_game_sens": {"value": "마우스 속도 50 / 카메라 50", "source": "https://prosettings.net/players/knight-2/", "confidence": "medium"},
-         "resolution": {"value": "1920x1080", "source": "https://prosettings.net/players/knight-2/", "confidence": "medium"}}},
-      {"nickname": "Viper", "name_kr": "박도현", "role": "adc",
-       "gear": {
-         "mouse": {"value": "Logitech G Pro X3 SUPERSTRIKE", "source": "https://prosettings.net/players/viper/", "confidence": "medium"},
-         "keyboard": {"value": "Wooting 80HE TenZ Edition", "source": "https://prosettings.net/players/viper/", "confidence": "medium"},
-         "monitor": {"value": "LG 25GR75FG", "source": "https://prosettings.net/players/viper/", "confidence": "medium"},
-         "headset": {"value": "Razer BlackShark V3 Pro", "source": "https://prosettings.net/players/viper/", "confidence": "medium"},
-         "mousepad": {"value": "Artisan Ninja FX Zero Soft", "source": "https://prosettings.net/players/viper/", "confidence": "medium"}},
-       "settings": {
-         "dpi": {"value": 1200, "source": "https://prosettings.net/players/viper/", "confidence": "medium"},
-         "in_game_sens": {"value": "마우스 속도 50 / 카메라 50", "source": "https://prosettings.net/players/viper/", "confidence": "medium"},
-         "resolution": {"value": "1920x1080", "source": "https://prosettings.net/players/viper/", "confidence": "medium"}}}
+         "resolution": {"value": "1920x1080", "source": "https://prosettings.net/players/knight-2/", "confidence": "medium"}}}
     ]
   },
   "IG": {
@@ -188,14 +177,6 @@
          "mouse": {"value": "Logitech G Pro X Superlight 2", "source": "https://settingsinfo.com/person/sponge/", "confidence": "medium"},
          "keyboard": null, "monitor": null, "headset": null, "mousepad": null},
        "settings": {"dpi": null, "in_game_sens": null, "resolution": null}},
-      {"nickname": "Scout", "name_kr": "이예찬", "role": "mid",
-       "gear": {
-         "mouse": {"value": "Razer Viper 8KHz", "source": "https://settingsinfo.com/person/scout/", "confidence": "medium"},
-         "keyboard": {"value": "Razer Huntsman Elite", "source": "https://settingsinfo.com/person/scout/", "confidence": "medium"},
-         "monitor": null,
-         "headset": {"value": "Razer BlackShark V2", "source": "https://settingsinfo.com/person/scout/", "confidence": "medium"},
-         "mousepad": {"value": "Razer Gigantus V2", "source": "https://settingsinfo.com/person/scout/", "confidence": "medium"}},
-       "settings": {"dpi": null, "in_game_sens": null, "resolution": null}},
       {"nickname": "Diable", "name_kr": "남대근", "role": "adc",
        "roster_source": "https://esports.gg/news/league-of-legends/diable-ns-redforce-trade/",
        "gear": {
@@ -260,15 +241,7 @@
        "settings": {
          "dpi": {"value": 1600, "source": "https://prosettings.net/players/inspired/", "confidence": "medium"},
          "in_game_sens": {"value": "마우스 속도 50 / 카메라 50", "source": "https://prosettings.net/players/inspired/", "confidence": "medium"},
-         "resolution": {"value": "1920x1080", "source": "https://prosettings.net/players/inspired/", "confidence": "medium"}}},
-      {"nickname": "Duro", "name_kr": "두로", "role": "support",
-       "gear": {
-         "mouse": {"value": "Logitech G Pro X Superlight 2", "source": "https://specs.gg/Duro", "confidence": "medium"},
-         "keyboard": {"value": "Logitech G Pro X TKL", "source": "https://specs.gg/Duro", "confidence": "medium"},
-         "monitor": null, "headset": null,
-         "mousepad": {"value": "Logitech G740", "source": "https://specs.gg/Duro", "confidence": "medium"}},
-       "settings": {"dpi": null, "in_game_sens": null,
-         "resolution": {"value": "1920x1080", "source": "https://specs.gg/Duro", "confidence": "medium"}}}
+         "resolution": {"value": "1920x1080", "source": "https://prosettings.net/players/inspired/", "confidence": "medium"}}}
     ]
   }
 }
