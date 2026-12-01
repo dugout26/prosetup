@@ -565,10 +565,20 @@ def load_players(g):
                 p["_team"] = code
                 p["role"] = (p.get("role") or "").lower()
                 teams[code].append(p)
+    for code in teams:
+        teams[code] = sort_by_position(teams[code])
     for code, override in (g.get("teams") or {}).items():
         if code in meta:
             meta[code].update(override)
     return teams, meta
+
+ROLE_ORDER = {"top": 0, "jungle": 1, "mid": 2, "adc": 3, "bot": 3, "support": 4}
+
+def sort_by_position(players):
+    """탑·정글·미드·원딜·서폿 순 안정 정렬. 포지션 체계가 다른 팀(발로란트 등)은 그대로 둔다."""
+    if not any(p.get("role") in ROLE_ORDER for p in players):
+        return players
+    return sorted(players, key=lambda p: ROLE_ORDER.get(p.get("role"), 99))
 
 def team_color(code):
     """팀별 고정 색상 (코드 해시 기반 — 팀이 수십 개라 수동 지정은 하지 않는다)."""

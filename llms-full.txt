@@ -61,7 +61,7 @@ https://dugout26.github.io/prosetup/players/viper.html
 https://dugout26.github.io/prosetup/players/duro.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Ucal · Cuzz · Smash · Kanavi · Andil · Zeka 외 10명
+- 같은 마우스: Cuzz · Ucal · Kanavi · Smash · Andil · Kiin 외 10명
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -81,12 +81,29 @@ https://dugout26.github.io/prosetup/players/teddy.html
 | 마우스패드 | Razer Goliathus Speed Cosmic Large | https://www.gamingcfg.com/config/Teddy-lol |
 | 해상도 | 1920x1080 | https://www.gamingcfg.com/config/Teddy-lol |
 
+### 문우찬(Cuzz) — DN SOOPers 정글 (LCK)
+
+https://dugout26.github.io/prosetup/players/cuzz.html
+
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Ucal · Kanavi · Smash · Andil · Kiin 외 10명
+- DPI 800 — LCK 정글 평균 800(3명 기준)과 비슷.
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G PRO X Superlight 2 White | https://specs.gg/Cuzz |
+| 키보드 | Logitech G PRO X TKL | https://specs.gg/Cuzz |
+| 헤드셋 | Logitech G PRO X 2 Lightspeed | https://specs.gg/Cuzz |
+| 마우스패드 | Logitech G740 | https://specs.gg/Cuzz |
+| DPI | 800 | https://prosettings.net/lists/league-of-legends/ |
+| 해상도 | 1920x1080 | https://specs.gg/Cuzz |
+
 ### 손우현(Ucal) — DN SOOPers 미드 (LCK)
 
 https://dugout26.github.io/prosetup/players/ucal.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Smash · Kanavi · Andil · Zeka 외 10명
+- 같은 마우스: Duro · Cuzz · Kanavi · Smash · Andil · Kiin 외 10명
 - DPI 800 — LCK 미드 평균 1550(6명 기준)보다 낮음.
 
 | 항목 | 값 | 근거 |
@@ -98,23 +115,6 @@ https://dugout26.github.io/prosetup/players/ucal.html
 | DPI | 800 | https://prosettings.net/players/ucal/ |
 | 인게임 감도 | 50 | https://prosettings.net/players/ucal/ |
 | 해상도 | 1920x1080 | https://prosettings.net/players/ucal/ |
-
-### 문우찬(Cuzz) — DN SOOPers 정글 (LCK)
-
-https://dugout26.github.io/prosetup/players/cuzz.html
-
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Smash · Kanavi · Andil · Zeka 외 10명
-- DPI 800 — LCK 정글 평균 800(3명 기준)과 비슷.
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G PRO X Superlight 2 White | https://specs.gg/Cuzz |
-| 키보드 | Logitech G PRO X TKL | https://specs.gg/Cuzz |
-| 헤드셋 | Logitech G PRO X 2 Lightspeed | https://specs.gg/Cuzz |
-| 마우스패드 | Logitech G740 | https://specs.gg/Cuzz |
-| DPI | 800 | https://prosettings.net/lists/league-of-legends/ |
-| 해상도 | 1920x1080 | https://specs.gg/Cuzz |
 
 ### 서대길(deokdam) — DN SOOPers 원딜 (LCK)
 
@@ -132,6 +132,38 @@ https://dugout26.github.io/prosetup/players/deokdam.html
 | 마우스패드 | Logitech G640 | https://prosettings.net/players/deokdam/ |
 | DPI | 400 | https://prosettings.net/players/deokdam/ |
 | 해상도 | 1920x1080 | https://prosettings.net/players/deokdam/ |
+
+### 도란(Doran) — 디플러스 기아 탑 (LCK)
+
+https://dugout26.github.io/prosetup/players/doran.html
+
+- 마우스는 Razer Viper V3 Pro — LCK에서 3명, 전체 프로 19명이 같은 모델을 씁니다.
+- 같은 마우스: deokdam · Rookie · Zeus
+- DPI 800 — LCK 탑 평균 1100(4명 기준)보다 낮음.
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Razer Viper V3 Pro | https://specs.gg/Doran |
+| 키보드 | SteelSeries Apex Pro TKL Gen 3 | https://specs.gg/Doran |
+| 마우스패드 | SteelSeries QcK Performance Speed | https://specs.gg/Doran |
+| DPI | 800 | https://specs.gg/Doran |
+| 해상도 | 1920x1080 | https://specs.gg/Doran |
+
+### 서진혁(Kanavi) — 디플러스 기아 정글 (LCK)
+
+https://dugout26.github.io/prosetup/players/kanavi.html
+
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Smash · Andil · Kiin 외 10명
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G PRO X Superlight 2 White | https://specs.gg/Kanavi |
+| 키보드 | Logitech G PRO X TKL White | https://specs.gg/Kanavi |
+| 모니터 | ZOWIE XL2586X+ | https://specs.gg/Kanavi |
+| 헤드셋 | Sennheiser HMD 300 Pro | https://specs.gg/Kanavi |
+| 마우스패드 | ZOWIE G-SR III | https://specs.gg/Kanavi |
+| 해상도 | 1920x1080 | https://specs.gg/Kanavi |
 
 ### 허수(ShowMaker) — 디플러스 기아 미드 (LCK)
 
@@ -157,45 +189,13 @@ https://dugout26.github.io/prosetup/players/showmaker.html
 https://dugout26.github.io/prosetup/players/smash.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Kanavi · Andil · Zeka 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Andil · Kiin 외 10명
 
 | 항목 | 값 | 근거 |
 |---|---|---|
 | 마우스 | Logitech G Pro X Superlight 2 | https://settingsinfo.com/person/smash/ |
 | 키보드 | Logitech G Pro X | https://settingsinfo.com/person/smash/ |
 | 헤드셋 | SteelSeries Arctis Pro | https://settingsinfo.com/person/smash/ |
-
-### 도란(Doran) — 디플러스 기아 탑 (LCK)
-
-https://dugout26.github.io/prosetup/players/doran.html
-
-- 마우스는 Razer Viper V3 Pro — LCK에서 3명, 전체 프로 19명이 같은 모델을 씁니다.
-- 같은 마우스: deokdam · Rookie · Zeus
-- DPI 800 — LCK 탑 평균 1100(4명 기준)보다 낮음.
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Razer Viper V3 Pro | https://specs.gg/Doran |
-| 키보드 | SteelSeries Apex Pro TKL Gen 3 | https://specs.gg/Doran |
-| 마우스패드 | SteelSeries QcK Performance Speed | https://specs.gg/Doran |
-| DPI | 800 | https://specs.gg/Doran |
-| 해상도 | 1920x1080 | https://specs.gg/Doran |
-
-### 서진혁(Kanavi) — 디플러스 기아 정글 (LCK)
-
-https://dugout26.github.io/prosetup/players/kanavi.html
-
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Andil · Zeka 외 10명
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G PRO X Superlight 2 White | https://specs.gg/Kanavi |
-| 키보드 | Logitech G PRO X TKL White | https://specs.gg/Kanavi |
-| 모니터 | ZOWIE XL2586X+ | https://specs.gg/Kanavi |
-| 헤드셋 | Sennheiser HMD 300 Pro | https://specs.gg/Kanavi |
-| 마우스패드 | ZOWIE G-SR III | https://specs.gg/Kanavi |
-| 해상도 | 1920x1080 | https://specs.gg/Kanavi |
 
 ### 유환중(Delight) — 디플러스 기아 서포터 (LCK)
 
@@ -235,7 +235,7 @@ https://dugout26.github.io/prosetup/players/kingen.html
 https://dugout26.github.io/prosetup/players/andil.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Zeka 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Kiin 외 10명
 - DPI 800 — LCK 서포터 평균 783(3명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
@@ -248,12 +248,40 @@ https://dugout26.github.io/prosetup/players/andil.html
 | 인게임 감도 | 55 | https://prosettings.net/players/andil/ |
 | 해상도 | 1920x1080 | https://prosettings.net/players/andil/ |
 
+### 기인(Kiin) — 한화생명e스포츠 탑 (LCK)
+
+https://dugout26.github.io/prosetup/players/kiin.html
+
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G Pro X Superlight 2 | https://specs.gg/Kiin |
+| 키보드 | Logitech G Pro X TKL | https://specs.gg/Kiin |
+| 마우스패드 | Logitech G740 | https://specs.gg/Kiin |
+| 해상도 | 1920x1080 | https://specs.gg/Kiin |
+
+### 캐니언(Canyon) — 한화생명e스포츠 정글 (LCK)
+
+https://dugout26.github.io/prosetup/players/canyon.html
+
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G Pro X Superlight 2 | https://specs.gg/Canyon |
+| 키보드 | Logitech G Pro X TKL | https://specs.gg/Canyon |
+| 마우스패드 | Logitech G740 | https://specs.gg/Canyon |
+| 해상도 | 1920x1080 | https://specs.gg/Canyon |
+
 ### 김건우(Zeka) — 한화생명e스포츠 미드 (LCK)
 
 https://dugout26.github.io/prosetup/players/zeka.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
 - DPI 650 — LCK 미드 평균 1550(6명 기준)보다 낮음.
 
 | 항목 | 값 | 근거 |
@@ -272,7 +300,7 @@ https://dugout26.github.io/prosetup/players/zeka.html
 https://dugout26.github.io/prosetup/players/gumayusi.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
 - DPI 800 — LCK 원딜 평균 1125(4명 기준)보다 낮음.
 
 | 항목 | 값 | 근거 |
@@ -285,40 +313,12 @@ https://dugout26.github.io/prosetup/players/gumayusi.html
 | 인게임 감도 | 50 | https://specs.gg/Gumayusi |
 | 해상도 | 1920x1080 | https://specs.gg/Gumayusi |
 
-### 캐니언(Canyon) — 한화생명e스포츠 정글 (LCK)
-
-https://dugout26.github.io/prosetup/players/canyon.html
-
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G Pro X Superlight 2 | https://specs.gg/Canyon |
-| 키보드 | Logitech G Pro X TKL | https://specs.gg/Canyon |
-| 마우스패드 | Logitech G740 | https://specs.gg/Canyon |
-| 해상도 | 1920x1080 | https://specs.gg/Canyon |
-
-### 기인(Kiin) — 한화생명e스포츠 탑 (LCK)
-
-https://dugout26.github.io/prosetup/players/kiin.html
-
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G Pro X Superlight 2 | https://specs.gg/Kiin |
-| 키보드 | Logitech G Pro X TKL | https://specs.gg/Kiin |
-| 마우스패드 | Logitech G740 | https://specs.gg/Kiin |
-| 해상도 | 1920x1080 | https://specs.gg/Kiin |
-
 ### 이승민(PerfecT) — kt 롤스터 탑 (LCK)
 
 https://dugout26.github.io/prosetup/players/perfect.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
 - DPI 1600 — LCK 탑 평균 1100(4명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -387,7 +387,7 @@ https://dugout26.github.io/prosetup/players/bin.html
 https://dugout26.github.io/prosetup/players/knight.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
 - DPI 1600 — LCK 미드 평균 1550(6명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
@@ -464,7 +464,7 @@ https://dugout26.github.io/prosetup/players/brokenblade.html
 https://dugout26.github.io/prosetup/players/caps.html
 
 - 마우스는 Logitech G Pro X Superlight — LCK에서 3명, 전체 프로 9명이 같은 모델을 씁니다.
-- 같은 마우스: Hans Sama · Diable · Inspired
+- 같은 마우스: Hans Sama · Inspired · Diable
 - DPI 3200 — LCK 미드 평균 1550(6명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -483,7 +483,7 @@ https://dugout26.github.io/prosetup/players/caps.html
 https://dugout26.github.io/prosetup/players/hans-sama.html
 
 - 마우스는 Logitech G Pro X Superlight — LCK에서 3명, 전체 프로 9명이 같은 모델을 씁니다.
-- 같은 마우스: Caps · Diable · Inspired
+- 같은 마우스: Caps · Inspired · Diable
 - DPI 1400 — LCK 원딜 평균 1125(4명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -536,7 +536,7 @@ https://dugout26.github.io/prosetup/players/corejj.html
 https://dugout26.github.io/prosetup/players/willer.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
 - DPI 950 — LCK 정글 평균 800(3명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -549,112 +549,16 @@ https://dugout26.github.io/prosetup/players/willer.html
 | 인게임 감도 | 40 | https://prosettings.net/players/willer/ |
 | 해상도 | 1920x1080 | https://prosettings.net/players/willer/ |
 
-### 김하람(Aiming) — FA (무소속) 원딜 (LCK)
-
-https://dugout26.github.io/prosetup/players/aiming.html
-
-- 마우스는 Logitech G903 — LCK에서 1명, 전체 프로 1명이 같은 모델을 씁니다.
-- 같은 마우스: Bdd
-- DPI 800 — LCK 원딜 평균 1125(4명 기준)보다 낮음.
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G903 | https://prosettings.net/players/aiming/ |
-| 키보드 | Logitech G512 | https://prosettings.net/players/aiming/ |
-| 모니터 | LG 25GR75FG | https://prosettings.net/players/aiming/ |
-| 헤드셋 | Logitech G PRO X 2 | https://prosettings.net/players/aiming/ |
-| 마우스패드 | Logitech G840 | https://prosettings.net/players/aiming/ |
-| DPI | 800 | https://prosettings.net/players/aiming/ |
-| 인게임 감도 | 50 | https://prosettings.net/players/aiming/ |
-| 해상도 | 1920x1080 | https://prosettings.net/players/aiming/ |
-
 ### 배영준(Sponge) — FA (무소속) 정글 (LCK)
 
 https://dugout26.github.io/prosetup/players/sponge.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
 
 | 항목 | 값 | 근거 |
 |---|---|---|
 | 마우스 | Logitech G Pro X Superlight 2 | https://settingsinfo.com/person/sponge/ |
-
-### 남대근(Diable) — FA (무소속) 원딜 (LCK)
-
-https://dugout26.github.io/prosetup/players/diable.html
-
-- 마우스는 Logitech G Pro X Superlight — LCK에서 3명, 전체 프로 9명이 같은 모델을 씁니다.
-- 같은 마우스: Caps · Hans Sama · Inspired
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G Pro X Superlight | https://settingsinfo.com/person/diable/ |
-
-### 손시우(Lehends) — FA (무소속) 서포터 (LCK)
-
-https://dugout26.github.io/prosetup/players/lehends.html
-
-- 마우스는 Logitech G304 — 데이터가 있는 프로 중 이 모델을 쓰는 건 이 선수뿐입니다.
-- DPI 1650 — LCK 서포터 평균 783(3명 기준)보다 높음.
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G304 | https://settingsinfo.com/person/lehends/ |
-| 키보드 | Corsair K70 RGB MK.2 SE | https://settingsinfo.com/person/lehends/ |
-| 헤드셋 | Corsair Void Pro | https://settingsinfo.com/person/lehends/ |
-| 마우스패드 | Corsair MM300 Extended | https://settingsinfo.com/person/lehends/ |
-| DPI | 1650 | https://settingsinfo.com/person/lehends/ |
-| 인게임 감도 | 50 | https://settingsinfo.com/person/lehends/ |
-
-### 이주현(Clozer) — FA (무소속) 미드 (LCK)
-
-https://dugout26.github.io/prosetup/players/clozer.html
-
-- 마우스는 ROCCAT Kone Pure Ultra — 데이터가 있는 프로 중 이 모델을 쓰는 건 이 선수뿐입니다.
-- DPI 800 — LCK 미드 평균 1550(6명 기준)보다 낮음.
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | ROCCAT Kone Pure Ultra | https://prosettings.net/players/clozer/ |
-| 키보드 | ROCCAT Vulcan TKL Pro | https://prosettings.net/players/clozer/ |
-| 모니터 | LG UltraGear 25GR75FG | https://prosettings.net/players/clozer/ |
-| 헤드셋 | ROCCAT Syn Pro Air | https://prosettings.net/players/clozer/ |
-| 마우스패드 | Logitech G840 | https://prosettings.net/players/clozer/ |
-| DPI | 800 | https://prosettings.net/players/clozer/ |
-| 인게임 감도 | Mouse Speed 65 | https://prosettings.net/players/clozer/ |
-| 해상도 | 1920x1080 | https://prosettings.net/players/clozer/ |
-
-### 정윤수(Peter) — FA (무소속) 서포터 (LCK)
-
-https://dugout26.github.io/prosetup/players/peter.html
-
-- 마우스는 Logitech G Pro X Superlight 2 DEX — 데이터가 있는 프로 중 이 모델을 쓰는 건 이 선수뿐입니다.
-- DPI 800 — LCK 서포터 평균 783(3명 기준)과 비슷.
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G Pro X Superlight 2 DEX (Black) | https://prosettings.net/players/peter/ |
-| 키보드 | Logitech G Pro X (TKL) | https://prosettings.net/players/peter/ |
-| 헤드셋 | Logitech G733 | https://prosettings.net/players/peter/ |
-| 마우스패드 | BOB PAD Balance - Giant | https://egamersworld.com/lol/player/peter-qXm7xaSQ6au |
-| DPI | 800 | https://prosettings.net/players/peter/ |
-| 해상도 | 1920x1080 | https://prosettings.net/players/peter/ |
-
-### 자오자하오(Elk) — FA (무소속) 원딜 (LCK)
-
-https://dugout26.github.io/prosetup/players/elk.html
-
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
-- DPI 1600 — LCK 원딜 평균 1125(4명 기준)보다 높음.
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G Pro X Superlight 2 | https://prosettings.net/players/elk/ |
-| 헤드셋 | Alienware AW510H | https://prosettings.net/players/elk/ |
-| DPI | 1600 | https://prosettings.net/players/elk/ |
-| 인게임 감도 | 마우스 속도 50 / 카메라 50 | https://prosettings.net/players/elk/ |
-| 해상도 | 1920x1080 | https://prosettings.net/players/elk/ |
 
 ### 카츠퍼 스워마(Inspired) — FA (무소속) 정글 (LCK)
 
@@ -675,12 +579,127 @@ https://dugout26.github.io/prosetup/players/inspired.html
 | 인게임 감도 | 마우스 속도 50 / 카메라 50 | https://prosettings.net/players/inspired/ |
 | 해상도 | 1920x1080 | https://prosettings.net/players/inspired/ |
 
+### 이주현(Clozer) — FA (무소속) 미드 (LCK)
+
+https://dugout26.github.io/prosetup/players/clozer.html
+
+- 마우스는 ROCCAT Kone Pure Ultra — 데이터가 있는 프로 중 이 모델을 쓰는 건 이 선수뿐입니다.
+- DPI 800 — LCK 미드 평균 1550(6명 기준)보다 낮음.
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | ROCCAT Kone Pure Ultra | https://prosettings.net/players/clozer/ |
+| 키보드 | ROCCAT Vulcan TKL Pro | https://prosettings.net/players/clozer/ |
+| 모니터 | LG UltraGear 25GR75FG | https://prosettings.net/players/clozer/ |
+| 헤드셋 | ROCCAT Syn Pro Air | https://prosettings.net/players/clozer/ |
+| 마우스패드 | Logitech G840 | https://prosettings.net/players/clozer/ |
+| DPI | 800 | https://prosettings.net/players/clozer/ |
+| 인게임 감도 | Mouse Speed 65 | https://prosettings.net/players/clozer/ |
+| 해상도 | 1920x1080 | https://prosettings.net/players/clozer/ |
+
+### 김하람(Aiming) — FA (무소속) 원딜 (LCK)
+
+https://dugout26.github.io/prosetup/players/aiming.html
+
+- 마우스는 Logitech G903 — LCK에서 1명, 전체 프로 1명이 같은 모델을 씁니다.
+- 같은 마우스: Bdd
+- DPI 800 — LCK 원딜 평균 1125(4명 기준)보다 낮음.
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G903 | https://prosettings.net/players/aiming/ |
+| 키보드 | Logitech G512 | https://prosettings.net/players/aiming/ |
+| 모니터 | LG 25GR75FG | https://prosettings.net/players/aiming/ |
+| 헤드셋 | Logitech G PRO X 2 | https://prosettings.net/players/aiming/ |
+| 마우스패드 | Logitech G840 | https://prosettings.net/players/aiming/ |
+| DPI | 800 | https://prosettings.net/players/aiming/ |
+| 인게임 감도 | 50 | https://prosettings.net/players/aiming/ |
+| 해상도 | 1920x1080 | https://prosettings.net/players/aiming/ |
+
+### 남대근(Diable) — FA (무소속) 원딜 (LCK)
+
+https://dugout26.github.io/prosetup/players/diable.html
+
+- 마우스는 Logitech G Pro X Superlight — LCK에서 3명, 전체 프로 9명이 같은 모델을 씁니다.
+- 같은 마우스: Caps · Hans Sama · Inspired
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G Pro X Superlight | https://settingsinfo.com/person/diable/ |
+
+### 자오자하오(Elk) — FA (무소속) 원딜 (LCK)
+
+https://dugout26.github.io/prosetup/players/elk.html
+
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- DPI 1600 — LCK 원딜 평균 1125(4명 기준)보다 높음.
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G Pro X Superlight 2 | https://prosettings.net/players/elk/ |
+| 헤드셋 | Alienware AW510H | https://prosettings.net/players/elk/ |
+| DPI | 1600 | https://prosettings.net/players/elk/ |
+| 인게임 감도 | 마우스 속도 50 / 카메라 50 | https://prosettings.net/players/elk/ |
+| 해상도 | 1920x1080 | https://prosettings.net/players/elk/ |
+
+### 손시우(Lehends) — FA (무소속) 서포터 (LCK)
+
+https://dugout26.github.io/prosetup/players/lehends.html
+
+- 마우스는 Logitech G304 — 데이터가 있는 프로 중 이 모델을 쓰는 건 이 선수뿐입니다.
+- DPI 1650 — LCK 서포터 평균 783(3명 기준)보다 높음.
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G304 | https://settingsinfo.com/person/lehends/ |
+| 키보드 | Corsair K70 RGB MK.2 SE | https://settingsinfo.com/person/lehends/ |
+| 헤드셋 | Corsair Void Pro | https://settingsinfo.com/person/lehends/ |
+| 마우스패드 | Corsair MM300 Extended | https://settingsinfo.com/person/lehends/ |
+| DPI | 1650 | https://settingsinfo.com/person/lehends/ |
+| 인게임 감도 | 50 | https://settingsinfo.com/person/lehends/ |
+
+### 정윤수(Peter) — FA (무소속) 서포터 (LCK)
+
+https://dugout26.github.io/prosetup/players/peter.html
+
+- 마우스는 Logitech G Pro X Superlight 2 DEX — 데이터가 있는 프로 중 이 모델을 쓰는 건 이 선수뿐입니다.
+- DPI 800 — LCK 서포터 평균 783(3명 기준)과 비슷.
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G Pro X Superlight 2 DEX (Black) | https://prosettings.net/players/peter/ |
+| 키보드 | Logitech G Pro X (TKL) | https://prosettings.net/players/peter/ |
+| 헤드셋 | Logitech G733 | https://prosettings.net/players/peter/ |
+| 마우스패드 | BOB PAD Balance - Giant | https://egamersworld.com/lol/player/peter-qXm7xaSQ6au |
+| DPI | 800 | https://prosettings.net/players/peter/ |
+| 해상도 | 1920x1080 | https://prosettings.net/players/peter/ |
+
+### 최우제(Zeus) — T1 탑 (LCK)
+
+https://dugout26.github.io/prosetup/players/zeus.html
+
+- 마우스는 Razer Viper V3 Pro — LCK에서 3명, 전체 프로 19명이 같은 모델을 씁니다.
+- 같은 마우스: deokdam · Doran · Rookie
+- DPI 800 — LCK 탑 평균 1100(4명 기준)보다 낮음.
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Razer Viper V3 Pro | https://specs.gg/Zeus |
+| 키보드 | Razer Huntsman V3 Pro TKL | https://specs.gg/Zeus |
+| 모니터 | LG UltraGear 25GR75FG | https://prosettings.net/lists/league-of-legends/ |
+| 헤드셋 | Razer BlackShark V3 Pro | https://specs.gg/Zeus |
+| 마우스패드 | Razer Gigantus V2 | https://specs.gg/Zeus |
+| DPI | 800 | https://specs.gg/Zeus |
+| 인게임 감도 | 55 | https://specs.gg/Zeus |
+| 해상도 | 1920x1080 | https://specs.gg/Zeus |
+
 ### 오너(Oner) — T1 정글 (LCK)
 
 https://dugout26.github.io/prosetup/players/oner.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
 - DPI 800 — LCK 정글 평균 800(3명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
@@ -740,31 +759,31 @@ https://dugout26.github.io/prosetup/players/keria.html
 | 인게임 감도 | 마우스 속도 40 / 카메라 40 | https://prosettings.net/players/keria/ |
 | 해상도 | 1920x1080 | https://prosettings.net/players/keria/ |
 
-### 최우제(Zeus) — T1 탑 (LCK)
+### 전시우(Siwoo) — 젠지 탑 (LCK)
 
-https://dugout26.github.io/prosetup/players/zeus.html
+https://dugout26.github.io/prosetup/players/siwoo.html
 
-- 마우스는 Razer Viper V3 Pro — LCK에서 3명, 전체 프로 19명이 같은 모델을 씁니다.
-- 같은 마우스: deokdam · Doran · Rookie
-- DPI 800 — LCK 탑 평균 1100(4명 기준)보다 낮음.
+- 마우스는 Logitech G Pro X2 Superstrike — LCK에서 3명, 전체 프로 33명이 같은 모델을 씁니다.
+- 같은 마우스: Lucid · ShowMaker · Keria
+- DPI 1200 — LCK 탑 평균 1100(4명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
 |---|---|---|
-| 마우스 | Razer Viper V3 Pro | https://specs.gg/Zeus |
-| 키보드 | Razer Huntsman V3 Pro TKL | https://specs.gg/Zeus |
-| 모니터 | LG UltraGear 25GR75FG | https://prosettings.net/lists/league-of-legends/ |
-| 헤드셋 | Razer BlackShark V3 Pro | https://specs.gg/Zeus |
-| 마우스패드 | Razer Gigantus V2 | https://specs.gg/Zeus |
-| DPI | 800 | https://specs.gg/Zeus |
-| 인게임 감도 | 55 | https://specs.gg/Zeus |
-| 해상도 | 1920x1080 | https://specs.gg/Zeus |
+| 마우스 | Logitech G Pro X2 Superstrike | https://prosettings.net/players/siwoo/ |
+| 키보드 | Logitech G Pro X TKL (Black) | https://prosettings.net/players/siwoo/ |
+| 모니터 | LG UltraGear 25GR75FG | https://prosettings.net/players/siwoo/ |
+| 헤드셋 | Logitech G Pro X 2 | https://prosettings.net/players/siwoo/ |
+| 마우스패드 | Logitech G840 | https://prosettings.net/players/siwoo/ |
+| DPI | 1200 | https://prosettings.net/players/siwoo/ |
+| 인게임 감도 | 50 | https://prosettings.net/players/siwoo/ |
+| 해상도 | 1920x1080 | https://prosettings.net/players/siwoo/ |
 
 ### 쵸비(Chovy) — 젠지 미드 (LCK)
 
 https://dugout26.github.io/prosetup/players/chovy.html
 
 - 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Cuzz · Smash · Kanavi · Andil 외 10명
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
 - DPI 1750 — LCK 미드 평균 1550(6명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -791,25 +810,6 @@ https://dugout26.github.io/prosetup/players/ruler.html
 | DPI | 2100 | https://specs.gg/ruler |
 | 인게임 감도 | 마우스 속도 45 / 카메라 50 | https://specs.gg/ruler |
 | 해상도 | 1920x1080 | https://specs.gg/ruler |
-
-### 전시우(Siwoo) — 젠지 탑 (LCK)
-
-https://dugout26.github.io/prosetup/players/siwoo.html
-
-- 마우스는 Logitech G Pro X2 Superstrike — LCK에서 3명, 전체 프로 33명이 같은 모델을 씁니다.
-- 같은 마우스: Lucid · ShowMaker · Keria
-- DPI 1200 — LCK 탑 평균 1100(4명 기준)보다 높음.
-
-| 항목 | 값 | 근거 |
-|---|---|---|
-| 마우스 | Logitech G Pro X2 Superstrike | https://prosettings.net/players/siwoo/ |
-| 키보드 | Logitech G Pro X TKL (Black) | https://prosettings.net/players/siwoo/ |
-| 모니터 | LG UltraGear 25GR75FG | https://prosettings.net/players/siwoo/ |
-| 헤드셋 | Logitech G Pro X 2 | https://prosettings.net/players/siwoo/ |
-| 마우스패드 | Logitech G840 | https://prosettings.net/players/siwoo/ |
-| DPI | 1200 | https://prosettings.net/players/siwoo/ |
-| 인게임 감도 | 50 | https://prosettings.net/players/siwoo/ |
-| 해상도 | 1920x1080 | https://prosettings.net/players/siwoo/ |
 
 ### 김나라(t3xture) — Gen.G 선수 (VCT)
 
@@ -5765,8 +5765,8 @@ LCK 선수 개인 모니터
 모델 · 사용 선수인원
 LG UltraGear 25GR75FG24.5인치 · FHD · 360Hz · IPSLucid, Viper, Ucal, Delight, Andil, Zeka, Zeus, Siwoo8명
 HP X27i스펙 미표기Kingen, Taeyoon2명
-ASUS TUF Gaming VG259QM24.5인치 · FHD · 280Hz · Fast IPSShowMaker1명최저가 →
 ZOWIE XL2586X+24.1인치 · FHD · 600Hz · TN · DyAc 2Kanavi1명최저가 →
+ASUS TUF Gaming VG259QM24.5인치 · FHD · 280Hz · Fast IPSShowMaker1명최저가 →
 ASUS ROG Swift PG258Q24.5인치 · FHD · 240Hz · TN · G-SYNCBdd1명
 ASUS TUF Gaming VG279QM27인치 · FHD · 280Hz · Fast IPS · G-SYNC 호환Faker1명최저가 →
 LCK 경기장에서는 HP OMEN 25가 지급됩니다. 위 표는 선수 개인(연습·방송) 모니터 기준입니다.
