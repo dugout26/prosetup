@@ -155,27 +155,7 @@
   "INTLFA": {
     "team_name": "FA (무소속)", "region": "FA",
     "players": [
-      {"nickname": "Kiin", "name_kr": "기인", "role": "top",
-       "gear": {
-         "mouse": {"value": "Logitech G Pro X Superlight 2", "source": "https://specs.gg/Kiin", "confidence": "medium"},
-         "keyboard": {"value": "Logitech G Pro X TKL", "source": "https://specs.gg/Kiin", "confidence": "medium"},
-         "monitor": null, "headset": null,
-         "mousepad": {"value": "Logitech G740", "source": "https://specs.gg/Kiin", "confidence": "medium"}},
-       "settings": {"dpi": null, "in_game_sens": null,
-         "resolution": {"value": "1920x1080", "source": "https://specs.gg/Kiin", "confidence": "medium"}}},
       {"nickname": "Clear", "name_kr": "송현민", "role": "top",
-       "gear": {"mouse": null, "keyboard": null, "monitor": null, "headset": null, "mousepad": null},
-       "settings": {"dpi": null, "in_game_sens": null, "resolution": null}},
-      {"nickname": "Taeyoon", "name_kr": "김태윤", "role": "adc",
-       "gear": {
-         "mouse": {"value": "Logitech G Pro Wireless", "source": "https://prosettings.net/lists/league-of-legends/", "confidence": "low"},
-         "keyboard": {"value": "Logitech G915 TKL Carbon", "source": "https://prosettings.net/lists/league-of-legends/", "confidence": "low"},
-         "monitor": {"value": "HP X27i", "source": "https://prosettings.net/lists/league-of-legends/", "confidence": "low"},
-         "headset": {"value": "HyperX Cloud Flight S", "source": "https://prosettings.net/lists/league-of-legends/", "confidence": "low"},
-         "mousepad": {"value": "Logitech G PowerPlay", "source": "https://prosettings.net/lists/league-of-legends/", "confidence": "low"}},
-       "settings": {"dpi": null, "in_game_sens": null,
-         "resolution": {"value": "1920x1080", "source": "https://prosettings.net/lists/league-of-legends/", "confidence": "low"}}},
-      {"nickname": "Kellin", "name_kr": "김형규", "role": "support",
        "gear": {"mouse": null, "keyboard": null, "monitor": null, "headset": null, "mousepad": null},
        "settings": {"dpi": null, "in_game_sens": null, "resolution": null}},
       {"nickname": "Frog", "name_kr": "이민회", "role": "top",
@@ -280,7 +260,15 @@
        "settings": {
          "dpi": {"value": 1600, "source": "https://prosettings.net/players/inspired/", "confidence": "medium"},
          "in_game_sens": {"value": "마우스 속도 50 / 카메라 50", "source": "https://prosettings.net/players/inspired/", "confidence": "medium"},
-         "resolution": {"value": "1920x1080", "source": "https://prosettings.net/players/inspired/", "confidence": "medium"}}}
+         "resolution": {"value": "1920x1080", "source": "https://prosettings.net/players/inspired/", "confidence": "medium"}}},
+      {"nickname": "Duro", "name_kr": "두로", "role": "support",
+       "gear": {
+         "mouse": {"value": "Logitech G Pro X Superlight 2", "source": "https://specs.gg/Duro", "confidence": "medium"},
+         "keyboard": {"value": "Logitech G Pro X TKL", "source": "https://specs.gg/Duro", "confidence": "medium"},
+         "monitor": null, "headset": null,
+         "mousepad": {"value": "Logitech G740", "source": "https://specs.gg/Duro", "confidence": "medium"}},
+       "settings": {"dpi": null, "in_game_sens": null,
+         "resolution": {"value": "1920x1080", "source": "https://specs.gg/Duro", "confidence": "medium"}}}
     ]
   }
 }

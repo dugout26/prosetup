@@ -1,6 +1,6 @@
 # 프로셋업 (Prosetup)
 
-> LCK·VCT 프로 선수 267명(LCK 26·해외 LoL 23·VCT 218)이 실제 사용하는 게이밍 장비·감도를 공개 자료로 교차 확인해 정리한 비공식 팬 사이트. 제품 페이지 91종. 데이터 기준일 2026-11(LCK 장비 2026-08 · VCT 장비 2026-11). 인용 시 사이트명과 기준일을 함께 표기해 주세요. 문의·정정: dugout26.gm@gmail.com
+> LCK·VCT 프로 선수 267명(LCK 27·해외 LoL 22·VCT 218)이 실제 사용하는 게이밍 장비·감도를 공개 자료로 교차 확인해 정리한 비공식 팬 사이트. 제품 페이지 91종. 데이터 기준일 2026-12(LCK 장비 2026-08 · VCT 장비 2026-11). 인용 시 사이트명과 기준일을 함께 표기해 주세요. 문의·정정: dugout26.gm@gmail.com
 
 ## 선수별 장비·감도
 
@@ -19,8 +19,10 @@
 - [김건우(Zeka)](https://dugout26.github.io/prosetup/players/zeka.html): 한화생명e스포츠 미드, 마우스 Logitech G PRO X Superlight 2, 키보드 Razer BlackWidow V3 Pro, DPI 650
 - [이민형(Gumayusi)](https://dugout26.github.io/prosetup/players/gumayusi.html): 한화생명e스포츠 원딜, 마우스 Logitech G PRO X Superlight 2, 키보드 Logitech G PRO X TKL Rapid, DPI 800
 - [캐니언(Canyon)](https://dugout26.github.io/prosetup/players/canyon.html): 한화생명e스포츠 정글, 마우스 Logitech G Pro X Superlight 2, 키보드 Logitech G Pro X TKL
+- [기인(Kiin)](https://dugout26.github.io/prosetup/players/kiin.html): 한화생명e스포츠 탑, 마우스 Logitech G Pro X Superlight 2, 키보드 Logitech G Pro X TKL
 - [이승민(PerfecT)](https://dugout26.github.io/prosetup/players/perfect.html): kt 롤스터 탑, 마우스 Logitech G PRO X Superlight 2, 키보드 Logitech G PRO X TKL, DPI 1600
 - [곽보성(Bdd)](https://dugout26.github.io/prosetup/players/bdd.html): kt 롤스터 미드, 마우스 Logitech G903, 키보드 Logitech G PRO X TKL, DPI 1800
+- [김태윤(Taeyoon)](https://dugout26.github.io/prosetup/players/taeyoon.html): kt 롤스터 원딜, 마우스 Logitech G Pro Wireless, 키보드 Logitech G915 TKL Carbon
 - [천쩌빈(Bin)](https://dugout26.github.io/prosetup/players/bin.html): 빌리빌리 게이밍 탑, 마우스 SteelSeries Rival 310, DPI 1600
 - [줘딩(Knight)](https://dugout26.github.io/prosetup/players/knight.html): 빌리빌리 게이밍 미드, 마우스 Logitech G Pro X Superlight 2, 키보드 Corsair Vanguard Pro 96, DPI 1600
 - [박도현(Viper)](https://dugout26.github.io/prosetup/players/viper.html): 빌리빌리 게이밍 원딜, 마우스 Logitech G Pro X3 SUPERSTRIKE, 키보드 Wooting 80HE TenZ Edition, DPI 1200
@@ -32,8 +34,6 @@
 - [스티븐 리브(Hans Sama)](https://dugout26.github.io/prosetup/players/hans-sama.html): G2 e스포츠 원딜, 마우스 Logitech G Pro X Superlight, 키보드 Corsair K95 RGB Platinum, DPI 1400
 - [칼리스트(Caliste)](https://dugout26.github.io/prosetup/players/caliste.html): 카르민 코프 원딜, 마우스 Razer DeathAdder V4 Pro, 키보드 Razer Huntsman V3 Pro TKL 8KHz, DPI 1600
 - [조용인(CoreJJ)](https://dugout26.github.io/prosetup/players/corejj.html): 팀 리퀴드 서포터, 마우스 Logitech G Pro Wireless, 키보드 Razer BlackWidow Chroma V2, DPI 1500
-- [기인(Kiin)](https://dugout26.github.io/prosetup/players/kiin.html): FA (무소속) 탑, 마우스 Logitech G Pro X Superlight 2, 키보드 Logitech G Pro X TKL
-- [김태윤(Taeyoon)](https://dugout26.github.io/prosetup/players/taeyoon.html): FA (무소속) 원딜, 마우스 Logitech G Pro Wireless, 키보드 Logitech G915 TKL Carbon
 - [김정현(Willer)](https://dugout26.github.io/prosetup/players/willer.html): FA (무소속) 정글, 마우스 Logitech G Pro X Superlight 2, 키보드 Logitech G413, DPI 950
 - [김하람(Aiming)](https://dugout26.github.io/prosetup/players/aiming.html): FA (무소속) 원딜, 마우스 Logitech G903, 키보드 Logitech G512, DPI 800
 - [배영준(Sponge)](https://dugout26.github.io/prosetup/players/sponge.html): FA (무소속) 정글, 마우스 Logitech G Pro X Superlight 2
@@ -44,6 +44,7 @@
 - [정윤수(Peter)](https://dugout26.github.io/prosetup/players/peter.html): FA (무소속) 서포터, 마우스 Logitech G Pro X Superlight 2 DEX (Black), 키보드 Logitech G Pro X (TKL), DPI 800
 - [자오자하오(Elk)](https://dugout26.github.io/prosetup/players/elk.html): FA (무소속) 원딜, 마우스 Logitech G Pro X Superlight 2, DPI 1600
 - [카츠퍼 스워마(Inspired)](https://dugout26.github.io/prosetup/players/inspired.html): FA (무소속) 정글, 마우스 Logitech G Pro X Superlight, 키보드 Logitech G Pro X Keyboard, DPI 1600
+- [두로(Duro)](https://dugout26.github.io/prosetup/players/duro.html): FA (무소속) 서포터, 마우스 Logitech G Pro X Superlight 2, 키보드 Logitech G Pro X TKL
 - [오너(Oner)](https://dugout26.github.io/prosetup/players/oner.html): T1 정글, 마우스 Logitech G Pro X Superlight 2, 키보드 SteelSeries Apex Pro TKL Gen 3, DPI 800
 - [페이커(Faker)](https://dugout26.github.io/prosetup/players/faker.html): T1 미드, 마우스 Razer Viper V3 Pro Faker Edition, 키보드 Razer Huntsman V3 Pro, DPI 1800
 - [페이즈(Peyz)](https://dugout26.github.io/prosetup/players/peyz.html): T1 원딜, 마우스 Logitech G Pro Wireless, 키보드 Logitech G Pro X
@@ -51,7 +52,6 @@
 - [최우제(Zeus)](https://dugout26.github.io/prosetup/players/zeus.html): T1 탑, 마우스 Razer Viper V3 Pro, 키보드 Razer Huntsman V3 Pro TKL, DPI 800
 - [쵸비(Chovy)](https://dugout26.github.io/prosetup/players/chovy.html): 젠지 미드, 마우스 Logitech G Pro X Superlight 2, 키보드 Logitech G715, DPI 1750
 - [룰러(Ruler)](https://dugout26.github.io/prosetup/players/ruler.html): 젠지 원딜, 마우스 Logitech G305, 키보드 Logitech G Pro X TKL, DPI 2100
-- [두로(Duro)](https://dugout26.github.io/prosetup/players/duro.html): 젠지 서포터, 마우스 Logitech G Pro X Superlight 2, 키보드 Logitech G Pro X TKL
 - [전시우(Siwoo)](https://dugout26.github.io/prosetup/players/siwoo.html): 젠지 탑, 마우스 Logitech G Pro X2 Superstrike, 키보드 Logitech G Pro X TKL (Black), DPI 1200
 - [김나라(t3xture)](https://dugout26.github.io/prosetup/valorant/players/t3xture.html): Gen.G 선수, 마우스 Logitech G Pro X Superlight 2, 키보드 SteelSeries Apex Pro TKL Gen 3, DPI 800
 - [김명관(MaKo)](https://dugout26.github.io/prosetup/valorant/players/mako.html): Gen.G 선수, 마우스 Razer Viper V3 Pro, 키보드 Razer Huntsman V3 Pro TKL 8KHz, DPI 400

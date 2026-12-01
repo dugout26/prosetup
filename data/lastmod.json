@@ -1,19 +1,19 @@
 {
 "https://dugout26.github.io/prosetup/": {
-"date": "2026-11-26",
-"hash": "2daa75cbc932c6a4"
+"date": "2026-12-01",
+"hash": "02a037d821aefae9"
 },
 "https://dugout26.github.io/prosetup/404.html": {
 "date": "2026-11-22",
 "hash": "4f29739478a8a1f8"
 },
 "https://dugout26.github.io/prosetup/about.html": {
-"date": "2026-11-26",
-"hash": "a6b341fcf7209462"
+"date": "2026-12-01",
+"hash": "b7dc2f33557e5fca"
 },
 "https://dugout26.github.io/prosetup/data.html": {
-"date": "2026-11-26",
-"hash": "d045eaa2780547b5"
+"date": "2026-12-01",
+"hash": "d383a10611e4e438"
 },
 "https://dugout26.github.io/prosetup/gear/alienware-aw2518h.html": {
 "date": "2026-11-22",
@@ -112,8 +112,8 @@
 "hash": "b3f1f15c5dfc3f61"
 },
 "https://dugout26.github.io/prosetup/gear/logitech-g-pro-wireless.html": {
-"date": "2026-11-24",
-"hash": "ec63cb2a1ebdabb6"
+"date": "2026-12-01",
+"hash": "78743d0924df4df0"
 },
 "https://dugout26.github.io/prosetup/gear/logitech-g-pro-x-2-headset.html": {
 "date": "2026-11-22",
@@ -132,8 +132,8 @@
 "hash": "8ae4b15ac5f2303c"
 },
 "https://dugout26.github.io/prosetup/gear/logitech-g-pro-x-superlight-2.html": {
-"date": "2026-11-25",
-"hash": "89c2fd12633b850d"
+"date": "2026-12-01",
+"hash": "f862dd34d1a3c7dd"
 },
 "https://dugout26.github.io/prosetup/gear/logitech-g-pro-x-superlight-2c.html": {
 "date": "2026-11-22",
@@ -148,8 +148,8 @@
 "hash": "5c3e700e3e804175"
 },
 "https://dugout26.github.io/prosetup/gear/logitech-g-pro-x-tkl.html": {
-"date": "2026-11-25",
-"hash": "1bb0a40a6caacc85"
+"date": "2026-12-01",
+"hash": "b8c55c7f0b86a0a3"
 },
 "https://dugout26.github.io/prosetup/gear/logitech-g-pro-x2-superstrike.html": {
 "date": "2026-11-25",
@@ -172,8 +172,8 @@
 "hash": "b0fdcf1a0127b96c"
 },
 "https://dugout26.github.io/prosetup/gear/logitech-g740.html": {
-"date": "2026-11-25",
-"hash": "560b670008a8c71f"
+"date": "2026-12-01",
+"hash": "c9274b6296267af7"
 },
 "https://dugout26.github.io/prosetup/gear/logitech-g840.html": {
 "date": "2026-11-25",
@@ -380,376 +380,380 @@
 "hash": "944917e22f474c5f"
 },
 "https://dugout26.github.io/prosetup/guides/adc-mouse.html": {
-"date": "2026-11-22",
-"hash": "b4a2b7787f42cda1"
+"date": "2026-12-01",
+"hash": "96e47b0fcc12fd16"
 },
 "https://dugout26.github.io/prosetup/guides/headset.html": {
-"date": "2026-11-22",
-"hash": "c837878fc6aa32f5"
+"date": "2026-12-01",
+"hash": "4f37d2568dec949b"
 },
 "https://dugout26.github.io/prosetup/guides/keyboard.html": {
-"date": "2026-11-22",
-"hash": "2e9b031bf0a4fd92"
+"date": "2026-12-01",
+"hash": "356ea03233f2fdc6"
 },
 "https://dugout26.github.io/prosetup/guides/lol-monitor.html": {
-"date": "2026-11-26",
-"hash": "c7ad707e2bd4df1f"
+"date": "2026-12-01",
+"hash": "ba75fbab395246c2"
 },
 "https://dugout26.github.io/prosetup/guides/monitor.html": {
-"date": "2026-11-22",
-"hash": "c5230efcf008ad71"
+"date": "2026-12-01",
+"hash": "e22be68d66de60a3"
 },
 "https://dugout26.github.io/prosetup/guides/mouse-acceleration.html": {
-"date": "2026-11-26",
-"hash": "346801ffa94846a6"
+"date": "2026-12-01",
+"hash": "9869406b0ac0d8d9"
 },
 "https://dugout26.github.io/prosetup/guides/mouse.html": {
-"date": "2026-11-22",
-"hash": "548976e70ba8e760"
+"date": "2026-12-01",
+"hash": "5128a84a2f2ae596"
 },
 "https://dugout26.github.io/prosetup/guides/mousepad.html": {
-"date": "2026-11-22",
-"hash": "919351571cfd4674"
+"date": "2026-12-01",
+"hash": "88ff263b9e2c0130"
 },
 "https://dugout26.github.io/prosetup/players/aiming.html": {
-"date": "2026-11-22",
-"hash": "a1fe05e599a3314d"
+"date": "2026-12-01",
+"hash": "cfa3fded3ae8aae2"
 },
 "https://dugout26.github.io/prosetup/players/andil.html": {
-"date": "2026-11-22",
-"hash": "034dcc19f1ea7357"
+"date": "2026-12-01",
+"hash": "f7d8630fe04d0825"
 },
 "https://dugout26.github.io/prosetup/players/bdd.html": {
-"date": "2026-11-22",
-"hash": "2a1207aedbac5979"
+"date": "2026-12-01",
+"hash": "a75a3efdb3fc5490"
 },
 "https://dugout26.github.io/prosetup/players/bin.html": {
-"date": "2026-11-26",
-"hash": "9cbd353e3cb2b31a"
+"date": "2026-12-01",
+"hash": "a6458a6acccd4e82"
 },
 "https://dugout26.github.io/prosetup/players/bluffing.html": {
-"date": "2026-11-22",
-"hash": "b5c5c570f54cb495"
+"date": "2026-12-01",
+"hash": "5ba11cf79d756c82"
 },
 "https://dugout26.github.io/prosetup/players/brokenblade.html": {
-"date": "2026-11-26",
-"hash": "3caf1fe20b111105"
+"date": "2026-12-01",
+"hash": "287f78e33105921e"
 },
 "https://dugout26.github.io/prosetup/players/caliste.html": {
-"date": "2026-11-22",
-"hash": "7ed3a71c29d4eae8"
+"date": "2026-12-01",
+"hash": "f28e1001b05e4197"
 },
 "https://dugout26.github.io/prosetup/players/calix.html": {
-"date": "2026-11-22",
-"hash": "5065c781217552e7"
+"date": "2026-12-01",
+"hash": "3e7ae1f800e24361"
 },
 "https://dugout26.github.io/prosetup/players/canyon.html": {
-"date": "2026-11-25",
-"hash": "4a8a5bb872f28252"
+"date": "2026-12-01",
+"hash": "22551150b1ef0a9d"
 },
 "https://dugout26.github.io/prosetup/players/caps.html": {
-"date": "2026-11-22",
-"hash": "45504cbdec4dfb53"
+"date": "2026-12-01",
+"hash": "5b2e1618a32b33a1"
 },
 "https://dugout26.github.io/prosetup/players/career.html": {
-"date": "2026-11-22",
-"hash": "9e1fc85f7c0d47aa"
+"date": "2026-12-01",
+"hash": "348d735b06bad9e0"
 },
 "https://dugout26.github.io/prosetup/players/casting.html": {
-"date": "2026-11-22",
-"hash": "a7478758c0ce9f76"
+"date": "2026-12-01",
+"hash": "fefdd342cbec518a"
 },
 "https://dugout26.github.io/prosetup/players/chovy.html": {
-"date": "2026-11-22",
-"hash": "e48f7ed18c0b35db"
+"date": "2026-12-01",
+"hash": "cbc010c5e81a2cb4"
 },
 "https://dugout26.github.io/prosetup/players/clear.html": {
-"date": "2026-11-22",
-"hash": "1f815d0e18e1eb00"
+"date": "2026-12-01",
+"hash": "28894758fae07137"
 },
 "https://dugout26.github.io/prosetup/players/cloud.html": {
-"date": "2026-11-25",
-"hash": "10f8ab511b6d06e0"
+"date": "2026-12-01",
+"hash": "5a36c8139a507527"
 },
 "https://dugout26.github.io/prosetup/players/clozer.html": {
-"date": "2026-11-22",
-"hash": "71de99e31ba2ea6d"
+"date": "2026-12-01",
+"hash": "dd655d2a4d99cf21"
 },
 "https://dugout26.github.io/prosetup/players/corejj.html": {
-"date": "2026-11-22",
-"hash": "885f6343df4c6651"
+"date": "2026-12-01",
+"hash": "f000d2c64da60b6f"
 },
 "https://dugout26.github.io/prosetup/players/cuzz.html": {
-"date": "2026-11-22",
-"hash": "c30a573f880a71b4"
+"date": "2026-12-01",
+"hash": "b63f69d6b61d23e0"
 },
 "https://dugout26.github.io/prosetup/players/deft.html": {
-"date": "2026-11-22",
-"hash": "fb50b4822f9c18cb"
+"date": "2026-12-01",
+"hash": "86b2763dab877af5"
 },
 "https://dugout26.github.io/prosetup/players/delight.html": {
-"date": "2026-11-24",
-"hash": "c9119bcf8116d39f"
+"date": "2026-12-01",
+"hash": "3a58bc65bd2721fa"
 },
 "https://dugout26.github.io/prosetup/players/deokdam.html": {
-"date": "2026-11-22",
-"hash": "e6a8dcf229ee60b5"
+"date": "2026-12-01",
+"hash": "e16b3ed62b93d691"
 },
 "https://dugout26.github.io/prosetup/players/diable.html": {
-"date": "2026-11-22",
-"hash": "ad6e8ec5345189fd"
+"date": "2026-12-01",
+"hash": "b7a7c177ba3d7351"
 },
 "https://dugout26.github.io/prosetup/players/doran.html": {
-"date": "2026-11-26",
-"hash": "5f619f539825d022"
+"date": "2026-12-01",
+"hash": "99d51b86c53c270a"
 },
 "https://dugout26.github.io/prosetup/players/dudu.html": {
-"date": "2026-11-22",
-"hash": "8c038c37d98739a1"
+"date": "2026-12-01",
+"hash": "ba1bcf9d23645664"
 },
 "https://dugout26.github.io/prosetup/players/duro.html": {
-"date": "2026-11-22",
-"hash": "3b37c040cbb516e4"
+"date": "2026-12-01",
+"hash": "9d85ce052eb7a55a"
 },
 "https://dugout26.github.io/prosetup/players/effort.html": {
-"date": "2026-11-22",
-"hash": "8058beac65ff7374"
+"date": "2026-12-01",
+"hash": "bd56f897adf3a829"
 },
 "https://dugout26.github.io/prosetup/players/elk.html": {
-"date": "2026-11-22",
-"hash": "173eb9aa29d08e64"
+"date": "2026-12-01",
+"hash": "16a3ef5bf312fc5d"
 },
 "https://dugout26.github.io/prosetup/players/faker.html": {
-"date": "2026-11-22",
-"hash": "f0b066ffdb301d44"
+"date": "2026-12-01",
+"hash": "45ce967cea7d722e"
 },
 "https://dugout26.github.io/prosetup/players/fenrir.html": {
-"date": "2026-11-22",
-"hash": "4b10e1df4fb46e19"
+"date": "2026-12-01",
+"hash": "84b6a0c93b599931"
 },
 "https://dugout26.github.io/prosetup/players/frog.html": {
-"date": "2026-11-22",
-"hash": "479a5bf70be57a37"
+"date": "2026-12-01",
+"hash": "65971e132152af83"
 },
 "https://dugout26.github.io/prosetup/players/gideon.html": {
-"date": "2026-11-22",
-"hash": "aa205677764a05b7"
+"date": "2026-12-01",
+"hash": "06f4f87e86406f2a"
 },
 "https://dugout26.github.io/prosetup/players/gumayusi.html": {
-"date": "2026-11-22",
-"hash": "1a6095b09f749e6a"
+"date": "2026-12-01",
+"hash": "95e752979e046e95"
 },
 "https://dugout26.github.io/prosetup/players/hans-sama.html": {
-"date": "2026-11-22",
-"hash": "4a4ea89f894ca14f"
+"date": "2026-12-01",
+"hash": "f1d6aad83af56a0b"
 },
 "https://dugout26.github.io/prosetup/players/inspired.html": {
-"date": "2026-11-22",
-"hash": "84f66a6fd6c63cfe"
+"date": "2026-12-01",
+"hash": "c2309f9f96c75528"
 },
 "https://dugout26.github.io/prosetup/players/kanavi.html": {
-"date": "2026-11-22",
-"hash": "18e84010f3fc3249"
+"date": "2026-12-01",
+"hash": "589ee23137b745e4"
 },
 "https://dugout26.github.io/prosetup/players/kellin.html": {
-"date": "2026-11-22",
-"hash": "3fb43ea78eb3f34a"
+"date": "2026-12-01",
+"hash": "050bbccf0d6ce18f"
 },
 "https://dugout26.github.io/prosetup/players/keria.html": {
-"date": "2026-11-25",
-"hash": "29fb6289d2735cc6"
+"date": "2026-12-01",
+"hash": "b9aa95808c2f8d8d"
 },
 "https://dugout26.github.io/prosetup/players/kiin.html": {
-"date": "2026-11-22",
-"hash": "a49088d7373ac99f"
+"date": "2026-12-01",
+"hash": "450f6d40da7546e0"
 },
 "https://dugout26.github.io/prosetup/players/kingen.html": {
-"date": "2026-11-22",
-"hash": "2d110627173fdf3a"
+"date": "2026-12-01",
+"hash": "b55f2b9c729b63e8"
 },
 "https://dugout26.github.io/prosetup/players/knight.html": {
-"date": "2026-11-22",
-"hash": "f194baee7fd5767e"
+"date": "2026-12-01",
+"hash": "1a8a22f5e5ccc4b6"
 },
 "https://dugout26.github.io/prosetup/players/lehends.html": {
-"date": "2026-11-22",
-"hash": "6998429f8c711e92"
+"date": "2026-12-01",
+"hash": "bc3d58187de4d71a"
 },
 "https://dugout26.github.io/prosetup/players/lucid.html": {
-"date": "2026-11-25",
-"hash": "b17c554127222358"
+"date": "2026-12-01",
+"hash": "624178d85e413862"
 },
 "https://dugout26.github.io/prosetup/players/namgung.html": {
-"date": "2026-11-22",
-"hash": "1a08174bbe1732bc"
+"date": "2026-12-01",
+"hash": "77cd2817fc393e65"
+},
+"https://dugout26.github.io/prosetup/players/noah.html": {
+"date": "2026-12-01",
+"hash": "85f58eba64bb0b49"
 },
 "https://dugout26.github.io/prosetup/players/oner.html": {
-"date": "2026-11-22",
-"hash": "2ebf3495d804db79"
+"date": "2026-12-01",
+"hash": "fb024dd3ac389ac0"
 },
 "https://dugout26.github.io/prosetup/players/perfect.html": {
-"date": "2026-11-26",
-"hash": "7ce36c64bf284232"
+"date": "2026-12-01",
+"hash": "95057af8ed610e1c"
 },
 "https://dugout26.github.io/prosetup/players/peter.html": {
-"date": "2026-11-22",
-"hash": "ff3eef7619d8e871"
+"date": "2026-12-01",
+"hash": "6791f0715a31fc38"
 },
 "https://dugout26.github.io/prosetup/players/peyz.html": {
-"date": "2026-11-22",
-"hash": "16eae87518df5e56"
+"date": "2026-12-01",
+"hash": "b02670a259c2b3b5"
 },
 "https://dugout26.github.io/prosetup/players/pyosik.html": {
-"date": "2026-11-22",
-"hash": "2526c0625c4b2695"
+"date": "2026-12-01",
+"hash": "eeae90102f55a8a9"
 },
 "https://dugout26.github.io/prosetup/players/raptor.html": {
-"date": "2026-11-22",
-"hash": "f1066491e23db0bf"
+"date": "2026-12-01",
+"hash": "688c78921449f980"
 },
 "https://dugout26.github.io/prosetup/players/roamer.html": {
-"date": "2026-11-22",
-"hash": "9731a4eb4970a63b"
+"date": "2026-12-01",
+"hash": "a51e131e16c38b13"
 },
 "https://dugout26.github.io/prosetup/players/rookie.html": {
-"date": "2026-11-22",
-"hash": "886afdd080f30c90"
+"date": "2026-12-01",
+"hash": "bb61cf0fa9c27929"
 },
 "https://dugout26.github.io/prosetup/players/ruler.html": {
-"date": "2026-11-22",
-"hash": "5418e3e6723787c6"
+"date": "2026-12-01",
+"hash": "fa737190f108a018"
 },
 "https://dugout26.github.io/prosetup/players/scout.html": {
-"date": "2026-11-22",
-"hash": "bacc440c1e3b631d"
+"date": "2026-12-01",
+"hash": "cee195ebea5996ad"
 },
 "https://dugout26.github.io/prosetup/players/setab.html": {
-"date": "2026-11-22",
-"hash": "6d6e64086a6804dd"
+"date": "2026-12-01",
+"hash": "fe99ec08fe00b848"
 },
 "https://dugout26.github.io/prosetup/players/sharvel.html": {
-"date": "2026-11-25",
-"hash": "ac9ab0204d756158"
+"date": "2026-12-01",
+"hash": "63821d9602335182"
 },
 "https://dugout26.github.io/prosetup/players/showmaker.html": {
-"date": "2026-11-25",
-"hash": "38bbcca84b64733e"
+"date": "2026-12-01",
+"hash": "c77da0ba9d8f7581"
 },
 "https://dugout26.github.io/prosetup/players/siwoo.html": {
-"date": "2026-11-26",
-"hash": "500208e09212d4f5"
+"date": "2026-12-01",
+"hash": "9bd16e300be92a3d"
 },
 "https://dugout26.github.io/prosetup/players/smash.html": {
-"date": "2026-11-22",
-"hash": "a0027d83c08285c6"
+"date": "2026-12-01",
+"hash": "9eed286f9fcfbce9"
 },
 "https://dugout26.github.io/prosetup/players/sponge.html": {
-"date": "2026-11-22",
-"hash": "5b950388c714a197"
+"date": "2026-12-01",
+"hash": "8077aeba8f518d89"
 },
 "https://dugout26.github.io/prosetup/players/taeyoon.html": {
-"date": "2026-11-22",
-"hash": "065f755f14ad7253"
+"date": "2026-12-01",
+"hash": "9163a24864c9f083"
 },
 "https://dugout26.github.io/prosetup/players/tarzan.html": {
-"date": "2026-11-22",
-"hash": "04d940c265a26e1e"
+"date": "2026-12-01",
+"hash": "bb783d4a369db59d"
 },
 "https://dugout26.github.io/prosetup/players/teddy.html": {
-"date": "2026-11-22",
-"hash": "e0c7a9bac4e40aa4"
+"date": "2026-12-01",
+"hash": "5713a17289a3fd8f"
 },
 "https://dugout26.github.io/prosetup/players/thanatos.html": {
-"date": "2026-11-26",
-"hash": "eae2c940e99b1b56"
+"date": "2026-12-01",
+"hash": "e125b29611f6c3c2"
 },
 "https://dugout26.github.io/prosetup/players/theshy.html": {
-"date": "2026-11-22",
-"hash": "a512aac150eca018"
+"date": "2026-12-01",
+"hash": "922a76e236e8a8e0"
 },
 "https://dugout26.github.io/prosetup/players/ucal.html": {
-"date": "2026-11-22",
-"hash": "0f690b983958abff"
+"date": "2026-12-01",
+"hash": "bfcb2cf0ade1e139"
 },
 "https://dugout26.github.io/prosetup/players/vicla.html": {
-"date": "2026-11-22",
-"hash": "592979b0035d607d"
+"date": "2026-12-01",
+"hash": "7ff41b690bbbe6f6"
 },
 "https://dugout26.github.io/prosetup/players/vincenzo.html": {
-"date": "2026-11-22",
-"hash": "7bbf945e651afa57"
+"date": "2026-12-01",
+"hash": "6e55a2cde7e0e163"
 },
 "https://dugout26.github.io/prosetup/players/viper.html": {
-"date": "2026-11-22",
-"hash": "9842f07a666670fb"
+"date": "2026-12-01",
+"hash": "5e0a4043eef8770d"
 },
 "https://dugout26.github.io/prosetup/players/willer.html": {
-"date": "2026-11-22",
-"hash": "c9181f2bf16e6a55"
+"date": "2026-12-01",
+"hash": "177327a4dce893e7"
 },
 "https://dugout26.github.io/prosetup/players/zeka.html": {
-"date": "2026-11-22",
-"hash": "cee626dfe1b94d01"
+"date": "2026-12-01",
+"hash": "f35015cba272f389"
 },
 "https://dugout26.github.io/prosetup/players/zeus.html": {
-"date": "2026-11-26",
-"hash": "5340c86ce22d8d69"
+"date": "2026-12-01",
+"hash": "ef77b5003812eb23"
 },
 "https://dugout26.github.io/prosetup/rankings.html": {
-"date": "2026-11-26",
-"hash": "e6d2032ae5c42e7a"
+"date": "2026-12-01",
+"hash": "093276113521319b"
 },
 "https://dugout26.github.io/prosetup/stove-2027.html": {
-"date": "2026-11-26",
-"hash": "f278771d23387a28"
+"date": "2026-12-01",
+"hash": "ebef61fd140e12bc"
 },
 "https://dugout26.github.io/prosetup/submit.html": {
-"date": "2026-11-26",
-"hash": "9967e96af3f4aefd"
+"date": "2026-12-01",
+"hash": "ad2c5eba963e78fd"
 },
 "https://dugout26.github.io/prosetup/teams/bnk.html": {
-"date": "2026-11-26",
-"hash": "6bbf3a4c5f8a71b0"
+"date": "2026-12-01",
+"hash": "cbba11a2b81decd9"
 },
 "https://dugout26.github.io/prosetup/teams/bro.html": {
-"date": "2026-11-26",
-"hash": "2bcbb3cf492f1ad2"
+"date": "2026-12-01",
+"hash": "d9225a642f6059e4"
 },
 "https://dugout26.github.io/prosetup/teams/dk.html": {
-"date": "2026-11-26",
-"hash": "abee0f4f10efe193"
+"date": "2026-12-01",
+"hash": "f73280e43679964f"
 },
 "https://dugout26.github.io/prosetup/teams/dns.html": {
-"date": "2026-11-26",
-"hash": "6eea97f53fbf8eb8"
+"date": "2026-12-01",
+"hash": "e98e904aedad03d9"
 },
 "https://dugout26.github.io/prosetup/teams/gen.html": {
-"date": "2026-11-26",
-"hash": "8eab5f391bd8da8b"
+"date": "2026-12-01",
+"hash": "16b8024b4af99223"
 },
 "https://dugout26.github.io/prosetup/teams/hle.html": {
-"date": "2026-11-26",
-"hash": "e0abc3340fb08c6c"
+"date": "2026-12-01",
+"hash": "17d37ca9ee2bf277"
 },
 "https://dugout26.github.io/prosetup/teams/krx.html": {
-"date": "2026-11-26",
-"hash": "87f5b1ad7eadcddf"
+"date": "2026-12-01",
+"hash": "f86f54c60b765bf3"
 },
 "https://dugout26.github.io/prosetup/teams/kt.html": {
-"date": "2026-11-26",
-"hash": "eb85c5e882e0bb9d"
+"date": "2026-12-01",
+"hash": "045a30a7dc0eaad5"
 },
 "https://dugout26.github.io/prosetup/teams/ns.html": {
-"date": "2026-11-26",
-"hash": "39225f67706e5d73"
+"date": "2026-12-01",
+"hash": "5834cfc6df214832"
 },
 "https://dugout26.github.io/prosetup/teams/t1.html": {
-"date": "2026-11-26",
-"hash": "3db135358e76bc58"
+"date": "2026-12-01",
+"hash": "f15dd1eb429922d3"
 },
 "https://dugout26.github.io/prosetup/thanks.html": {
-"date": "2026-11-22",
-"hash": "d529ded6eb104d5b"
+"date": "2026-12-01",
+"hash": "6029d17fefce75bf"
 },
 "https://dugout26.github.io/prosetup/tools/sens.html": {
 "date": "2026-11-22",
