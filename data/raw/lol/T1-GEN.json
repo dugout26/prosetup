@@ -39,7 +39,7 @@
        "settings": {"dpi": null, "in_game_sens": null, "resolution": null}},
       {"nickname": "Keria", "name_kr": "케리아", "role": "support",
        "gear": {
-         "mouse": {"value": "Logitech G PRO X Superlight 2 (Magenta)", "source": "https://specs.gg/Keria", "confidence": "medium", "note": "specs.gg 'Updated December 2026' 기준(이전 표기: Logitech G Pro X2 Superstrike)"},
+         "mouse": {"value": "Logitech G Pro X Superlight 2 (Magenta)", "source": "https://specs.gg/Keria", "confidence": "medium", "note": "specs.gg 'Updated December 2026' 기준(이전 표기: Logitech G Pro X2 Superstrike)"},
          "keyboard": {"value": "Corsair K70 RGB MK.2", "source": "https://prosettings.net/players/keria/", "confidence": "medium"},
          "monitor": null, "headset": null,
          "mousepad": {"value": "Razer Goliathus Speed Cosmic", "source": "https://prosettings.net/players/keria/", "confidence": "medium"}},

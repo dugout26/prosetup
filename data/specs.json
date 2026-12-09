@@ -1,0 +1,282 @@
+{
+ "_note": "제조사 공식 제품 페이지에서 확인한 제원. source=공식 URL, checked=확인일. 확인 못 한 필드는 넣지 않았다.",
+ "checked": "2026-12-09",
+ "products": {
+  "Logitech G Pro X Superlight 2": {
+   "source": "https://logitechg.com/products/gaming-mice/pro-x2-superlight-wireless-mouse.html",
+   "checked": "2026-12-09",
+   "fields": {
+    "weight_g": 60,
+    "sensor": "HERO 2",
+    "max_dpi": 44000,
+    "polling_hz": "최대 8000 (제조사 표기 up to 8 kHz)",
+    "connection": "LIGHTSPEED 무선"
+   }
+  },
+  "Razer Viper V4 Pro": {
+   "source": "https://www.razer.com/gaming-mice/razer-viper-v4-pro",
+   "checked": "2026-12-09",
+   "fields": {
+    "weight_g": 49,
+    "sensor": "Razer Focus Pro 50K Optical Sensor Gen-3",
+    "max_dpi": 50000,
+    "polling_hz": "무선 최대 8000 (유선 표기 없음)",
+    "connection": "Razer HyperSpeed Wireless Gen-2 (HyperPolling 동글)",
+    "buttons": 6,
+    "shape": "우손 좌우대칭"
+   }
+  },
+  "Logitech G Pro X2 Superstrike": {
+   "source": "https://www.logitechg.com/en-us/shop/p/pro-x2-superstrike-mouse",
+   "checked": "2026-12-09",
+   "fields": {
+    "sensor": "HERO 2",
+    "max_dpi": 44000,
+    "connection": "LIGHTSPEED 무선"
+   }
+  },
+  "Razer Viper V3 Pro": {
+   "source": "https://www.razer.com/gaming-mice/razer-viper-v3-pro",
+   "checked": "2026-12-09",
+   "fields": {
+    "weight_g": 54,
+    "sensor": "Razer Focus Pro 35K Optical Sensor Gen-2",
+    "max_dpi": 35000,
+    "polling_hz": "무선 최대 8000 (유선 표기 없음)",
+    "connection": "Razer HyperSpeed Wireless (동글), USB-C 충전",
+    "buttons": 8,
+    "shape": "우손 좌우대칭"
+   }
+  },
+  "Logitech G Pro X Superlight": {
+   "source": "https://www.logitech.com/en-in/shop/p/pro-x-superlight-wireless-mouse.910-005944",
+   "checked": "2026-12-09",
+   "fields": {
+    "weight_g": "63 미만 (제조사 표기 less than 63 g)",
+    "sensor": "HERO 25K",
+    "connection": "LIGHTSPEED 무선"
+   }
+  },
+  "Razer DeathAdder V4 Pro": {
+   "source": "https://www.razer.com/gaming-mice/razer-deathadder-v4-pro",
+   "checked": "2026-12-09",
+   "fields": {
+    "weight_g": 57,
+    "sensor": "Razer Focus Pro 45K Optical Sensor Gen-2",
+    "max_dpi": 45000,
+    "polling_hz": "최대 8000 (유무선 모두 HyperPolling 8000Hz로 표기)",
+    "connection": "유선·무선 (HyperSpeed Wireless Gen-2 동글)",
+    "buttons": 8,
+    "shape": "우손 에르고노믹"
+   }
+  },
+  "Logitech G305": {
+   "source": "https://www.logitech.com/en-in/shop/p/g305-lightspeed-wireless-gaming-mouse.910-005282",
+   "checked": "2026-12-09",
+   "fields": {
+    "sensor": "HERO",
+    "max_dpi": 12000,
+    "connection": "LIGHTSPEED 무선"
+   }
+  },
+  "Logitech G Pro Wireless": {
+   "source": "https://www.logitechg.com/en-us/shop/p/pro-wireless-mouse",
+   "checked": "2026-12-09",
+   "fields": {
+    "weight_g": 80,
+    "sensor": "HERO 25K",
+    "max_dpi": 25600,
+    "polling_hz": "1000 (제조사 표기 1 ms report rate)",
+    "connection": "LIGHTSPEED 무선"
+   }
+  },
+  "Wooting 60HE v2": {
+   "source": "https://wooting.io/wooting-60he-v2",
+   "checked": "2026-12-09",
+   "fields": {
+    "layout": "60% (ANSI/ISO)",
+    "switch": "Lekker Tikken Medium (홀 이펙트)",
+    "actuation": "0.1~4.0mm, 0.1mm 단위, 키별 설정",
+    "polling_hz": "최대 8000 (Wootility에서 1000~8000 설정)",
+    "connection": "유선 USB-C",
+    "weight_g": "알루미늄 케이스 945 / ABS 케이스 606"
+   }
+  },
+  "Wooting 60HE+": {
+   "source": "https://wooting.io/wooting-60he",
+   "checked": "2026-12-09",
+   "fields": {
+    "layout": "60% (ANSI/ISO)",
+    "switch": "Lekker L60s",
+    "actuation": "0.1~4.0mm, 0.1mm 단위, 키별 설정",
+    "connection": "유선 USB-C to USB-A 2.0m",
+    "weight_g": 605
+   }
+  },
+  "Wooting 80HE": {
+   "source": "https://wooting.io/wooting-80he",
+   "checked": "2026-12-09",
+   "fields": {
+    "layout": "80% (ANSI/ISO/JIS)",
+    "switch": "Lekker L60 V2 (홀 이펙트)",
+    "actuation": "0.1~4.0mm, 0.1mm 단위",
+    "polling_hz": "최대 8000 (Wootility에서 1000~8000 설정)",
+    "connection": "유선 USB-C",
+    "weight_g": "PCR ABS 790 / 아연합금 2160"
+   }
+  },
+  "ASUS ROG Falchion Ace 75 HE": {
+   "source": "https://rog.asus.com/us/keyboards/keyboards/aura-rgb/rog-falchion-ace-75-he/spec/",
+   "checked": "2026-12-09",
+   "fields": {
+    "switch": "ROG HFX V2 / HFX V2X Magnetic Switch",
+    "connection": "유선 USB 2.0 (Type-C to Type-A)"
+   }
+  },
+  "Razer Huntsman V3 Pro TKL": {
+   "source": "https://www.razer.com/gaming-keyboards/razer-huntsman-v3-pro-tenkeyless",
+   "checked": "2026-12-09",
+   "fields": {
+    "layout": "TKL(텐키리스)",
+    "switch": "Razer Analog Optical Switches Gen-2",
+    "actuation": "0.1~4.0mm 조절, 40 G 작동력, Rapid Trigger Mode"
+   }
+  },
+  "Logitech G Pro X TKL": {
+   "source": "https://www.logitechg.com/en-us/shop/p/pro-x-tkl-wireless-keyboard",
+   "checked": "2026-12-09",
+   "fields": {
+    "layout": "TKL(텐키리스)",
+    "switch": "기계식 (택타일·클릭·리니어 선택)",
+    "connection": "LIGHTSPEED 무선 (페이지에 Bluetooth도 표기)"
+   }
+  },
+  "SteelSeries Apex Pro TKL Gen 3": {
+   "source": "https://steelseries.com/gaming-keyboards/apex-pro-tkl-gen-3",
+   "checked": "2026-12-09",
+   "fields": {
+    "switch": "OmniPoint 3.0 어저스터블 홀 이펙트",
+    "actuation": "0.1~4.0mm 조절",
+    "connection": "유선 (탈착식 USB Type-C 케이블)"
+   }
+  },
+  "ZOWIE XL2566X+": {
+   "source": "https://zowie.benq.com/en-us/monitor/xl2566x-plus.html",
+   "checked": "2026-12-09",
+   "fields": {
+    "size_inch": 24.1,
+    "panel": "TN (New Fast TN)",
+    "refresh_hz": 400,
+    "resolution": "1920x1080 (DP 1.4에서 400Hz, 콘솔 HDMI 2.0 120Hz)",
+    "response_ms": "수치 표기 없음 (Fast liquid crystal: Yes)"
+   }
+  },
+  "ZOWIE XL2546K": {
+   "source": "https://zowie.benq.eu/en-eu/monitor/xl2546k.html",
+   "checked": "2026-12-09",
+   "fields": {
+    "size_inch": 24.5,
+    "panel": "TN",
+    "refresh_hz": 240,
+    "resolution": "1920x1080 (HDMI 2.0/DP 1.2에서 240Hz, 콘솔 120Hz)",
+    "response_ms": "수치 표기 없음 (제조사가 업계 표준 측정 부재를 이유로 응답속도 수치를 표기하지 않는다고 명시)"
+   }
+  },
+  "ZOWIE XL2586X+": {
+   "source": "https://zowie.benq.com/en-us/monitor/xl2586x-plus.html",
+   "checked": "2026-12-09",
+   "fields": {
+    "size_inch": 24.1,
+    "panel": "TN (New Fast TN)",
+    "refresh_hz": 600,
+    "resolution": "1920x1080 (HDMI 2.1/DP 1.4에서 600Hz, 콘솔 120Hz)",
+    "response_ms": "수치 표기 없음 (Fast liquid crystal: Yes)"
+   }
+  },
+  "LG UltraGear 25GR75FG": {
+   "source": "https://www.lge.co.kr/monitors/25gr75fg",
+   "checked": "2026-12-09",
+   "fields": {
+    "size_inch": "24.5 (62.1cm, 제품명 25)",
+    "panel": "IPS",
+    "refresh_hz": "HDMI 2.0 최대 240 / DisplayPort 1.4 최대 360",
+    "resolution": "1920x1080",
+    "response_ms": "1 (GtG, Faster 모드 기준)"
+   }
+  },
+  "SONY INZONE M10S": {
+   "source": "https://www.sony.jp/inzone/special/M10series/",
+   "checked": "2026-12-09",
+   "fields": {
+    "size_inch": "27 (24.5인치 모드 선택 가능)",
+    "panel": "OLED(유기 EL)",
+    "refresh_hz": "최대 480",
+    "resolution": "QHD (24.5인치 모드는 2368x1332 PC 전용 또는 FHD 선택)",
+    "response_ms": "0.03 (GtG 표기)"
+   }
+  },
+  "Razer BlackShark V3 Pro": {
+   "source": "https://www.razer.com/gaming-headsets/razer-blackshark-v3-pro",
+   "checked": "2026-12-09",
+   "fields": {
+    "type": "무선+유선 겸용 (2.4GHz HyperSpeed Gen-2, 블루투스, USB, 3.5mm)",
+    "driver_mm": 50,
+    "battery_h": 70
+   }
+  },
+  "HyperX Cloud II": {
+   "source": "https://supportcenter.hyperx.com/articles/cloud-ii/cloud-ii-specifications/69209b1772a3bb665a2a7e5a",
+   "checked": "2026-12-09",
+   "fields": {
+    "type": "유선 (3.5mm, USB 컨트롤 박스)",
+    "driver_mm": 53,
+    "weight_g": "320 (마이크·케이블 포함)"
+   }
+  },
+  "Razer BlackShark V2 Pro": {
+   "source": "https://www.razer.com/gaming-headsets/razer-blackshark-v2-pro",
+   "checked": "2026-12-09",
+   "fields": {
+    "type": "무선 (2.4GHz HyperSpeed, 블루투스 5.2)",
+    "driver_mm": 50,
+    "weight_g": 320,
+    "battery_h": 70
+   }
+  },
+  "Logitech G PRO X 2 LIGHTSPEED": {
+   "source": "https://www.logitechg.com/en-us/shop/p/pro-x-2-wireless-headset",
+   "checked": "2026-12-09",
+   "fields": {
+    "type": "무선+유선 겸용 (LIGHTSPEED, 블루투스, 3.5mm)",
+    "driver_mm": 50,
+    "battery_h": 50
+   }
+  },
+  "Razer Gigantus V2": {
+   "source": "https://www.razer.com/gaming-mouse-mats/razer-gigantus-v2",
+   "checked": "2026-12-09",
+   "fields": {
+    "size_mm": "대표 Large 450x400 (Medium 360x275, XXL 940x410, 3XL 1200x550)",
+    "thickness_mm": "3 (M·L), 4 (XXL·3XL)",
+    "surface": "텍스처드 마이크로위브 천"
+   }
+  },
+  "Artisan Ninja FX Zero Soft": {
+   "source": "https://artisan-jp.com/global/fx-zero",
+   "checked": "2026-12-09",
+   "fields": {
+    "size_mm": "대표 L 420x330 (S 240x210, M 310x240, XL 490x420, XXL 500x490)",
+    "thickness_mm": 4,
+    "surface": "폴리에스터 100% 텍스처드 천"
+   }
+  },
+  "Logitech G740": {
+   "source": "https://www.logitechg.com/en-us/shop/p/g740-large-cloth-mouse-pad",
+   "checked": "2026-12-09",
+   "fields": {
+    "thickness_mm": 5,
+    "surface": "텍스처드 천, 고무 하단"
+   }
+  }
+ }
+}
