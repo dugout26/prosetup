@@ -31,7 +31,8 @@ p a, li a, td a, .sub a { text-decoration: underline; text-decoration-color: var
 p a:hover, li a:hover, td a:hover, .sub a:hover { text-decoration-color: var(--acc); }
 img { max-width: 100%; }
 :focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; border-radius: var(--r-s); }
-.num, .mono, td.num, .set .v, .scale-v { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.num, .mono, td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.set .v, .scale-v, .specline { font-variant-numeric: tabular-nums; }
 .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px 64px; }
 
 /* 헤더 */
@@ -41,7 +42,7 @@ img { max-width: 100%; }
 .logo svg { width: 20px; height: 20px; color: var(--acc); flex: none; }
 .mainnav { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin-left: auto; }
 .mainnav::-webkit-scrollbar { display: none; }
-.mainnav a { font-size: 14px; font-weight: 500; color: var(--tx2); padding: 8px 12px; border-radius: var(--r-m); white-space: nowrap;
+.mainnav a { font-size: 14px; font-weight: 500; color: var(--tx2); padding: 8px 10px; border-radius: var(--r-m); white-space: nowrap;
              transition: color var(--d-fast) var(--ease), background-color var(--d-fast) var(--ease); }
 .mainnav a:hover { color: var(--tx); background: var(--raised); }
 .mainnav a[aria-current] { color: var(--tx); background: var(--raised); }
@@ -68,7 +69,8 @@ h3.lg { font-size: 13px; color: var(--mut); font-weight: 500; margin: 16px 0 8px
 .more a { text-decoration: underline; text-decoration-color: var(--line2); text-underline-offset: 3px; }
 
 /* 첫 화면 */
-.hero { padding: 40px 0 8px; }
+.hero { margin-top: 0; padding: 24px 0 0; }
+@media (min-width: 720px) { .hero { padding-top: 40px; } }
 .hero h1 { font-size: clamp(30px, 8vw, 48px); line-height: 1.18; letter-spacing: -.03em; max-width: 14em; margin-bottom: 16px; }
 .hero .sub { font-size: 17px; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
@@ -118,8 +120,8 @@ h2.region { font-size: 14px; font-weight: 700; color: var(--tx2); margin: 40px 0
 .fact .v { font-size: 20px; font-weight: 500; margin-top: 2px; font-family: var(--mono); font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
 .fact .v small { font-size: 12.5px; color: var(--mut); font-family: var(--sans); }
 .fact .d { font-size: 12.5px; color: var(--tx2); margin-top: 2px; }
-.settings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-l); overflow: hidden; }
-.set { background: var(--card); padding: 12px 16px; }
+.settings { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--card); border: 1px solid var(--line); border-radius: var(--r-l); overflow: hidden; }
+.set { padding: 12px 16px; box-shadow: inset -1px -1px 0 var(--line); }
 .set .k { font-size: 12.5px; color: var(--mut); }
 .set .v { font-size: 18px; font-weight: 500; margin-top: 2px; letter-spacing: -.01em; }
 .set .v.unknown { color: var(--mut); font-size: 14px; font-family: var(--sans); }
@@ -148,7 +150,7 @@ h2.region { font-size: 14px; font-weight: 700; color: var(--tx2); margin: 40px 0
 .conf { font-size: 12px; color: var(--mut); flex: none; }
 .conf::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--mut); margin-right: 6px; vertical-align: 1px; }
 .conf.high::before { background: var(--ok); } .conf.low::before { background: var(--bad); }
-.specline { flex-basis: 100%; font-size: 13px; color: var(--tx2); font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.specline { flex-basis: 100%; font-size: 14px; color: var(--tx2); }
 .badge { font-size: 12px; color: var(--mut); border: 1px solid var(--line2); border-radius: var(--r-s); padding: 0 6px; flex: none; }
 .ctarow { flex-basis: 100%; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .ctahint { font-size: 12.5px; color: var(--mut); }
@@ -194,6 +196,8 @@ details.pnotes summary { font-size: 13px; color: var(--mut); cursor: pointer; }
 .cmp th { font-size: 12.5px; color: var(--mut); text-align: left; padding: 8px 8px 8px 0; font-weight: 500; white-space: nowrap; }
 .cmp td { padding: 12px 8px 12px 0; border-top: 1px solid var(--line); vertical-align: middle; font-size: 14px; }
 .cmp thead + tbody tr:first-child td, .cmp tbody tr:first-child td { border-top-color: var(--line); }
+.cmp td:first-child, .cmp th:first-child { white-space: nowrap; }
+.cmp td.pn:first-child { white-space: normal; }
 .cmp td.rk { color: var(--mut); width: 24px; font-family: var(--mono); }
 .cmp td.pn { display: flex; gap: 12px; align-items: center; }
 .cmp td.num { width: 88px; position: relative; white-space: nowrap; }
@@ -244,7 +248,7 @@ nav.gnav a.hot { color: var(--acc-ink); }
 
 /* 가이드 본문 */
 .prose { max-width: 38em; }
-.prose h2 { margin-top: 48px; } .prose p { margin: 0 0 16px; line-height: 1.85; } .prose ul { margin: 0 0 16px 20px; line-height: 1.85; } .prose li { margin-bottom: 4px; }
+.prose h2 { margin-top: 48px; } .prose p { margin: 0 0 16px; line-height: 1.85; } .prose ul, .prose ol { margin: 0 0 16px 20px; line-height: 1.85; } .prose li { margin-bottom: 4px; }
 .prose b { font-weight: 700; }
 .toc { border: 1px solid var(--line); border-radius: var(--r-l); padding: 12px 16px; margin: 0 0 24px; background: var(--card); max-width: 38em; }
 .toc b { font-size: 13px; color: var(--mut); font-weight: 500; } .toc ol { margin: 4px 0 0 20px; font-size: 14.5px; line-height: 1.9; }
@@ -290,9 +294,9 @@ footer .fnav { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 12p
 footer .fnav a { color: var(--tx2); padding: 4px 0; } footer .fnav a:hover { color: var(--tx); }
 
 @media (max-width: 520px) {
-  .top .in { gap: 12px; } .settings { grid-template-columns: 1fr 1fr; }
+  .top .in { gap: 8px; } .mainnav a { padding: 8px 8px; } .logo { font-size: 17px; } .settings { grid-template-columns: 1fr 1fr; }
   .item .cat { width: 100%; } .item .imain { flex: 1 1 calc(100% - 76px); }
-  .item .buy { margin-left: auto; } .buy.big { flex: 1 1 100%; }
+  .item .buy { margin-left: auto; }
   .ctahint { flex-basis: 100%; } .rankrow { flex-wrap: wrap; } .rankrow .info { flex: 1 1 calc(100% - 84px); }
   .cmp td.num { width: 64px; }
 }

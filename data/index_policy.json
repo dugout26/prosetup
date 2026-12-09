@@ -1,0 +1,21 @@
+{
+ "min_chars": 1000,
+ "indexed": 400,
+ "noindex": [
+  "https://dugout26.github.io/prosetup/contact.html",
+  "https://dugout26.github.io/prosetup/data.html",
+  "https://dugout26.github.io/prosetup/gear/alienware-aw2523hf.html",
+  "https://dugout26.github.io/prosetup/gear/corsair-hs80-rgb-usb.html",
+  "https://dugout26.github.io/prosetup/gear/hyperx-cloud-alpha.html",
+  "https://dugout26.github.io/prosetup/gear/pulsar-es-jupiter-pro.html",
+  "https://dugout26.github.io/prosetup/gear/pulsar-es-pd170.html",
+  "https://dugout26.github.io/prosetup/gear/sennheiser-game-zero.html",
+  "https://dugout26.github.io/prosetup/gear/zowie-g-sr-iii.html",
+  "https://dugout26.github.io/prosetup/gear/zowie-h-sr-se-blue-ii.html",
+  "https://dugout26.github.io/prosetup/gear/zowie-xl2586x-monitor.html",
+  "https://dugout26.github.io/prosetup/players/teddy.html",
+  "https://dugout26.github.io/prosetup/teams/bnk.html",
+  "https://dugout26.github.io/prosetup/teams/bro.html"
+ ],
+ "guides": 26
+}

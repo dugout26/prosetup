@@ -6,6 +6,7 @@ LoL은 path="" 라서 기존 URL(사이트 루트)을 그대로 유지한다.
 쿠팡 링크·이미지: data/products.json 카탈로그에서 표기(alias) 매칭으로 해석.
 """
 import hashlib
+import sys
 import html
 import json
 import re
@@ -20,7 +21,7 @@ VERIFY_NAVER = "1ab45d31cde3f73947c4a0e13af5513ec0dc4179"
 # 구글 폼(사진·영상 첨부 가능, 구글 로그인 필요). 없으면 사이트 내 폼만 노출.
 # 제보 메일·FormSubmit 엔드포인트. 익명 문자열(https://formsubmit.co/<랜덤>)을 받으면 FORMSUBMIT_ENDPOINT에 넣는다.
 # None이면 로그인 없는 폼을 숨기고 구글 폼 안내만 남긴다(운영 메일이 폼 action에 평문으로 노출되지 않게).
-CONTACT_EMAIL = "dugout26.gm@gmail.com"
+ISSUES_URL = "https://github.com/dugout26/prosetup/issues/new"
 FORMSUBMIT_ENDPOINT = None
 GFORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeGvN8f2idXK5TKF7at_2xBPxCVfEoxOBLXEubcZGwWNqUtXw/viewform"
 
@@ -165,259 +166,11 @@ def alternatives(prod, name, cat, usage, limit=2):
         out += cands[:limit - len(out)]
     return reason, out[:limit]
 
-CSS = """
-* { margin: 0; padding: 0; box-sizing: border-box; }
-:root { --bg: #0E1117; --card: #161B24; --tx: #EDEFF3; --mut: #9BA3AF; --gold: #E8C36B;
-        --line: rgba(255,255,255,0.09); }
-body { font-family: Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', -apple-system, sans-serif;
-       background: var(--bg); color: var(--tx); line-height: 1.6; -webkit-font-smoothing: antialiased; }
-a { color: inherit; text-decoration: none; }
-.wrap { max-width: 720px; margin: 0 auto; padding: 28px 18px 60px; }
-header.site { display: flex; align-items: baseline; gap: 10px; margin-bottom: 6px; }
-header.site .logo { font-size: 22px; font-weight: 900; }
-header.site .logo b { color: var(--gold); }
-header.site .tag { font-size: 12px; color: var(--mut); }
-.disc { font-size: 11.5px; color: var(--mut); background: var(--card); border: 1px solid var(--line);
-        border-radius: 8px; padding: 7px 11px; margin: 0 0 10px; }
-.updated { font-size: 12px; color: var(--mut); margin-bottom: 24px; }
-h1 { font-size: 24px; font-weight: 900; margin: 10px 0 4px; }
-.sub { color: var(--mut); font-size: 14px; margin-bottom: 22px; }
-.teamblock { margin-bottom: 26px; }
-.teamname { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 800;
-            margin-bottom: 10px; }
-.teamname i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
-.pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(126px, 1fr)); gap: 8px; }
-.pcell { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-         padding: 12px 14px; transition: border-color 0.15s; }
-.pcell:hover { border-color: rgba(232,195,107,0.5); }
-.pcell .nick { font-size: 15px; font-weight: 800; }
-.pcell .meta { font-size: 11.5px; color: var(--mut); margin-top: 2px; }
-.pcell .none { font-size: 10.5px; color: #566070; margin-top: 4px; }
-.crumb { font-size: 13px; color: var(--mut); margin-bottom: 18px; }
-.crumb a:hover { color: var(--gold); }
-.phead { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
-.phead h1 { margin: 0; font-size: 30px; }
-.phead .kr { font-size: 17px; color: var(--mut); }
-.rolechip { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
-            background: var(--card); border: 1px solid var(--line); color: var(--gold); }
-section { margin-top: 26px; }
-section h2 { font-size: 16px; font-weight: 800; margin-bottom: 12px; color: var(--gold); }
-.gear { display: flex; flex-direction: column; gap: 10px; }
-.item { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-        padding: 14px 16px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-.item .cat { width: 84px; flex: none; font-size: 12.5px; color: var(--mut); font-weight: 700; }
-.item .model { font-size: 15px; font-weight: 800; flex: 1; min-width: 160px; }
-.item .model.unknown { color: #566070; font-weight: 600; }
-.conf { font-size: 10.5px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line);
-        color: var(--mut); flex: none; }
-.conf.high { color: #51CF66; border-color: rgba(81,207,102,0.4); }
-.conf.low { color: #FFB4B4; border-color: rgba(255,107,107,0.3); }
-.buy { flex: none; font-size: 13px; font-weight: 800; padding: 8px 16px; border-radius: 9px;
-       background: var(--gold); color: #14171D; }
-.buy:hover { background: #F0D08A; }
-.settings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.set { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-       padding: 12px; text-align: center; }
-.set .k { font-size: 11.5px; color: var(--mut); }
-.set .v { font-size: 17px; font-weight: 900; margin-top: 3px; }
-.set .v.unknown { color: #566070; font-weight: 600; font-size: 13px; }
-.note { font-size: 12px; color: var(--mut); margin-top: 14px; line-height: 1.7; }
-.rankrow { display: flex; align-items: center; gap: 12px; background: var(--card);
-           border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; }
-.rankrow .rk { font-size: 20px; font-weight: 900; color: var(--gold); min-width: 34px; text-align: center; }
-.rankrow .rk.top1 { font-size: 24px; }
-.rankrow .info { flex: 1; min-width: 0; }
-.rankrow .pname { display: block; font-weight: 800; font-size: 15px; }
-.rankrow .users { display: block; font-size: 11.5px; color: var(--mut); margin-top: 4px; line-height: 1.6; }
-.rankrow .users a { color: #9BA3AF; border-bottom: 1px dotted #566070; }
-.rankrow .cnt { font-size: 13px; font-weight: 800; white-space: nowrap; }
-.rankbanner { display: block; background: linear-gradient(90deg, rgba(232,195,107,.14), rgba(232,195,107,.03));
-              border: 1px solid rgba(232,195,107,.35); border-radius: 12px; padding: 13px 16px;
-              margin: 16px 0 4px; font-weight: 800; font-size: 14.5px; }
-.rankbanner small { display: block; font-weight: 500; color: var(--mut); margin-top: 2px; font-size: 12px; }
-.item .imain { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-.item .thumb { flex: none; width: 62px; height: 62px; border-radius: 10px; background: #0B0E14;
-        border: 1px solid var(--line); object-fit: contain; }
-.pnotes { flex-basis: 100%; margin-top: 4px; padding-top: 12px; border-top: 1px dashed var(--line); }
-.pnotes .spec { font-size: 12px; color: var(--gold); font-weight: 700; margin-bottom: 8px; }
-.pnotes ul { list-style: none; display: flex; flex-direction: column; gap: 4px; }
-.pnotes li { font-size: 12.5px; color: var(--mut); line-height: 1.6; padding-left: 18px; position: relative; }
-.pnotes li::before { position: absolute; left: 0; font-weight: 800; }
-.pnotes li.pro::before { content: "＋"; color: #51CF66; }
-.pnotes li.con::before { content: "－"; color: #FF8787; }
-.rankrow .thumb { flex: none; width: 46px; height: 46px; border-radius: 8px; background: #0B0E14;
-        border: 1px solid var(--line); object-fit: contain; }
-.tipbox { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-        padding: 16px 18px; margin-bottom: 12px; font-size: 13.5px; line-height: 1.85; color: var(--mut); }
-.tipbox b { color: var(--tx); }
-.tipbox ol, .tipbox ul { margin: 8px 0 0 18px; }
-.tipbox li { margin-bottom: 5px; }
-.rform { display: flex; flex-direction: column; gap: 12px; margin-top: 6px; }
-.rform label { font-size: 12.5px; font-weight: 700; color: var(--mut); }
-.rform label b { color: #FF8787; }
-.rform input, .rform textarea, .rform select {
-  width: 100%; background: #0B0E14; border: 1px solid var(--line); border-radius: 10px;
-  padding: 12px 13px; color: var(--tx); font-size: 14.5px; font-family: inherit; }
-.rform input:focus, .rform textarea:focus, .rform select:focus {
-  outline: none; border-color: rgba(232,195,107,.6); }
-.rform textarea { min-height: 92px; resize: vertical; }
-.rform .row { display: flex; gap: 10px; }
-.rform .row > div { flex: 1; min-width: 0; }
-.rform .hp { position: absolute; left: -9999px; }
-.rform button { margin-top: 6px; background: var(--gold); color: #14171D; border: 0;
-  border-radius: 10px; padding: 15px; font-size: 15.5px; font-weight: 900; cursor: pointer; }
-.rform button:hover { background: #F0D08A; }
-.mailrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
-.mailrow code { background: #0B0E14; border: 1px solid var(--line); border-radius: 8px;
-  padding: 9px 12px; font-size: 13.5px; color: var(--tx); }
-.copybtn { background: var(--card); border: 1px solid var(--line); color: var(--mut);
-  border-radius: 8px; padding: 9px 14px; font-size: 13px; font-weight: 700; cursor: pointer; }
-.mailbtn { display: inline-block; margin-top: 14px; background: var(--gold); color: #14171D;
-        font-weight: 800; font-size: 14px; padding: 12px 22px; border-radius: 10px; }
-.etc1 { font-size: 12px; color: #566070; margin: 6px 2px 0; line-height: 1.8; }
-.srcs { font-size: 11px; color: #566070; margin-top: 20px; line-height: 1.8; word-break: break-all; }
-.srcs a { color: #7A8290; }
-footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line);
-         font-size: 11.5px; color: #566070; line-height: 1.8; }
-@media (max-width: 520px) {
-  .settings { grid-template-columns: 1fr 1fr; }
-  .item .cat { width: 100%; }
-  .item .imain { flex: 1 1 calc(100% - 76px); }
-  .item .buy { margin-left: auto; }
-  .rankrow { flex-wrap: wrap; }
-  .rankrow .info { flex: 1 1 calc(100% - 50px); }
-  .rankrow .cnt { margin-left: 46px; }
-  .rankrow .buy { margin-left: auto; }
-}
-
-h2.region { font-size: 13px; font-weight: 800; color: var(--gold); letter-spacing: 2px;
-            margin: 30px 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
-nav.gnav { display: flex; gap: 8px; margin: 4px 0 18px; flex-wrap: wrap; }
-nav.gnav a { font-size: 12.5px; font-weight: 800; padding: 7px 14px; border-radius: 999px;
-             background: var(--card); border: 1px solid var(--line); color: var(--mut); }
-nav.gnav a.on { color: #14171D; background: var(--gold); border-color: var(--gold); }
-nav.gnav a.soon { opacity: .5; }
-nav.gnav.sm { margin: 10px 0 16px; }
-nav.gnav.sm a { font-size: 12px; padding: 6px 12px; }
-.badge.ev { color: #A5D8FF; border-color: rgba(116,192,252,.45); background: rgba(116,192,252,.08); }
-.badge { font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 999px; flex: none;
-         color: #FFD8A8; border: 1px solid rgba(255,169,77,.45); background: rgba(255,169,77,.08); }
-.specline { flex-basis: 100%; font-size: 12.5px; color: var(--gold); font-weight: 700; margin-top: -2px; }
-.ctarow { flex-basis: 100%; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
-.buy { white-space: nowrap; }
-.buy.big { font-size: 15px; padding: 12px 22px; border-radius: 10px; box-shadow: 0 4px 14px rgba(232,195,107,.25); }
-.buy.sm { font-size: 12px; padding: 6px 12px; border-radius: 8px; white-space: nowrap; }
-.ctahint { font-size: 11.5px; color: var(--mut); }
-.alts { flex-basis: 100%; background: #0F131A; border: 1px solid rgba(255,169,77,.3); border-radius: 12px; padding: 12px 14px; }
-.alts .alttit { font-size: 12.5px; font-weight: 800; color: #FFD8A8; }
-.alts p { font-size: 11.5px; color: var(--mut); margin: 2px 0 8px; }
-.altrow { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px dashed var(--line); }
-.altrow .aname { flex: 1; min-width: 0; font-size: 13.5px; font-weight: 800; }
-.altrow .aname small, .cmp td small { display: block; font-size: 11px; color: var(--mut); font-weight: 500; }
-.athumb { flex: none; width: 40px; height: 40px; border-radius: 8px; background: #0B0E14; border: 1px solid var(--line); object-fit: contain; }
-.budget { flex-basis: 100%; font-size: 12px; color: var(--mut); }
-.budget a { color: var(--tx); font-weight: 700; border-bottom: 1px dotted var(--gold); }
-details.pnotes summary { font-size: 12px; color: var(--mut); cursor: pointer; font-weight: 700; }
-details.pnotes ul { margin-top: 8px; }
-.cmp { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin: 14px 0; overflow-x: auto; }
-.cmptit { font-weight: 900; font-size: 15px; margin-bottom: 8px; }
-.cmptit small { font-weight: 500; font-size: 11.5px; color: var(--mut); margin-left: 6px; }
-.cmp table { width: 100%; border-collapse: collapse; }
-.cmp th { font-size: 11px; color: var(--mut); text-align: left; padding: 4px 6px; font-weight: 700; }
-.cmp td { padding: 9px 6px; border-top: 1px solid var(--line); vertical-align: middle; font-size: 13.5px; }
-.cmp td.rk { font-weight: 900; color: var(--gold); width: 22px; }
-.cmp td.pn { display: flex; gap: 10px; align-items: center; }
-.cmp td.pn small.who a { color: #9BA3AF; }
-.cmp td.num { width: 90px; position: relative; }
-.cmp td.num i { display: block; height: 4px; background: var(--gold); border-radius: 2px; margin-top: 4px; opacity: .8; }
-.cmp td.cta { text-align: right; width: 70px; }
-.cmp .na { font-size: 11px; color: #566070; }
-nav.gnav a.hot { color: #FFB4B4; border-color: rgba(255,107,107,.4); }
-.tag { display: inline-block; font-size: 10.5px; font-weight: 800; padding: 1px 7px; border-radius: 999px; margin-right: 6px; }
-.tag.off { color: #14171D; background: #FF6B6B; }
-.tag.rumor { color: #FFE066; border: 1px solid rgba(255,224,102,.45); }
-.tag.dead { color: #868E96; border: 1px solid #495057; text-decoration: line-through; }
-tr.dead { opacity: .55; }
-.cmp td.dt { font-size: 11.5px; color: var(--mut); white-space: nowrap; width: 70px; }
-.cmp td small { display: block; }
-.legend { font-size: 11.5px; color: var(--mut); margin: 6px 0 4px; line-height: 2; }
-.h2s { font-size: 11px; color: var(--mut); font-weight: 500; margin-left: 6px; }
-.slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
-.slot { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
-.slot.ok { border-color: rgba(81,207,102,.45); }
-.slot.tbd { border-color: rgba(255,224,102,.35); }
-.slot.gp { border-color: rgba(116,192,252,.7); border-style: dashed; border-width: 2px; }
-.st.gp { color: #74C0FC; border: 1px solid rgba(116,192,252,.6); }
-.sp.gp b::before { content: "🔵 "; }
-.lgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; }
-.lteam { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
-.lteam h3 { font-size: 14px; margin-bottom: 6px; display: flex; justify-content: space-between; }
-.lteam h3 small { font-size: 11px; color: var(--mut); font-weight: 600; }
-.lrow { display: flex; gap: 8px; font-size: 13px; padding: 3px 6px; border-radius: 6px; margin-top: 3px; border: 1px solid transparent; }
-.lrow .lr { color: var(--mut); min-width: 40px; font-size: 12px; }
-.lrow.ok { border-color: rgba(81,207,102,.45); }
-.lrow.gp { border: 1px dashed rgba(116,192,252,.8); }
-.lrow.tbd { border-color: rgba(255,224,102,.3); color: var(--mut); }
-.lrow.empty { border: 1px dashed #495057; color: #566070; }
-.slot.empty { border-style: dashed; }
-.slot .sh { display: flex; justify-content: space-between; font-weight: 900; font-size: 13px; margin-bottom: 6px; }
-.st { font-size: 10.5px; padding: 1px 8px; border-radius: 999px; }
-.st.ok { background: #51CF66; color: #0E1117; }
-.st.tbd { color: #FFE066; border: 1px solid rgba(255,224,102,.5); }
-.st.empty { color: #868E96; border: 1px dashed #495057; }
-.sp { padding: 5px 0; border-top: 1px dashed var(--line); font-size: 13.5px; }
-.sp:first-of-type { border-top: 0; }
-.sp small { display: block; font-size: 11px; color: var(--mut); }
-.sp.rum b::before { content: "🟡 "; } .sp.out b::before { content: "↗ "; } .sp.pend b { color: var(--mut); }
-.sp.none { color: #566070; font-size: 12px; }
-.tlink { margin-left: auto; font-size: 11.5px; color: var(--mut); font-weight: 700; }
-.tlink:hover { color: var(--gold); }
-.cmp td.gc { font-size: 12.5px; }
-.cmp td.gc .buy { margin-top: 4px; display: inline-block; }
-.cmp a.src { color: #7A8290; border-bottom: 1px dotted #566070; }
-.gcard .who { flex-basis: 100%; font-size: 12px; color: var(--mut); }
-.gcard .who a, p.more a { color: #9BA3AF; border-bottom: 1px dotted #566070; }
-.gcard ul.pc { flex-basis: 100%; list-style: none; }
-.gcard ul.pc li, details.pnotes li { font-size: 12.5px; color: var(--mut); line-height: 1.6; padding-left: 18px; position: relative; }
-.gcard ul.pc li::before { position: absolute; left: 0; font-weight: 800; }
-.gcard ul.pc li.pro::before { content: "＋"; color: #51CF66; }
-.gcard ul.pc li.con::before { content: "－"; color: #FF8787; }
-a.more, p.more { display: inline-block; font-size: 12.5px; color: var(--mut); margin-top: 8px; }
-a.more:hover { color: var(--gold); }
-details.faq { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; }
-details.faq summary { font-weight: 800; font-size: 14px; cursor: pointer; }
-details.faq p { font-size: 13px; color: var(--mut); margin-top: 6px; }
-.glink { color: inherit; border-bottom: 1px dotted var(--gold); }
-.psum { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 12px; padding: 10px 14px; margin: 10px 0 14px; }
-.psum ul { list-style: none; } .psum li { font-size: 13.5px; line-height: 1.7; }
-.psum a { color: var(--tx); border-bottom: 1px dotted var(--gold); }
-.fullset { background: linear-gradient(90deg, rgba(232,195,107,.12), rgba(232,195,107,.02)); border: 1px solid rgba(232,195,107,.35); border-radius: 14px; padding: 12px 14px; margin-bottom: 16px; }
-.fstit { font-weight: 900; margin-bottom: 6px; } .fstit small { color: var(--mut); font-weight: 500; margin-left: 6px; font-size: 11.5px; }
-.fsrow { display: flex; align-items: center; gap: 8px; padding: 5px 0; border-top: 1px dashed var(--line); font-size: 13px; }
-.fsrow .cat { min-width: 64px; } .fsrow .fsn { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-h3.lg { font-size: 13px; color: var(--mut); margin: 10px 0 6px; }
-.pchips { display: flex; flex-wrap: wrap; gap: 6px; }
-.pchip { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 5px 10px; font-size: 13px; }
-.pchip small { display: block; font-size: 10.5px; color: var(--mut); }
-.pchip:hover { border-color: var(--gold); }
-.tool { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin: 12px 0 18px; }
-.trow { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
-.trow label { flex: 1 1 140px; font-size: 12px; color: var(--mut); display: flex; flex-direction: column; gap: 4px; }
-.trow input, .trow select { background: var(--bg); color: var(--tx); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; font-size: 15px; }
-.tout { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; }
-.tout div { background: var(--bg); border-radius: 10px; padding: 10px; } .tout small { display: block; font-size: 11px; color: var(--mut); }
-.tout b { font-size: 22px; color: var(--gold); }
-.tipbox code { background: var(--bg); padding: 1px 6px; border-radius: 5px; }
-.tag.comm { color: #FFA94D; border: 1px solid rgba(255,169,77,.5); }
-tr.comm td { background: rgba(255,169,77,.04); }
-.sp.comm b::before { content: "🟠 "; }
-.seen { font-size: 10.5px; color: #7A8290; }
-@media (max-width: 520px) {
-  .buy.big { flex: 1 1 100%; text-align: center; }
-  .ctahint { flex-basis: 100%; text-align: center; }
-  .cmp td.num { width: 64px; }
-}
-"""
+CSS_FILE = ROOT / "assets" / "site.css"   # 디자인 시스템은 외부 파일(캐시·페이지 용량). 버전은 내용 해시.
+CSS_V = hashlib.sha1(CSS_FILE.read_bytes()).hexdigest()[:8] if CSS_FILE.exists() else "0"
+FONT_CSS = "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+LOGO_SVG = ('<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">'
+            '<path d="M2.5 17h15M5 17v-4M8.5 17V9M12 17v-4M15.5 17V5"/></svg>')
 
 def gurl(g, *parts):
     """게임 기준 URL. path가 ''이면 사이트 루트."""
@@ -438,9 +191,22 @@ def gnav_html(cur_key):
     for k in GAMES_CFG["order"]:
         if k in tr and not k.startswith("_"):
             g = GAMES_CFG["games"][k]
-            cls = ' class="hot on"' if cur_key == "stove" else ' class="hot"'
-            links += f'<a{cls} href="{gurl(dict(g, key=k), "stove-" + tr[k]["season"] + ".html")}">🔥 {esc(g["league"])} 이적시장</a>'
-    return f'<nav class="gnav">{links}</nav>'
+            cls = ' class="on"' if cur_key == "stove" else ""
+            links += f'<a{cls} href="{gurl(dict(g, key=k), "stove-" + tr[k]["season"] + ".html")}">{esc(g["league"])} 이적시장</a>'
+    return f'<nav class="seg" aria-label="게임 선택">{links}</nav>'
+
+def main_nav(canonical):
+    path = canonical[len(BASE_URL):]
+    items = [("선수", BASE_URL + "/", lambda p: p in ("/", "") or p.startswith(("/players", "/teams", "/valorant", "/stove"))),
+             ("장비", BASE_URL + "/gear/", lambda p: p.startswith("/gear")),
+             ("가이드", BASE_URL + "/guides/", lambda p: p.startswith("/guides")),
+             ("통계", BASE_URL + "/stats.html", lambda p: p.startswith(("/stats", "/rankings"))),
+             ("도구", BASE_URL + "/tools/sens.html", lambda p: p.startswith("/tools"))]
+    cur = next((i for i, (_, _, f) in enumerate(items) if f(path)), -1)
+    if path.startswith("/valorant/guides") or path.startswith("/valorant/rankings"):
+        cur = 3 if "rankings" in path else 2
+    cur_attr = ' aria-current="page"'
+    return "".join(f'<a href="{u}"{cur_attr if i == cur else ""}>{n}</a>' for i, (n, u, _) in enumerate(items))
 
 def page(g, title, desc, body, canonical, jsonld=None, noindex=False, crumbs=None):
     blocks = [] if not jsonld else (jsonld if isinstance(jsonld, list) else [jsonld])
@@ -488,22 +254,25 @@ def page(g, title, desc, body, canonical, jsonld=None, noindex=False, crumbs=Non
 {f'<meta name="naver-site-verification" content="{VERIFY_NAVER}">' if VERIFY_NAVER else ''}
 {f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ''}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6728704748176389" crossorigin="anonymous"></script>
-<style>{CSS}</style>
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="{FONT_CSS}">
+<link rel="stylesheet" href="{BASE_URL}/assets/site.css?v={CSS_V}">
 </head>
 <body>
 <div class="wrap">
-<header class="site"><a href="{BASE_URL}/" class="logo">프로<b>셋업</b></a>
-<span class="tag">{esc(g["tagline"])}</span></header>
+<header class="top"><div class="in"><a href="{BASE_URL}/" class="logo">{LOGO_SVG}프로셋업</a>
+<nav class="mainnav" aria-label="주요 메뉴">{main_nav(canonical)}</nav></div></header>
 {gnav_html(g["key"])}
 <p class="disc">{DISC}</p>
 <div class="updated">{game_status(g)}</div>
+<main>
 {body}
+</main>
 <footer>
-비공식 팬 사이트입니다. 선수·팀·리그와 무관하며, 장비 정보는 공개 자료를 교차 확인해 정리했습니다.
-잘못된 정보·추가 정보 <a href="{gurl(g, 'submit.html')}" style="color:#7A8290;border-bottom:1px dotted #566070">제보하기</a>
-· <a href="{BASE_URL}/about.html" style="color:#7A8290;border-bottom:1px dotted #566070">사이트 소개·운영 원칙</a>
-· <a href="{BASE_URL}/data.html" style="color:#7A8290;border-bottom:1px dotted #566070">데이터셋</a>
-· <a href="{BASE_URL}/rss.xml" style="color:#7A8290;border-bottom:1px dotted #566070">RSS</a><br>
+<nav class="fnav" aria-label="사이트 정보"><a href="{BASE_URL}/about.html">사이트 소개</a><a href="{BASE_URL}/privacy.html">개인정보처리방침</a><a href="{BASE_URL}/contact.html">문의</a><a href="{gurl(g, 'submit.html')}">제보하기</a><a href="{BASE_URL}/data.html">데이터셋</a><a href="{BASE_URL}/stats.html">통계</a><a href="{BASE_URL}/rss.xml">RSS</a></nav>
+비공식 팬 사이트입니다. 선수·팀·리그·제조사와 무관하며, 장비 정보는 공개 자료를 교차 확인해 정리했습니다.<br>
 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
 </footer>
 </div>
@@ -617,7 +386,7 @@ def budget_html(cat, ctx, track):
         spec = f" <small>{esc(b['spec'])}</small>" if b.get("spec") else ""
         links.append(f'<a href="{esc(with_subid(b["coupang_url"], track))}" target="_blank" rel="nofollow sponsored noopener" '
                      f'data-goatcounter-click="{esc(ev)}">{esc(b["name"])}</a>{spec}')
-    return f'<div class="budget">💸 부담되면 가성비 대안: {" · ".join(links)}</div>'
+    return f'<div class="budget">부담되면 가성비 대안: {" · ".join(links)}</div>'
 
 def item_html(cat_key, cat_label, entry, ctx="", track="", usage=None, tournament=None):
     if (not entry or not entry.get("value")) and tournament and tournament.get(cat_key):
@@ -754,16 +523,12 @@ def build_submit(g, missing):
 <div class="tipbox" style="border-color:rgba(232,195,107,.4)">
 <b style="font-size:15px">방법 1 — 구글 폼 (권장)</b><br>
 셋업 <b>사진·영상을 직접 첨부</b>할 수 있어 확인이 빠릅니다. 구글 로그인이 필요합니다.
-<div><a class="mailbtn" href="{GFORM_URL}" target="_blank" rel="noopener">📋 구글 폼으로 제보하기</a></div>
+<div><a class="mailbtn" href="{GFORM_URL}" target="_blank" rel="noopener">구글 폼으로 제보하기</a></div>
 </div>
 {form_html}</section>
 
 <section><h2>둘 다 안 될 때</h2>
-<div class="tipbox">
-아래 주소로 메일을 보내주셔도 됩니다.
-<div class="mailrow"><code id="mailaddr">{CONTACT_EMAIL}</code>
-<button class="copybtn" onclick="navigator.clipboard.writeText('{CONTACT_EMAIL}');this.textContent='복사됨';">주소 복사</button></div>
-</div>
+<div class="tipbox">GitHub 이슈로도 받습니다. <a href="{BASE_URL}/contact.html">문의 페이지</a>에서 정정·삭제·문의 양식을 고르세요. 개인 메일은 받지 않습니다.</div>
 </section>"""
     title = f"장비 정보 제보 — 프로셋업 {g['short']}"
     desc = f"{g['league']} 프로 선수 장비 정보의 오류 수정·추가 제보를 받습니다. 근거 자료 기준과 검증 절차를 안내합니다."
@@ -992,6 +757,7 @@ def resolve_lineup(data, teams, codes):
 
 
 def build_teams(g, teams, tmeta, usage):
+    import buildx as X
     """팀 페이지: 다음 시즌 포지션별 칸(확정·거취 미정·루머·공석) + 현 로스터 장비."""
     data = (load_json("data/transfers.json") or {}).get(g["key"])
     if not data:
@@ -1111,7 +877,8 @@ def build_teams(g, teams, tmeta, usage):
 <p class="sub">{data['checked']} 기준. <b>확정</b>=계약 확인·오피셜, <b>거피셜</b>=매체 단독·소식통 보도로 사실상 굳어진 영입(공식 발표 전), <b>미정</b>=기존 선수 거취 미정 또는 썰만 있음, <b>공석</b>=발표된 선수 없음.</p>
 <section><h2>{season} 포지션별 로스터</h2><div class="slots">{cards}</div></section>
 <section><h2>{season} 로스터 장비 <small class="h2s">확정·거피셜·거취 미정 선수 기준</small></h2>{gear_tbl}</section>
-<p class="note">🟡 보도는 매체 기사, 🟠 썰은 커뮤니티·방송 발언(미확인)이며 구단 공식 발표 전까지 확정이 아닙니다.
+{X.team_extra(g, code, teams, tmeta)}
+<p class="note">보도는 매체 기사, 썰은 커뮤니티·방송 발언(미확인)이며 구단 공식 발표 전까지 확정이 아닙니다.
 다른 팀: {" · ".join(f'<a href="{gurl(g, "teams", c.lower() + ".html")}">{esc(tmeta.get(c, {}).get("kr", c))}</a>' for c in order if c != code)}</p>"""
         jsonld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "dateModified": data["checked"],
                   "about": {"@type": "SportsTeam", "name": name}}
@@ -1230,10 +997,10 @@ def build_transfers(g, teams, tmeta):
                 '<div class="tipbox">수집된 보도가 없습니다.</div>')
     comm_html = (f'<div class="cmp"><table><tbody>{rep_rows_c}</tbody></table></div>' if rep_rows_c else
                  '<div class="tipbox">수집된 썰이 아직 없습니다. FA 개장(11/17) 이후 유력 썰쟁이·커뮤니티 글을 출처와 함께 모읍니다.</div>')
-    sec_off = f'<section><h2>🔴 오피셜</h2>{off_html}</section>'
-    sec_rep = (f'<section><h2>🟡 매체 보도 <small class="h2s">기자·매체 기사 · 오피셜이 뜨면 옮깁니다</small></h2>'
+    sec_off = f'<section><h2>오피셜</h2>{off_html}</section>'
+    sec_rep = (f'<section><h2>매체 보도 <small class="h2s">기자·매체 기사 · 오피셜이 뜨면 옮깁니다</small></h2>'
                f'{rep_html}</section>'
-               f'<section><h2>🟠 커뮤니티·썰 <small class="h2s">미확인 · 작성자·원문 링크·확인 시각 표기</small></h2>'
+               f'<section><h2>커뮤니티·썰 <small class="h2s">미확인 · 작성자·원문 링크·확인 시각 표기</small></h2>'
                f'{comm_html}</section>')
     # 이적·영입 오피셜이 나오기 전엔 루머가 더 궁금한 소식이라 위로
     has_move = any(x.get("type") != "재계약" for x in off)
@@ -1269,7 +1036,7 @@ def build_transfers(g, teams, tmeta):
 <section><h2>FA 대상·거취 미정 ({len(pend_list)}명)</h2>{table(pend_list)}</section>
 <section><h2>{season} 계약 확인 ({len(stay_list)}명)</h2>{table(stay_list)}</section>
 {sec_coach}
-<p class="note">🟡 보도는 매체명이 확인된 기사, 🟠 썰은 작성자·원문 링크가 있는 커뮤니티·방송 발언만 싣습니다.
+<p class="note">보도는 매체명이 확인된 기사, 썰은 작성자·원문 링크가 있는 커뮤니티·방송 발언만 싣습니다.
 둘 다 해당 출처의 주장이며 구단 공식 발표 전까지 확정이 아닙니다. 사생활·비방성 글은 싣지 않습니다. 삭제 요청은 제보하기로 보내주세요.</p>"""
     jsonld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "dateModified": data["checked"]}  # ISO 날짜 유지
     out = gdir(g) / slug_page
@@ -1278,7 +1045,13 @@ def build_transfers(g, teams, tmeta):
                    encoding="utf-8")
     return gurl(g, slug_page)
 
+HERO = {
+    "lol": ("LCK 선수는 어떤 마우스와 DPI를 쓸까", "페이커의 마우스부터 쵸비의 DPI까지, LCK 선수 {n}명의 장비와 인게임 세팅을 출처와 확인 시점을 붙여 정리했습니다. 따라 사기 전에 값이 얼마나 믿을 만한지도 함께 봅니다."),
+    "valorant": ("발로란트 프로는 어떤 감도와 장비를 쓸까", "VCT 프랜차이즈 팀 선수 {n}명의 마우스·키보드·모니터와 DPI·인게임 감도를 정리했습니다. eDPI와 360° 회전 거리로 내 감도와 바로 비교합니다."),
+}
+
 def build_game(g):
+    import buildx as X
     teams, tmeta = load_players(g)
     if not teams:
         print(f"  [{g['key']}] 로스터 데이터 없음 — 건너뜀")
@@ -1330,8 +1103,10 @@ def build_game(g):
                                           f"{g['key']}/player/{slug}/{key}", usage,
                                           g.get("tournament_gear"))
                                 for key, label in GEAR_LABELS)
-            guide_links = " · ".join(f'<a href="{gurl(g, "guides", k + ".html")}">{g["league"]} {l} 순위</a>'
-                                     for k, l in GUIDE_CATS[:3]) + f' · <a href="{BASE_URL}/tools/sens.html">감도 변환기</a>'
+            guide_links = (f'<a href="{BASE_URL}/guides/{"lol-mouse-sensitivity" if g["key"] == "lol" else "valorant-sensitivity-guide"}.html">감도 정하는 법</a>'
+                           f' · <a href="{BASE_URL}/guides/dpi-edpi-explained.html">DPI·eDPI 이해</a>'
+                           + "".join(f' · <a href="{gurl(g, "guides", k + ".html")}">{l} 순위</a>' for k, l in GUIDE_CATS[:3])
+                           + f' · <a href="{BASE_URL}/stats.html">전체 통계</a> · <a href="{BASE_URL}/tools/sens.html">감도 변환기</a>')
             set_html = ""
             for key, label in sets:
                 e = setting.get(key)
@@ -1352,6 +1127,7 @@ def build_game(g):
             summary_html, faq_html, faq = player_summary(g, p, teams)
             note = p.get("note")
             note_html = f'<p class="note">{esc(note)}</p>' if note else ""
+            extra_html = X.player_extra(g, p, code, teams, tmeta) if has_any else ""
             empty_html = ("" if has_any else
                           '<p class="note">아직 공개된 장비 정보가 확인되지 않았습니다. '
                           f'<a href="{gurl(g, "submit.html")}" style="color:var(--gold)">알고 계시면 제보해주세요.</a></p>')
@@ -1378,8 +1154,9 @@ def build_game(g):
 {fullset_html(g, p, slug)}
 <section><h2>장비</h2><div class="gear">{gear_html}</div>{empty_html}</section>
 <section><h2>인게임 세팅</h2><div class="settings">{set_html}</div></section>
+{extra_html}
 {faq_html}
-<p class="more">다른 프로들은 뭘 쓸까? {guide_links}</p>
+<p class="more">더 읽기: {guide_links}</p>
 {srcs_html}"""
             written.add(f"{slug}.html")
             if has_any:
@@ -1424,18 +1201,37 @@ def build_game(g):
                    f'<div class="pgrid">{cells}</div></div>')
 
     n_players = sum(len(v) for v in teams.values())
-    stove_banner = (f'<a class="rankbanner" href="{stove}">🔥 이적시장 — 오피셜·루머 실시간 정리'
+    stove_banner = (f'<a class="banner" href="{stove}"><b>이적시장 · 오피셜과 루머 정리</b>'
                     '<small>FA 대상·이적설 선수와 그들이 쓰는 마우스·키보드</small></a>') if stove else ""
-    body = f"""<h1>{esc(g['headline'])}</h1>
-<p class="sub">{esc(g['lede'])}</p>
-<a class="rankbanner" href="{gurl(g, 'rankings.html')}">🏆 프로들이 가장 많이 쓰는 장비 랭킹
-<small>{n_players}명 데이터 집계 — 키보드·마우스·헤드셋 사용률 TOP 비교표</small></a>
-{guide_nav(g)}
-{tools_nav()}
+    hero = HERO[g["key"]]
+    n_known = known.get("mouse", 0)
+    guide_slugs = ["dpi-edpi-explained", "lol-mouse-sensitivity" if g["key"] == "lol" else "valorant-sensitivity-guide",
+                   "hall-effect-keyboard-guide", "how-to-read-pro-gear-data"]
+    gsrc = {slug: meta for slug, meta, _ in X.load_guide_src()}
+    glist = "".join(f'<li><a href="{BASE_URL}/guides/{sl}.html"><b>{esc(gsrc[sl]["title"])}</b><span>{esc(gsrc[sl]["description"])}</span></a></li>'
+                    for sl in guide_slugs if sl in gsrc)
+    sens_url = BASE_URL + "/tools/sens.html"
+    body = f"""<section class="hero"><h1>{esc(hero[0])}</h1>
+<p class="sub">{esc(hero[1].format(n=n_players, m=n_known))}</p>
+<div class="actions"><a class="btn" href="#teams">선수 찾기</a><a class="btn ghost" href="{gurl(g, 'rankings.html')}">장비 사용률 보기</a></div></section>
+<div class="paths">
+<a class="path" href="#teams"><b>{X.icon("user")}선수</b><span>팀별 {n_players}명의 장비와 감도</span></a>
+<a class="path" href="{BASE_URL}/gear/"><b>{X.icon("mouse")}장비</b><span>제품을 쓰는 프로 목록과 제원</span></a>
+<a class="path" href="{BASE_URL}/guides/"><b>{X.icon("book")}가이드</b><span>DPI·마우스·모니터 고르는 법</span></a>
+<a class="path" href="{sens_url}"><b>{X.icon("ruler")}감도 변환</b><span>발로란트·CS2·오버워치 2 환산</span></a>
+</div>
+<section><h2>프로가 가장 많이 쓰는 장비</h2>
+<p class="sub" style="margin-bottom:16px">{esc(g['league'])} 선수 중 장비가 확인된 사람 수 기준입니다. 막대는 1위 대비 길이입니다.</p>
+{X.home_bars(g, usage, known)}
+<a class="more" href="{gurl(g, 'rankings.html')}">전체 순위와 구매 링크 →</a>
+{guide_nav(g)}</section>
 {stove_banner}
-<a class="rankbanner" href="{gurl(g, 'submit.html')}" style="background:linear-gradient(90deg,rgba(255,255,255,.07),transparent);border-color:rgba(255,255,255,.16)">📮 아는 장비 정보 제보하기
-<small>근거 자료와 함께 보내주시면 확인 후 반영합니다</small></a>
-{blocks}"""
+<section id="teams"><h2>팀별 선수</h2>{blocks}</section>
+<section><h2>읽고 고르기</h2><ul class="guidelist">{glist}</ul>
+<p class="more"><a href="{BASE_URL}/guides/">가이드 전체 보기</a> · <a href="{BASE_URL}/stats.html">집계 통계</a> · <a href="{gurl(g, 'submit.html')}">장비 정보 제보</a></p></section>
+<section><h2>데이터는 어떻게 모았나</h2>
+<p>선수·팀·제조사 공식 자료와 공개 장비 정리 사이트를 교차 확인하고, 항목마다 출처 링크와 신뢰도(확실·보통·낮음)를 붙입니다.
+출처가 없는 값은 넣지 않고, 대회 지급 장비는 집계에서 뺍니다. 자세한 기준은 <a href="{BASE_URL}/about.html">사이트 소개</a>에 있습니다.</p></section>"""
     if g["path"]:
         jsonld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"프로셋업 {g['short']}",
                   "url": gurl(g, ""), "isPartOf": {"@type": "WebSite", "url": BASE_URL + "/"}}
@@ -1526,6 +1322,7 @@ def cat_label(cat):
     return dict(GEAR_LABELS).get(cat, cat)
 
 def build_gear_pages():
+    import buildx as X
     out_dir = ROOT / "gear"
     out_dir.mkdir(exist_ok=True)
     g = site_g("gear", f"LCK·VCT 선수 장비 합산 · 장비 데이터 확인: {max(game_verified(x) for x in all_games())}")
@@ -1596,6 +1393,7 @@ def build_gear_pages():
 <section><div class="gear">{card}</div></section>
 <section><h2>사용 선수 {n}명</h2>{who}</section>
 {var_html}
+{X.gear_extra(d, by_cat, rank)}
 <section><h2>다른 인기 {esc(lab)}</h2><p class="more">{oth}</p></section>
 <p class="note">선수별 출처와 확인 시점은 각 선수 페이지에 있습니다. 대회 지급 장비는 집계에서 뺐습니다.</p>"""
         product = {"@type": "Product", "name": d["base"], "category": lab,
@@ -1731,7 +1529,7 @@ def fullset_html(g, p, slug):
             items.append(f'<div class="fsrow"><span class="cat">{lab}</span><span class="fsn">{esc(e["value"])}</span>{b}</div>')
     if len(items) < 2:
         return ""
-    return (f'<div class="fullset"><div class="fstit">🛒 {esc(p["nickname"])} 풀세트 따라 하기 '
+    return (f'<div class="fullset"><div class="fstit">{esc(p["nickname"])} 풀세트 따라 하기 '
             f'<small>{len(items)}개 제품 · 쿠팡 최저가</small></div>{"".join(items)}</div>')
 
 SENS_GAMES = [("valorant", "발로란트", 0.07), ("cs2", "CS2", 0.022), ("ow2", "오버워치 2", 0.0066),
@@ -2110,11 +1908,19 @@ def build_site_pages():
 <p class="sub">프로셋업은 LCK·VCT 프로 선수 {n_players}명({esc(lg_txt)})이 실제로 쓰는 게이밍 장비와 감도를 공개 자료로 교차 확인해 정리하는 <b>비공식 팬 사이트</b>입니다.</p>
 <section><h2>운영</h2><div class="tipbox"><ul>
 <li>운영: 마운드</li>
-<li>문의·정정: <a href="{BASE_URL}/submit.html">제보하기</a> 또는 {esc(CONTACT_EMAIL)}</li>
+<li>문의·정정: <a href="{BASE_URL}/contact.html">문의 페이지</a>(GitHub 이슈) 또는 <a href="{BASE_URL}/submit.html">제보하기</a></li>
 <li>선수·팀·리그·제조사와 관계없는 비공식 사이트입니다. 선수 이름·팀명은 정보 전달 목적으로만 씁니다.</li></ul></div></section>
 {method}
 <section><h2>주요 출처</h2><p>현재 선수 데이터에 인용된 출처 도메인(건수 순)입니다.</p><div class="tipbox"><ul>{host_li}</ul></div></section>
 <section><h2>데이터 기준일</h2>{date_tbl}</section>
+<section><h2>운영과 수익</h2><p>프로셋업은 마운드가 혼자 운영하는 개인 사이트이고, 수익은 광고(Google AdSense)와 쿠팡 파트너스 수수료에서 나옵니다.
+구매 링크가 있는 제품과 없는 제품을 같은 기준으로 집계하며, 링크 때문에 순위가 바뀌는 일은 없습니다. 선수·팀·제조사와 제휴 관계가 없는 비공식 사이트입니다.</p></section>
+<section><h2>갱신 방식</h2><p>로스터는 구단 오피셜과 맞는지 점검한 뒤 고치고, 장비·세팅 값은 출처 페이지의 날짜가 확인될 때만 바꿉니다.
+출처가 서로 다르면 더 최근 자료를 따르되 이전 값은 메모로 남깁니다. 값마다 확인 날짜가 붙고, 바뀐 내용은 데이터셋 페이지의 갱신 이력에 쌓입니다.</p></section>
+<section><h2>이 데이터의 한계</h2><div class="tipbox"><ul>
+<li>선수는 장비를 수시로 바꾸고, 공개되지 않은 값은 비워 둡니다. 비어 있다는 표시가 '쓰지 않는다'는 뜻은 아닙니다.</li>
+<li>프로가 쓰는 장비는 팀 스폰서와 대회 규정의 영향을 받습니다. 누구에게나 맞는 장비라는 뜻은 아닙니다.</li>
+<li>항목마다 확인된 선수 수가 달라서, 표본이 적은 통계는 경향만 읽어야 합니다. 표본 수는 <a href="{BASE_URL}/stats.html">통계 페이지</a>에 적습니다.</li></ul></div></section>
 <section><h2>정정·삭제 요청</h2><p>틀린 정보, 바뀐 장비, 삭제가 필요한 내용은 <a href="{BASE_URL}/submit.html">제보하기</a>로 근거 링크와 함께 보내주세요. 확인 후 반영하고 반영 시점을 페이지에 표시합니다.</p></section>
 <section><h2>쿠팡 파트너스 고지</h2><p>{DISC} 구매 링크가 있어도 순위·집계는 프로 사용 데이터로만 정하며, 링크 유무가 순위에 영향을 주지 않습니다.</p></section>"""
     u = BASE_URL + "/about.html"
@@ -2143,6 +1949,13 @@ def build_site_pages():
 <li><a href="{BASE_URL}/llms.txt">/llms.txt</a> · <a href="{BASE_URL}/llms-full.txt">/llms-full.txt</a> — 선수·제품 요약(텍스트)</li>
 <li>라이선스: <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a> — 출처(프로셋업)와 기준일을 밝히면 비상업적 인용·재사용 가능</li></ul></div></section>
 {method}
+<section><h2>필드 설명</h2><div class="cmp"><table><thead><tr><th>필드</th><th>뜻</th></tr></thead><tbody>
+<tr><td>gear.mouse · keyboard · monitor · headset · mousepad</td><td>선수가 쓰는 모델명. 색상·에디션은 괄호로 구분하고 집계에서는 같은 모델로 합산</td></tr>
+<tr><td>settings.dpi</td><td>마우스 DPI. 선수 설정 화면·인터뷰·정리 사이트 기준</td></tr>
+<tr><td>settings.in_game_sens</td><td>인게임 감도. 게임마다 단위가 달라 값 그대로 기록</td></tr>
+<tr><td>settings.resolution</td><td>게임 해상도</td></tr>
+<tr><td>source · confidence</td><td>근거 링크와 신뢰도(high=확실, medium=보통, low=낮음)</td></tr>
+<tr><td>as_of</td><td>파일 단위 장비 확인 시점</td></tr></tbody></table></div></section>
 <section><h2>기준일</h2>{date_tbl}</section>
 <section><h2>갱신 이력</h2><div class="cmp"><table><thead><tr><th>날짜</th><th>내용</th></tr></thead><tbody>{log_rows}</tbody></table></div></section>"""
     u = BASE_URL + "/data.html"
@@ -2201,7 +2014,7 @@ def build_llms():
     head = (f"# 프로셋업 (Prosetup)\n\n> LCK·VCT 프로 선수 {len(LLM_PLAYERS)}명({lg_txt})이 실제 사용하는 게이밍 장비·감도를 공개 자료로 "
             f"교차 확인해 정리한 비공식 팬 사이트. 제품 페이지 {len(pages)}종. 데이터 기준일 {as_of}"
             f"({' · '.join(f'{lg} 장비 {a}' for lg, a, _, _ in data_dates())}). 인용 시 사이트명과 기준일을 함께 표기해 주세요. "
-            f"문의·정정: {CONTACT_EMAIL}\n")
+            f"문의·정정: {BASE_URL}/contact.html\n")
     def pline(p):
         bits = [f"{p['team']} {p['role']}"]
         for k, lab in (("mouse", "마우스"), ("keyboard", "키보드")):
@@ -2359,8 +2172,18 @@ def build():
         g = dict(GAMES_CFG["games"][key], key=key)
         urls += build_game(g)
     urls += build_gear_pages() + build_sens_tool() + build_extra_guides()
+    import buildx as X, sitestats
+    S, T = sitestats.get()
+    gu, gmeta = X.render_guides(S, T)
+    hub, n_guides = X.guides_hub(gmeta)
+    urls += gu + hub + X.stats_page(S, T) + X.policy_pages()
     urls += build_site_pages()
     build_404()
+    urls, thin, lens = X.policy(list(dict.fromkeys(urls)))   # 본문 1,000자 미만 → noindex,follow, 사이트맵 제외
+    (ROOT / "data" / "index_policy.json").write_text(json.dumps(
+        {"min_chars": X.MIN_INDEX, "indexed": len(urls), "noindex": sorted(thin), "guides": n_guides},
+        ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"  [policy] 색인 {len(urls)} · noindex {len(thin)} · 가이드 {n_guides}")
     lastmod = stamp_lastmod()
     build_llms()
     build_rss(urls, lastmod)
@@ -2377,4 +2200,5 @@ def build():
     print(f"총 URL {len(urls)}개 · sitemap 갱신")
 
 if __name__ == "__main__":
+    sys.modules.setdefault("build", sys.modules["__main__"])
     build()

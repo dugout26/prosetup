@@ -1,6 +1,6 @@
 # 프로셋업 (Prosetup)
 
-> LCK·VCT 프로 선수 267명(LCK 30·해외 LoL 19·VCT 218)이 실제 사용하는 게이밍 장비·감도를 공개 자료로 교차 확인해 정리한 비공식 팬 사이트. 제품 페이지 91종. 데이터 기준일 2026-12(LCK 장비 2026-08 · VCT 장비 2026-11). 인용 시 사이트명과 기준일을 함께 표기해 주세요. 문의·정정: dugout26.gm@gmail.com
+> LCK·VCT 프로 선수 268명(LCK 31·해외 LoL 19·VCT 218)이 실제 사용하는 게이밍 장비·감도를 공개 자료로 교차 확인해 정리한 비공식 팬 사이트. 제품 페이지 92종. 데이터 기준일 2026-12(LCK 장비 2026-12 · VCT 장비 2026-11). 인용 시 사이트명과 기준일을 함께 표기해 주세요. 문의·정정: https://dugout26.github.io/prosetup/contact.html
 
 
 ## 선수
@@ -10,9 +10,9 @@
 
 https://dugout26.github.io/prosetup/players/lucid.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — LCK에서 3명, 전체 프로 33명이 같은 모델을 씁니다.
-- 같은 마우스: ShowMaker · Keria · Siwoo
-- DPI 800 — LCK 정글 평균 800(3명 기준)과 비슷.
+- 마우스는 Logitech G Pro X2 Superstrike — LCK에서 2명, 전체 프로 32명이 같은 모델을 씁니다.
+- 같은 마우스: ShowMaker · Siwoo
+- DPI 800 — LCK 정글 평균 800(4명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -37,6 +37,7 @@ https://dugout26.github.io/prosetup/players/scout.html
 | 키보드 | Razer Huntsman Elite | https://settingsinfo.com/person/scout/ |
 | 헤드셋 | Razer BlackShark V2 | https://settingsinfo.com/person/scout/ |
 | 마우스패드 | Razer Gigantus V2 | https://settingsinfo.com/person/scout/ |
+| 해상도 | 1920x1080 | https://prosettings.net/lists/league-of-legends/ |
 
 ### 박도현(Viper) — 키움 DRX 원딜 (LCK)
 
@@ -60,8 +61,8 @@ https://dugout26.github.io/prosetup/players/viper.html
 
 https://dugout26.github.io/prosetup/players/duro.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Cuzz · Ucal · Kanavi · Smash · Andil · Kiin 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Cuzz · Ucal · Kanavi · Smash · Andil · Kiin 외 11명
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -85,9 +86,9 @@ https://dugout26.github.io/prosetup/players/teddy.html
 
 https://dugout26.github.io/prosetup/players/cuzz.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Ucal · Kanavi · Smash · Andil · Kiin 외 10명
-- DPI 800 — LCK 정글 평균 800(3명 기준)과 비슷.
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Ucal · Kanavi · Smash · Andil · Kiin 외 11명
+- DPI 800 — LCK 정글 평균 800(4명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -102,8 +103,8 @@ https://dugout26.github.io/prosetup/players/cuzz.html
 
 https://dugout26.github.io/prosetup/players/ucal.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Kanavi · Smash · Andil · Kiin 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Kanavi · Smash · Andil · Kiin 외 11명
 - DPI 800 — LCK 미드 평균 1550(6명 기준)보다 낮음.
 
 | 항목 | 값 | 근거 |
@@ -153,8 +154,8 @@ https://dugout26.github.io/prosetup/players/doran.html
 
 https://dugout26.github.io/prosetup/players/kanavi.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Smash · Andil · Kiin 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Smash · Andil · Kiin 외 11명
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -169,8 +170,8 @@ https://dugout26.github.io/prosetup/players/kanavi.html
 
 https://dugout26.github.io/prosetup/players/showmaker.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — LCK에서 3명, 전체 프로 33명이 같은 모델을 씁니다.
-- 같은 마우스: Lucid · Keria · Siwoo
+- 마우스는 Logitech G Pro X2 Superstrike — LCK에서 2명, 전체 프로 32명이 같은 모델을 씁니다.
+- 같은 마우스: Lucid · Siwoo
 - DPI 2500 — LCK 미드 평균 1550(6명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -188,8 +189,8 @@ https://dugout26.github.io/prosetup/players/showmaker.html
 
 https://dugout26.github.io/prosetup/players/smash.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Andil · Kiin 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Andil · Kiin 외 11명
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -201,8 +202,8 @@ https://dugout26.github.io/prosetup/players/smash.html
 
 https://dugout26.github.io/prosetup/players/delight.html
 
-- 마우스는 Logitech G Pro Wireless — LCK에서 4명, 전체 프로 5명이 같은 모델을 씁니다.
-- 같은 마우스: Taeyoon · Tarzan · CoreJJ · Peyz
+- 마우스는 Logitech G Pro Wireless — LCK에서 5명, 전체 프로 6명이 같은 모델을 씁니다.
+- 같은 마우스: Pyosik · Taeyoon · Tarzan · CoreJJ · Peyz
 - DPI 750 — LCK 서포터 평균 783(3명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
@@ -229,13 +230,33 @@ https://dugout26.github.io/prosetup/players/kingen.html
 | 모니터 | HP X27i | https://settingsinfo.com/person/kingen/ |
 | 헤드셋 | HyperX Cloud Flight S | https://settingsinfo.com/person/kingen/ |
 | 마우스패드 | Razer Gigantus V2 | https://settingsinfo.com/person/kingen/ |
+| 해상도 | 1920x1080 | https://prosettings.net/lists/league-of-legends/ |
+
+### 홍창현(Pyosik) — 농심 레드포스 정글 (LCK)
+
+https://dugout26.github.io/prosetup/players/pyosik.html
+
+- 마우스는 Logitech G Pro Wireless — LCK에서 5명, 전체 프로 6명이 같은 모델을 씁니다.
+- 같은 마우스: Delight · Taeyoon · Tarzan · CoreJJ · Peyz
+- DPI 800 — LCK 정글 평균 800(4명 기준)과 비슷.
+
+| 항목 | 값 | 근거 |
+|---|---|---|
+| 마우스 | Logitech G Pro Wireless | https://prosettings.net/lists/league-of-legends/ |
+| 키보드 | Logitech G810 | https://prosettings.net/lists/league-of-legends/ |
+| 모니터 | HP X27i | https://prosettings.net/lists/league-of-legends/ |
+| 헤드셋 | Logitech G PRO X 2 Headset (Black) | https://prosettings.net/lists/league-of-legends/ |
+| 마우스패드 | Logitech G PowerPlay | https://prosettings.net/lists/league-of-legends/ |
+| DPI | 800 | https://prosettings.net/lists/league-of-legends/ |
+| 인게임 감도 | 100 | https://prosettings.net/lists/league-of-legends/ |
+| 해상도 | 1920x1080 | https://prosettings.net/lists/league-of-legends/ |
 
 ### 문관빈(Andil) — 농심 레드포스 서포터 (LCK)
 
 https://dugout26.github.io/prosetup/players/andil.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Kiin 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Kiin 외 11명
 - DPI 800 — LCK 서포터 평균 783(3명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
@@ -252,8 +273,8 @@ https://dugout26.github.io/prosetup/players/andil.html
 
 https://dugout26.github.io/prosetup/players/kiin.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -266,13 +287,15 @@ https://dugout26.github.io/prosetup/players/kiin.html
 
 https://dugout26.github.io/prosetup/players/canyon.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 
 | 항목 | 값 | 근거 |
 |---|---|---|
 | 마우스 | Logitech G Pro X Superlight 2 | https://specs.gg/Canyon |
 | 키보드 | Logitech G Pro X TKL | https://specs.gg/Canyon |
+| 모니터 | ASUS TUF VG259QM | https://prosettings.net/lists/league-of-legends/ |
+| 헤드셋 | ASTRO A50 | https://prosettings.net/lists/league-of-legends/ |
 | 마우스패드 | Logitech G740 | https://specs.gg/Canyon |
 | 해상도 | 1920x1080 | https://specs.gg/Canyon |
 
@@ -280,8 +303,8 @@ https://dugout26.github.io/prosetup/players/canyon.html
 
 https://dugout26.github.io/prosetup/players/zeka.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 - DPI 650 — LCK 미드 평균 1550(6명 기준)보다 낮음.
 
 | 항목 | 값 | 근거 |
@@ -299,8 +322,8 @@ https://dugout26.github.io/prosetup/players/zeka.html
 
 https://dugout26.github.io/prosetup/players/gumayusi.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 - DPI 800 — LCK 원딜 평균 1125(4명 기준)보다 낮음.
 
 | 항목 | 값 | 근거 |
@@ -317,8 +340,8 @@ https://dugout26.github.io/prosetup/players/gumayusi.html
 
 https://dugout26.github.io/prosetup/players/perfect.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 - DPI 1600 — LCK 탑 평균 1100(4명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -353,8 +376,8 @@ https://dugout26.github.io/prosetup/players/bdd.html
 
 https://dugout26.github.io/prosetup/players/taeyoon.html
 
-- 마우스는 Logitech G Pro Wireless — LCK에서 4명, 전체 프로 5명이 같은 모델을 씁니다.
-- 같은 마우스: Delight · Tarzan · CoreJJ · Peyz
+- 마우스는 Logitech G Pro Wireless — LCK에서 5명, 전체 프로 6명이 같은 모델을 씁니다.
+- 같은 마우스: Delight · Pyosik · Tarzan · CoreJJ · Peyz
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -386,8 +409,8 @@ https://dugout26.github.io/prosetup/players/bin.html
 
 https://dugout26.github.io/prosetup/players/knight.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 - DPI 1600 — LCK 미드 평균 1550(6명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
@@ -434,8 +457,8 @@ https://dugout26.github.io/prosetup/players/rookie.html
 
 https://dugout26.github.io/prosetup/players/tarzan.html
 
-- 마우스는 Logitech G Pro Wireless — LCK에서 4명, 전체 프로 5명이 같은 모델을 씁니다.
-- 같은 마우스: Delight · Taeyoon · CoreJJ · Peyz
+- 마우스는 Logitech G Pro Wireless — LCK에서 5명, 전체 프로 6명이 같은 모델을 씁니다.
+- 같은 마우스: Delight · Pyosik · Taeyoon · CoreJJ · Peyz
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -517,8 +540,8 @@ https://dugout26.github.io/prosetup/players/caliste.html
 
 https://dugout26.github.io/prosetup/players/corejj.html
 
-- 마우스는 Logitech G Pro Wireless — LCK에서 4명, 전체 프로 5명이 같은 모델을 씁니다.
-- 같은 마우스: Delight · Taeyoon · Tarzan · Peyz
+- 마우스는 Logitech G Pro Wireless — LCK에서 5명, 전체 프로 6명이 같은 모델을 씁니다.
+- 같은 마우스: Delight · Pyosik · Taeyoon · Tarzan · Peyz
 - DPI 1500 — LCK 서포터 평균 783(3명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -535,9 +558,9 @@ https://dugout26.github.io/prosetup/players/corejj.html
 
 https://dugout26.github.io/prosetup/players/willer.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
-- DPI 950 — LCK 정글 평균 800(3명 기준)보다 높음.
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
+- DPI 950 — LCK 정글 평균 800(4명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -553,8 +576,8 @@ https://dugout26.github.io/prosetup/players/willer.html
 
 https://dugout26.github.io/prosetup/players/sponge.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -566,7 +589,7 @@ https://dugout26.github.io/prosetup/players/inspired.html
 
 - 마우스는 Logitech G Pro X Superlight — LCK에서 3명, 전체 프로 9명이 같은 모델을 씁니다.
 - 같은 마우스: Caps · Hans Sama · Diable
-- DPI 1600 — LCK 정글 평균 800(3명 기준)보다 높음.
+- DPI 1600 — LCK 정글 평균 800(4명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -631,8 +654,8 @@ https://dugout26.github.io/prosetup/players/diable.html
 
 https://dugout26.github.io/prosetup/players/elk.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 - DPI 1600 — LCK 원딜 평균 1125(4명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -698,9 +721,9 @@ https://dugout26.github.io/prosetup/players/zeus.html
 
 https://dugout26.github.io/prosetup/players/oner.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
-- DPI 800 — LCK 정글 평균 800(3명 기준)과 비슷.
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
+- DPI 800 — LCK 정글 평균 800(4명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -733,8 +756,8 @@ https://dugout26.github.io/prosetup/players/faker.html
 
 https://dugout26.github.io/prosetup/players/peyz.html
 
-- 마우스는 Logitech G Pro Wireless — LCK에서 4명, 전체 프로 5명이 같은 모델을 씁니다.
-- 같은 마우스: Delight · Taeyoon · Tarzan · CoreJJ
+- 마우스는 Logitech G Pro Wireless — LCK에서 5명, 전체 프로 6명이 같은 모델을 씁니다.
+- 같은 마우스: Delight · Pyosik · Taeyoon · Tarzan · CoreJJ
 
 | 항목 | 값 | 근거 |
 |---|---|---|
@@ -746,13 +769,13 @@ https://dugout26.github.io/prosetup/players/peyz.html
 
 https://dugout26.github.io/prosetup/players/keria.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — LCK에서 3명, 전체 프로 33명이 같은 모델을 씁니다.
-- 같은 마우스: Lucid · ShowMaker · Siwoo
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 - DPI 800 — LCK 서포터 평균 783(3명 기준)과 비슷.
 
 | 항목 | 값 | 근거 |
 |---|---|---|
-| 마우스 | Logitech G Pro X2 Superstrike | https://prosettings.net/players/keria/ |
+| 마우스 | Logitech G Pro X Superlight 2 (Magenta) | https://specs.gg/Keria |
 | 키보드 | Corsair K70 RGB MK.2 | https://prosettings.net/players/keria/ |
 | 마우스패드 | Razer Goliathus Speed Cosmic | https://prosettings.net/players/keria/ |
 | DPI | 800 | https://prosettings.net/players/keria/ |
@@ -763,8 +786,8 @@ https://dugout26.github.io/prosetup/players/keria.html
 
 https://dugout26.github.io/prosetup/players/siwoo.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — LCK에서 3명, 전체 프로 33명이 같은 모델을 씁니다.
-- 같은 마우스: Lucid · ShowMaker · Keria
+- 마우스는 Logitech G Pro X2 Superstrike — LCK에서 2명, 전체 프로 32명이 같은 모델을 씁니다.
+- 같은 마우스: Lucid · ShowMaker
 - DPI 1200 — LCK 탑 평균 1100(4명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -782,8 +805,8 @@ https://dugout26.github.io/prosetup/players/siwoo.html
 
 https://dugout26.github.io/prosetup/players/chovy.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 16명, 전체 프로 44명이 같은 모델을 씁니다.
-- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 10명
+- 마우스는 Logitech G Pro X Superlight 2 — LCK에서 17명, 전체 프로 45명이 같은 모델을 씁니다.
+- 같은 마우스: Duro · Cuzz · Ucal · Kanavi · Smash · Andil 외 11명
 - DPI 1750 — LCK 미드 평균 1550(6명 기준)보다 높음.
 
 | 항목 | 값 | 근거 |
@@ -815,7 +838,7 @@ https://dugout26.github.io/prosetup/players/ruler.html
 
 https://dugout26.github.io/prosetup/valorant/players/t3xture.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: Dambi · xffero · Autumn · johnqt · s0m · aspas 외 21명
 - eDPI 360 (360° 회전 36.3cm) — VCT 평균 240보다 높은 감도(+50%). 내 감도와 비교 →
 
@@ -915,7 +938,7 @@ https://dugout26.github.io/prosetup/valorant/players/zynx.html
 
 https://dugout26.github.io/prosetup/valorant/players/dambi.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · xffero · Autumn · johnqt · s0m · aspas 외 21명
 - eDPI 280 (360° 회전 46.7cm) — VCT 평균 240보다 높은 감도(+17%). 내 감도와 비교 →
 
@@ -1107,7 +1130,7 @@ https://dugout26.github.io/prosetup/valorant/players/f0rsaken.html
 
 https://dugout26.github.io/prosetup/valorant/players/something.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: Kushy · SyouTa · JitBoyS · BeYN · free1ng · timotino 외 23명
 - eDPI 400 (360° 회전 32.7cm) — VCT 평균 240보다 높은 감도(+67%). 내 감도와 비교 →
 
@@ -1242,7 +1265,7 @@ https://dugout26.github.io/prosetup/valorant/players/crazyguy.html
 
 https://dugout26.github.io/prosetup/valorant/players/kushy.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · SyouTa · JitBoyS · BeYN · free1ng · timotino 외 23명
 - eDPI 224 (360° 회전 58.3cm) — VCT 평균 240보다 낮은 감도(-6%). 내 감도와 비교 →
 
@@ -1260,7 +1283,7 @@ https://dugout26.github.io/prosetup/valorant/players/kushy.html
 
 https://dugout26.github.io/prosetup/valorant/players/xffero.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · Autumn · johnqt · s0m · aspas 외 21명
 - eDPI 200 (360° 회전 65.3cm) — VCT 평균 240보다 낮은 감도(-17%). 내 감도와 비교 →
 
@@ -1376,7 +1399,7 @@ https://dugout26.github.io/prosetup/valorant/players/eko.html
 
 https://dugout26.github.io/prosetup/valorant/players/syouta.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · JitBoyS · BeYN · free1ng · timotino 외 23명
 - eDPI 284 (360° 회전 46.0cm) — VCT 평균 240보다 높은 감도(+19%). 내 감도와 비교 →
 
@@ -1434,7 +1457,7 @@ https://dugout26.github.io/prosetup/valorant/players/lammysnax.html
 
 https://dugout26.github.io/prosetup/valorant/players/jitboys.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · BeYN · free1ng · timotino 외 23명
 - eDPI 400 (360° 회전 32.7cm) — VCT 평균 240보다 높은 감도(+67%). 내 감도와 비교 →
 
@@ -1514,7 +1537,7 @@ https://dugout26.github.io/prosetup/valorant/players/lothar.html
 
 https://dugout26.github.io/prosetup/valorant/players/beyn.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · free1ng · timotino 외 23명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -1534,7 +1557,7 @@ https://dugout26.github.io/prosetup/valorant/players/beyn.html
 
 https://dugout26.github.io/prosetup/valorant/players/free1ng.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · timotino 외 23명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -1769,7 +1792,7 @@ https://dugout26.github.io/prosetup/valorant/players/rimuru.html
 
 https://dugout26.github.io/prosetup/valorant/players/autumn.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · johnqt · s0m · aspas 외 21명
 - eDPI 180.8 (360° 회전 72.3cm) — VCT 평균 240보다 낮은 감도(-25%). 내 감도와 비교 →
 
@@ -1867,7 +1890,7 @@ https://dugout26.github.io/prosetup/valorant/players/d3ffo.html
 
 https://dugout26.github.io/prosetup/valorant/players/johnqt.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · s0m · aspas 외 21명
 - eDPI 320 (360° 회전 40.8cm) — VCT 평균 240보다 높은 감도(+34%). 내 감도와 비교 →
 
@@ -2062,7 +2085,7 @@ https://dugout26.github.io/prosetup/valorant/players/ethan.html
 
 https://dugout26.github.io/prosetup/valorant/players/s0m.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · aspas 외 21명
 - eDPI 320 (360° 회전 40.8cm) — VCT 평균 240보다 높은 감도(+34%). 내 감도와 비교 →
 
@@ -2217,7 +2240,7 @@ https://dugout26.github.io/prosetup/valorant/players/nadeshot.html
 
 https://dugout26.github.io/prosetup/valorant/players/timotino.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 225.6 (360° 회전 57.9cm) — VCT 평균 240보다 낮은 감도(-6%). 내 감도와 비교 →
 
@@ -2315,7 +2338,7 @@ https://dugout26.github.io/prosetup/valorant/players/darker.html
 
 https://dugout26.github.io/prosetup/valorant/players/erde.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -2335,7 +2358,7 @@ https://dugout26.github.io/prosetup/valorant/players/erde.html
 
 https://dugout26.github.io/prosetup/valorant/players/zekken.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 280 (360° 회전 46.7cm) — VCT 평균 240보다 높은 감도(+17%). 내 감도와 비교 →
 
@@ -2355,7 +2378,7 @@ https://dugout26.github.io/prosetup/valorant/players/zekken.html
 
 https://dugout26.github.io/prosetup/valorant/players/aspas.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 320 (360° 회전 40.8cm) — VCT 평균 240보다 높은 감도(+34%). 내 감도와 비교 →
 
@@ -2414,7 +2437,7 @@ https://dugout26.github.io/prosetup/valorant/players/mazino.html
 
 https://dugout26.github.io/prosetup/valorant/players/tex.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 176 (360° 회전 74.2cm) — VCT 평균 240보다 낮은 감도(-27%). 내 감도와 비교 →
 
@@ -2452,7 +2475,7 @@ https://dugout26.github.io/prosetup/valorant/players/tteuw.html
 
 https://dugout26.github.io/prosetup/valorant/players/verno.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 121.6 (360° 회전 107.4cm) — VCT 평균 240보다 낮은 감도(-49%). 내 감도와 비교 →
 
@@ -2492,7 +2515,7 @@ https://dugout26.github.io/prosetup/valorant/players/kingg.html
 
 https://dugout26.github.io/prosetup/valorant/players/spikezin.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 184 (360° 회전 71.0cm) — VCT 평균 240보다 낮은 감도(-23%). 내 감도와 비교 →
 
@@ -2552,7 +2575,7 @@ https://dugout26.github.io/prosetup/valorant/players/neon.html
 
 https://dugout26.github.io/prosetup/valorant/players/blowz.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -2629,7 +2652,7 @@ https://dugout26.github.io/prosetup/valorant/players/adverso.html
 
 https://dugout26.github.io/prosetup/valorant/players/saadhak.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 229.5 (360° 회전 56.9cm) — VCT 평균 240보다 낮은 감도(-4%). 내 감도와 비교 →
 
@@ -2768,7 +2791,7 @@ https://dugout26.github.io/prosetup/valorant/players/shanks.html
 
 https://dugout26.github.io/prosetup/valorant/players/valyn.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 240 (360° 회전 54.4cm) — VCT 평균 240보다 낮은 감도(+0%). 내 감도와 비교 →
 
@@ -2888,7 +2911,7 @@ https://dugout26.github.io/prosetup/valorant/players/tck.html
 
 https://dugout26.github.io/prosetup/valorant/players/jackk.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 256 (360° 회전 51.0cm) — VCT 평균 240보다 높은 감도(+7%). 내 감도와 비교 →
 
@@ -3006,7 +3029,7 @@ https://dugout26.github.io/prosetup/valorant/players/bao.html
 
 https://dugout26.github.io/prosetup/valorant/players/paincakes.html
 
-- 마우스는 Logitech G Pro Wireless — VCT에선 혼자 쓰고, 다른 리그 프로 5명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro Wireless — VCT에선 혼자 쓰고, 다른 리그 프로 6명이 같은 모델을 씁니다.
 - eDPI 232 (360° 회전 56.3cm) — VCT 평균 240보다 낮은 감도(-3%). 내 감도와 비교 →
 
 | 항목 | 값 | 근거 |
@@ -3042,7 +3065,7 @@ https://dugout26.github.io/prosetup/valorant/players/zerona.html
 
 https://dugout26.github.io/prosetup/valorant/players/c0m.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -3080,7 +3103,7 @@ https://dugout26.github.io/prosetup/valorant/players/shyy.html
 
 https://dugout26.github.io/prosetup/valorant/players/koalanoob.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 220.8 (360° 회전 59.2cm) — VCT 평균 240보다 낮은 감도(-8%). 내 감도와 비교 →
 
@@ -3120,7 +3143,7 @@ https://dugout26.github.io/prosetup/valorant/players/artzin.html
 
 https://dugout26.github.io/prosetup/valorant/players/basic.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 224 (360° 회전 58.3cm) — VCT 평균 240보다 낮은 감도(-6%). 내 감도와 비교 →
 
@@ -3219,7 +3242,7 @@ https://dugout26.github.io/prosetup/valorant/players/prod.html
 
 https://dugout26.github.io/prosetup/valorant/players/cloud.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 320 (360° 회전 40.8cm) — VCT 평균 240보다 높은 감도(+34%). 내 감도와 비교 →
 
@@ -3278,7 +3301,7 @@ https://dugout26.github.io/prosetup/valorant/players/veqaj.html
 
 https://dugout26.github.io/prosetup/valorant/players/benjyfishy.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 216 (360° 회전 60.5cm) — VCT 평균 240보다 낮은 감도(-10%). 내 감도와 비교 →
 
@@ -3317,7 +3340,7 @@ https://dugout26.github.io/prosetup/valorant/players/sirmaza.html
 
 https://dugout26.github.io/prosetup/valorant/players/riens.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 216 (360° 회전 60.5cm) — VCT 평균 240보다 낮은 감도(-10%). 내 감도와 비교 →
 
@@ -3413,7 +3436,7 @@ https://dugout26.github.io/prosetup/valorant/players/frttt.html
 
 https://dugout26.github.io/prosetup/valorant/players/mendo.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 247.5 (360° 회전 52.8cm) — VCT 평균 240보다 높은 감도(+3%). 내 감도와 비교 →
 
@@ -3433,7 +3456,7 @@ https://dugout26.github.io/prosetup/valorant/players/mendo.html
 
 https://dugout26.github.io/prosetup/valorant/players/kamo.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -3453,7 +3476,7 @@ https://dugout26.github.io/prosetup/valorant/players/kamo.html
 
 https://dugout26.github.io/prosetup/valorant/players/kicks.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 216 (360° 회전 60.5cm) — VCT 평균 240보다 낮은 감도(-10%). 내 감도와 비교 →
 
@@ -3473,7 +3496,7 @@ https://dugout26.github.io/prosetup/valorant/players/kicks.html
 
 https://dugout26.github.io/prosetup/valorant/players/purp0.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -3551,7 +3574,7 @@ https://dugout26.github.io/prosetup/valorant/players/jamppi.html
 
 https://dugout26.github.io/prosetup/valorant/players/sayonara.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -3630,7 +3653,7 @@ https://dugout26.github.io/prosetup/valorant/players/sheydos.html
 
 https://dugout26.github.io/prosetup/valorant/players/n4rrate.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 256 (360° 회전 51.0cm) — VCT 평균 240보다 높은 감도(+7%). 내 감도와 비교 →
 
@@ -3650,7 +3673,7 @@ https://dugout26.github.io/prosetup/valorant/players/n4rrate.html
 
 https://dugout26.github.io/prosetup/valorant/players/lewn.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 280 (360° 회전 46.7cm) — VCT 평균 240보다 높은 감도(+17%). 내 감도와 비교 →
 
@@ -3670,7 +3693,7 @@ https://dugout26.github.io/prosetup/valorant/players/lewn.html
 
 https://dugout26.github.io/prosetup/valorant/players/dos9.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 216 (360° 회전 60.5cm) — VCT 평균 240보다 낮은 감도(-10%). 내 감도와 비교 →
 
@@ -3690,7 +3713,7 @@ https://dugout26.github.io/prosetup/valorant/players/dos9.html
 
 https://dugout26.github.io/prosetup/valorant/players/avez.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -3806,7 +3829,7 @@ https://dugout26.github.io/prosetup/valorant/players/rosé.html
 
 https://dugout26.github.io/prosetup/valorant/players/mrfalin.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 336 (360° 회전 38.9cm) — VCT 평균 240보다 높은 감도(+40%). 내 감도와 비교 →
 
@@ -3865,7 +3888,7 @@ https://dugout26.github.io/prosetup/valorant/players/yetujey.html
 
 https://dugout26.github.io/prosetup/valorant/players/wo0t.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 250 (360° 회전 52.3cm) — VCT 평균 240보다 높은 감도(+4%). 내 감도와 비교 →
 
@@ -3905,7 +3928,7 @@ https://dugout26.github.io/prosetup/valorant/players/sociablee.html
 
 https://dugout26.github.io/prosetup/valorant/players/xeus.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -3925,7 +3948,7 @@ https://dugout26.github.io/prosetup/valorant/players/xeus.html
 
 https://dugout26.github.io/prosetup/valorant/players/marteen.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 96 (360° 회전 136.1cm) — VCT 평균 240보다 낮은 감도(-60%). 내 감도와 비교 →
 
@@ -4065,7 +4088,7 @@ https://dugout26.github.io/prosetup/valorant/players/wens.html
 
 https://dugout26.github.io/prosetup/valorant/players/shao.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 280 (360° 회전 46.7cm) — VCT 평균 240보다 높은 감도(+17%). 내 감도와 비교 →
 
@@ -4085,7 +4108,7 @@ https://dugout26.github.io/prosetup/valorant/players/shao.html
 
 https://dugout26.github.io/prosetup/valorant/players/ange1.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 400 (360° 회전 32.7cm) — VCT 평균 240보다 높은 감도(+67%). 내 감도와 비교 →
 
@@ -4164,7 +4187,7 @@ https://dugout26.github.io/prosetup/valorant/players/cyvoph.html
 
 https://dugout26.github.io/prosetup/valorant/players/hiro.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 192 (360° 회전 68.0cm) — VCT 평균 240보다 낮은 감도(-20%). 내 감도와 비교 →
 
@@ -4343,7 +4366,7 @@ https://dugout26.github.io/prosetup/valorant/players/smoggy.html
 
 https://dugout26.github.io/prosetup/valorant/players/chichoo.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -4383,7 +4406,7 @@ https://dugout26.github.io/prosetup/valorant/players/nobody.html
 
 https://dugout26.github.io/prosetup/valorant/players/knight.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 272 (360° 회전 48.0cm) — VCT 평균 240보다 높은 감도(+14%). 내 감도와 비교 →
 
@@ -4423,7 +4446,7 @@ https://dugout26.github.io/prosetup/valorant/players/whzy.html
 
 https://dugout26.github.io/prosetup/valorant/players/rushia.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -4463,7 +4486,7 @@ https://dugout26.github.io/prosetup/valorant/players/nephh.html
 
 https://dugout26.github.io/prosetup/valorant/players/kai.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 
 | 항목 | 값 | 근거 |
@@ -4477,7 +4500,7 @@ https://dugout26.github.io/prosetup/valorant/players/kai.html
 
 https://dugout26.github.io/prosetup/valorant/players/luok1ng.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 240 (360° 회전 54.4cm) — VCT 평균 240보다 낮은 감도(+0%). 내 감도와 비교 →
 
@@ -4534,7 +4557,7 @@ https://dugout26.github.io/prosetup/valorant/players/abo.html
 
 https://dugout26.github.io/prosetup/valorant/players/delb.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 164.8 (360° 회전 79.3cm) — VCT 평균 240보다 낮은 감도(-31%). 내 감도와 비교 →
 
@@ -4612,7 +4635,7 @@ https://dugout26.github.io/prosetup/valorant/players/splash.html
 
 https://dugout26.github.io/prosetup/valorant/players/scales.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 280 (360° 회전 46.7cm) — VCT 평균 240보다 높은 감도(+17%). 내 감도와 비교 →
 
@@ -4672,7 +4695,7 @@ https://dugout26.github.io/prosetup/valorant/players/berlin.html
 
 https://dugout26.github.io/prosetup/valorant/players/yuicaw.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 172 (360° 회전 75.9cm) — VCT 평균 240보다 낮은 감도(-28%). 내 감도와 비교 →
 
@@ -4712,7 +4735,7 @@ https://dugout26.github.io/prosetup/valorant/players/k1ra.html
 
 https://dugout26.github.io/prosetup/valorant/players/f4ngeer.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 160 (360° 회전 81.6cm) — VCT 평균 240보다 낮은 감도(-33%). 내 감도와 비교 →
 
@@ -4752,7 +4775,7 @@ https://dugout26.github.io/prosetup/valorant/players/lysoar.html
 
 https://dugout26.github.io/prosetup/valorant/players/happywei.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 569.6 (360° 회전 22.9cm) — VCT 평균 240보다 높은 감도(+138%). 내 감도와 비교 →
 
@@ -4849,7 +4872,7 @@ https://dugout26.github.io/prosetup/valorant/players/guang.html
 
 https://dugout26.github.io/prosetup/valorant/players/swagzor.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 184 (360° 회전 71.0cm) — VCT 평균 240보다 낮은 감도(-23%). 내 감도와 비교 →
 
@@ -5005,7 +5028,7 @@ https://dugout26.github.io/prosetup/valorant/players/spring.html
 
 https://dugout26.github.io/prosetup/valorant/players/haodong.html
 
-- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 44명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X Superlight 2 — VCT에서 27명, 전체 프로 45명이 같은 모델을 씁니다.
 - 같은 마우스: t3xture · Dambi · xffero · Autumn · johnqt · s0m 외 21명
 - eDPI 276 (360° 회전 47.3cm) — VCT 평균 240보다 높은 감도(+15%). 내 감도와 비교 →
 
@@ -5025,7 +5048,7 @@ https://dugout26.github.io/prosetup/valorant/players/haodong.html
 
 https://dugout26.github.io/prosetup/valorant/players/vo0kashu.html
 
-- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 33명이 같은 모델을 씁니다.
+- 마우스는 Logitech G Pro X2 Superstrike — VCT에서 29명, 전체 프로 32명이 같은 모델을 씁니다.
 - 같은 마우스: something · Kushy · SyouTa · JitBoyS · BeYN · free1ng 외 23명
 - eDPI 168.8 (360° 회전 77.4cm) — VCT 평균 240보다 낮은 감도(-30%). 내 감도와 비교 →
 
@@ -5108,7 +5131,7 @@ https://dugout26.github.io/prosetup/gear/zowie-xl2566k.html
 
 - 스펙: 24.5인치 · FHD · 360Hz · TN · DyAc+
 
-### Logitech G Pro X Superlight 2 (마우스, 프로 45명)
+### Logitech G Pro X Superlight 2 (마우스, 프로 46명)
 
 https://dugout26.github.io/prosetup/gear/logitech-g-pro-x-superlight-2.html
 
@@ -5134,7 +5157,7 @@ https://dugout26.github.io/prosetup/gear/artisan-ninja-fx-zero-soft.html
 https://dugout26.github.io/prosetup/gear/razer-viper-v4-pro.html
 
 
-### Logitech G Pro X2 Superstrike (마우스, 프로 34명)
+### Logitech G Pro X2 Superstrike (마우스, 프로 33명)
 
 https://dugout26.github.io/prosetup/gear/logitech-g-pro-x2-superstrike.html
 
@@ -5196,7 +5219,7 @@ https://dugout26.github.io/prosetup/gear/zowie-xl2546k.html
 
 - 스펙: 24.5인치 · FHD · 240Hz · TN · DyAc+
 
-### Logitech G PRO X 2 Headset (헤드셋, 프로 14명)
+### Logitech G PRO X 2 Headset (헤드셋, 프로 15명)
 
 https://dugout26.github.io/prosetup/gear/logitech-g-pro-x-2-headset.html
 
@@ -5267,6 +5290,16 @@ https://dugout26.github.io/prosetup/gear/sony-inzone-m10s.html
 https://dugout26.github.io/prosetup/gear/asus-rog-falchion-ace-75-he.html
 
 
+### Logitech G Pro Wireless (마우스, 프로 7명)
+
+https://dugout26.github.io/prosetup/gear/logitech-g-pro-wireless.html
+
+- 스펙: 80g · 무선(LIGHTSPEED) · HERO 센서 · 좌우 버튼 교체형
+- 장점: 수년간 프로씬을 지배한 검증된 형상
+- 장점: 양손잡이 대응 — 측면 버튼 탈착 가능
+- 단점: 단종 수순이라 신품 구하기 어려움
+- 단점: 요즘 기준으론 무거운 편(80g)
+
 ### Razer DeathAdder V4 Pro (마우스, 프로 7명)
 
 https://dugout26.github.io/prosetup/gear/razer-deathadder-v4-pro.html
@@ -5295,16 +5328,6 @@ https://dugout26.github.io/prosetup/gear/logitech-g840.html
 - 장점: 키보드까지 덮는 장패드 — 책상 통일감
 - 장점: 마우스 이동 범위 제약이 없음
 - 단점: 부피가 커서 청소·보관이 번거로움
-
-### Logitech G Pro Wireless (마우스, 프로 6명)
-
-https://dugout26.github.io/prosetup/gear/logitech-g-pro-wireless.html
-
-- 스펙: 80g · 무선(LIGHTSPEED) · HERO 센서 · 좌우 버튼 교체형
-- 장점: 수년간 프로씬을 지배한 검증된 형상
-- 장점: 양손잡이 대응 — 측면 버튼 탈착 가능
-- 단점: 단종 수순이라 신품 구하기 어려움
-- 단점: 요즘 기준으론 무거운 편(80g)
 
 ### Razer Huntsman V3 Pro TKL (키보드, 프로 6명)
 
@@ -5446,6 +5469,11 @@ https://dugout26.github.io/prosetup/gear/logitech-g-pro-x-tkl-rapid.html
 - 단점: 자석축 특성상 오타 방지 세팅에 적응 시간이 필요
 - 단점: 가격이 비쌈
 
+### ASTRO A50 (헤드셋, 프로 4명)
+
+https://dugout26.github.io/prosetup/gear/astro-a50.html
+
+
 ### ZOWIE G-SR-SE BLUE II (마우스패드, 프로 4명)
 
 https://dugout26.github.io/prosetup/gear/zowie-g-sr-se-blue-ii.html
@@ -5556,9 +5584,9 @@ https://dugout26.github.io/prosetup/gear/logitech-g715.html
 https://dugout26.github.io/prosetup/gear/zowie-g-sr-iii.html
 
 
-### ASTRO A50 (헤드셋, 프로 3명)
+### HP X27i (모니터, 프로 3명)
 
-https://dugout26.github.io/prosetup/gear/astro-a50.html
+https://dugout26.github.io/prosetup/gear/hp-x27i.html
 
 
 ### Alienware AW2518H (모니터, 프로 3명)
@@ -5737,7 +5765,7 @@ https://dugout26.github.io/prosetup/guides/mouse-acceleration.html
 빠르게 여는 법: Win + R → main.cpl 입력 → 엔터.
 같이 확인할 것
 포인터 속도는 기본값(가운데, 11칸 중 6번째)이 1:1입니다. 감도는 마우스 DPI와 게임 안에서 조절하는 편이 계산하기 쉽습니다.
-LoL은 윈도우 커서를 그대로 쓰는 게임이라 윈도우 가속·포인터 속도가 체감에 바로 영향을 줍니다. LCK 선수 중 DPI가 확인된 20명의 중앙값은 800이고, 많이 쓰는 값은 800(9명), 1200(2명), 1800(2명), 400(1명)입니다.
+LoL은 윈도우 커서를 그대로 쓰는 게임이라 윈도우 가속·포인터 속도가 체감에 바로 영향을 줍니다. LCK 선수 중 DPI가 확인된 21명의 중앙값은 800이고, 많이 쓰는 값은 800(10명), 1200(2명), 1800(2명), 400(1명)입니다.
 마우스 제조사 소프트웨어(G HUB, Synapse 등)에 가속·각도 보정 옵션이 따로 있으면 그것도 끕니다.
 설정을 바꾼 뒤에는 감도 변환기로 cm/360을 확인해 두면 장비를 바꿔도 같은 감도를 맞출 수 있습니다.
 자주 묻는 질문
@@ -5748,7 +5776,7 @@ LoL은 윈도우 커서를 그대로 쓰는 게임이라 윈도우 가속·포�
 게임 안에서 원시 입력(Raw Input)을 켜면 윈도우 설정은 상관없나요?
 원시 입력을 쓰는 게임은 윈도우 가속 영향을 받지 않습니다. LoL처럼 윈도우 커서를 그대로 쓰는 게임은 윈도우 설정이 그대로 적용됩니다.
 LCK 프로들은 DPI를 얼마로 쓰나요?
-LCK 선수 중 DPI가 확인된 20명의 중앙값은 800이고, 많이 쓰는 값은 800(9명), 1200(2명), 1800(2명), 400(1명)입니다.
+LCK 선수 중 DPI가 확인된 21명의 중앙값은 800이고, 많이 쓰는 값은 800(10명), 1200(2명), 1800(2명), 400(1명)입니다.
 
 
 ### LoL 프로 모니터
@@ -5757,16 +5785,17 @@ https://dugout26.github.io/prosetup/guides/lol-monitor.html
 
 홈 › LoL 모니터 가이드
 LoL 프로게이머 모니터 — 인치·주사율(Hz)·거리 가이드
-LCK 선수 중 개인 모니터가 확인된 14명의 모델을 집계했습니다.
+LCK 선수 중 개인 모니터가 확인된 16명의 모델을 집계했습니다.
 크기: 24.5인치 10명 · 24.1인치 1명 · 27인치 1명. 주사율: 360Hz 8명 · 280Hz 2명 · 600Hz 1명 · 240Hz 1명 (스펙이 표기된 모델만).
 제품별 사용 선수감도 변환기마우스 가속 끄기LoL 모니터 가이드원딜 마우스
 한 줄 결론 — LCK 프로 개인 모니터는 24~25인치급 고주사율이 대부분입니다. 가장 많이 쓰는 모델은 LG UltraGear 25GR75FG(8명).
 LCK 선수 개인 모니터
 모델 · 사용 선수인원
 LG UltraGear 25GR75FG24.5인치 · FHD · 360Hz · IPSLucid, Viper, Ucal, Delight, Andil, Zeka, Zeus, Siwoo8명
-HP X27i스펙 미표기Kingen, Taeyoon2명
+HP X27i스펙 미표기Kingen, Pyosik, Taeyoon3명
 ZOWIE XL2586X+24.1인치 · FHD · 600Hz · TN · DyAc 2Kanavi1명최저가 →
 ASUS TUF Gaming VG259QM24.5인치 · FHD · 280Hz · Fast IPSShowMaker1명최저가 →
+ASUS TUF VG259QM스펙 미표기Canyon1명최저가 →
 ASUS ROG Swift PG258Q24.5인치 · FHD · 240Hz · TN · G-SYNCBdd1명
 ASUS TUF Gaming VG279QM27인치 · FHD · 280Hz · Fast IPS · G-SYNC 호환Faker1명최저가 →
 LCK 경기장에서는 HP OMEN 25가 지급됩니다. 위 표는 선수 개인(연습·방송) 모니터 기준입니다.
@@ -5786,7 +5815,7 @@ LoL 클라이언트 설정의 프레임 제한을 모니터 주사율 이상으�
 더 보기: LCK 모니터 사용률 순위 · 제품별 사용 선수
 자주 묻는 질문
 LCK 프로들이 가장 많이 쓰는 모니터는?
-LG UltraGear 25GR75FG입니다. 개인 모니터가 확인된 14명 중 8명이 씁니다.
+LG UltraGear 25GR75FG입니다. 개인 모니터가 확인된 16명 중 8명이 씁니다.
 LoL에 240Hz가 꼭 필요한가요?
 필수는 아닙니다. 다만 커서·스킬샷 움직임이 부드러워지고, 프로 다수가 고주사율을 씁니다. 그래픽카드가 그 프레임을 내는지 먼저 확인하세요.
 경기장 모니터와 개인 모니터가 다른가요?
@@ -5849,16 +5878,16 @@ https://dugout26.github.io/prosetup/guides/keyboard.html
 
 LoL 홈 › 장비 랭킹 › 키보드
 프로게이머 키보드 추천 — LCK 선수 사용률 순위 (2027)
-LCK 선수 44명의 키보드 데이터를 집계했습니다.
-1위는 Logitech G Pro X TKL(10명, 23%). 프로 사용률 순서대로 스펙·장단점·구매 링크를 정리했습니다.
+LCK 선수 45명의 키보드 데이터를 집계했습니다.
+1위는 Logitech G Pro X TKL(10명, 22%). 프로 사용률 순서대로 스펙·장단점·구매 링크를 정리했습니다.
 전체 랭킹키보드마우스헤드셋모니터마우스패드
-사용률 TOP5 키보드 키보드 데이터가 있는 44명 기준
+사용률 TOP5 키보드 키보드 데이터가 있는 45명 기준
 #제품사용률
-1Logitech G Pro X TKL텐키리스 · 무선(LIGHTSPEED) · 기계식 · 착탈식 케이블Bdd, Canyon, Cuzz 외 710명23%최저가 →
+1Logitech G Pro X TKL텐키리스 · 무선(LIGHTSPEED) · 기계식 · 착탈식 케이블Bdd, Canyon, Cuzz 외 710명22%최저가 →
 2Logitech G715텐키리스 · 무선 · 기계식 · 오로라 컬렉션(화이트/파스텔)Chovy, Lucid, ShowMaker3명7%최저가 →
-3Logitech G Pro X텐키리스 · 유선 · 기계식 · 스위치 교체(핫스왑) 지원Peyz, Smash2명5%대안최저가 →
-4Logitech G Pro X KeyboardCaps, Inspired2명5%대안최저가 →
-5Logitech G Pro X TKL RAPID텐키리스 · 아날로그 스위치 · 작동점 조절 · 래피드 트리거Andil, Gumayusi2명5%최저가 →
+3Logitech G Pro X텐키리스 · 유선 · 기계식 · 스위치 교체(핫스왑) 지원Peyz, Smash2명4%대안최저가 →
+4Logitech G Pro X KeyboardCaps, Inspired2명4%대안최저가 →
+5Logitech G Pro X TKL RAPID텐키리스 · 아날로그 스위치 · 작동점 조절 · 래피드 트리거Andil, Gumayusi2명4%최저가 →
 순위별 상세
 1위 · 10명Logitech G Pro X TKL
 텐키리스 · 무선(LIGHTSPEED) · 기계식 · 착탈식 케이블
@@ -5936,11 +5965,11 @@ Corsair K70 RGB MK.2최저가 →
 Corsair K70 RGB MK.2 SE최저가 →
 자주 묻는 질문
 LCK 프로게이머가 가장 많이 쓰는 키보드는?
-Logitech G Pro X TKL입니다. 키보드 정보가 확인된 44명 중 10명(23%)이 사용합니다.
+Logitech G Pro X TKL입니다. 키보드 정보가 확인된 45명 중 10명(22%)이 사용합니다.
 키보드 사용률 2·3위는?
 2위 Logitech G715(3명), 3위 Logitech G Pro X(2명)입니다.
 데이터는 언제 기준인가요?
-2026-08 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
+2026-12 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
 프로가 쓰는 키보드를 그대로 사도 되나요?
 프로 사용률은 많이 검증된 모델이라는 뜻이지 누구에게나 맞는다는 뜻은 아닙니다. 손 크기·그립·예산에 맞는지 먼저 확인하세요.
 
@@ -5951,15 +5980,15 @@ https://dugout26.github.io/prosetup/guides/mouse.html
 
 LoL 홈 › 장비 랭킹 › 마우스
 LCK 선수 마우스 순위 — 프로게이머 마우스 추천 (2027)
-LCK 선수 47명의 마우스 데이터를 집계했습니다.
-1위는 Logitech G Pro X Superlight 2(16명, 34%). 프로 사용률 순서대로 스펙·장단점·구매 링크를 정리했습니다.
+LCK 선수 48명의 마우스 데이터를 집계했습니다.
+1위는 Logitech G Pro X Superlight 2(16명, 33%). 프로 사용률 순서대로 스펙·장단점·구매 링크를 정리했습니다.
 전체 랭킹키보드마우스헤드셋모니터마우스패드
-사용률 TOP5 마우스 마우스 데이터가 있는 47명 기준
+사용률 TOP5 마우스 마우스 데이터가 있는 48명 기준
 #제품사용률
-1Logitech G Pro X Superlight 260g · 무선(LIGHTSPEED) · HERO 2 센서 · 최대 32,000 DPIAndil, Canyon, Chovy 외 1316명34%최저가 →
-2Logitech G Pro Wireless80g · 무선(LIGHTSPEED) · HERO 센서 · 좌우 버튼 교체형CoreJJ, Delight, Peyz 외 25명11%대안최저가 →
-3Logitech G Pro X SuperlightCaps, Diable, Hans Sama 외 14명9%최저가 →
-4Logitech G Pro X2 Superstrike무선 · 인덕티브 방식 햅틱 트리거(가변 작동점) · 2026 신형Keria, Lucid, ShowMaker 외 14명9%최저가 →
+1Logitech G Pro X Superlight 260g · 무선(LIGHTSPEED) · HERO 2 센서 · 최대 32,000 DPIAndil, Canyon, Chovy 외 1316명33%최저가 →
+2Logitech G Pro Wireless80g · 무선(LIGHTSPEED) · HERO 센서 · 좌우 버튼 교체형CoreJJ, Delight, Peyz 외 36명12%대안최저가 →
+3Logitech G Pro X SuperlightCaps, Diable, Hans Sama 외 14명8%최저가 →
+4Logitech G Pro X2 Superstrike무선 · 인덕티브 방식 햅틱 트리거(가변 작동점) · 2026 신형Lucid, ShowMaker, Siwoo3명6%최저가 →
 5Razer Viper V3 Pro약 54g · 무선 · Focus Pro 35K 센서 · 최대 8,000Hz 폴링Doran, Rookie, Zeus3명6%최저가 →
 순위별 상세
 1위 · 16명Logitech G Pro X Superlight 2
@@ -5971,9 +6000,9 @@ LCK 선수 47명의 마우스 데이터를 집계했습니다.
 측면 버튼 2개뿐 — 매크로 활용은 제한적
 무광 코팅이라 손에 땀이 많으면 미끄러짐 호불호
 쿠팡 최저가 확인 →
-2위 · 5명Logitech G Pro Wireless
+2위 · 6명Logitech G Pro Wireless
 80g · 무선(LIGHTSPEED) · HERO 센서 · 좌우 버튼 교체형
-사용 선수: CoreJJ, Delight, Peyz, Taeyoon, Tarzan
+사용 선수: CoreJJ, Delight, Peyz, Pyosik, Taeyoon, Tarzan
 수년간 프로씬을 지배한 검증된 형상
 양손잡이 대응 — 측면 버튼 탈착 가능
 단종 수순이라 신품 구하기 어려움
@@ -5989,9 +6018,9 @@ Logitech G Pro X2 Superstrike무선 · 인덕티브 방식 햅틱 트리거(가�
 후속 모델이 나와 구형은 재고 소진 시 품절될 수 있어요. 같은 계열 최신 모델을 함께 확인해 보세요.
 Logitech G Pro X Superlight 260g · 무선(LIGHTSPEED) · HERO 2 센서 · 최대 32,000 DPI최저가 →
 Logitech G Pro X2 Superstrike무선 · 인덕티브 방식 햅틱 트리거(가변 작동점) · 2026 신형최저가 →
-4위 · 4명Logitech G Pro X2 Superstrike
+4위 · 3명Logitech G Pro X2 Superstrike
 무선 · 인덕티브 방식 햅틱 트리거(가변 작동점) · 2026 신형
-사용 선수: Keria, Lucid, ShowMaker, Siwoo
+사용 선수: Lucid, ShowMaker, Siwoo
 클릭 작동점을 소프트웨어로 조절 — 취향 세팅 폭이 큼
 기계식 스위치가 아니라 클릭 채터링 이슈에서 자유
 30만원대로 가격이 높음
@@ -6006,7 +6035,13 @@ Logitech G Pro X2 Superstrike무선 · 인덕티브 방식 햅틱 트리거(가�
 8K 폴링은 PC 사양을 많이 탐
 대칭형이라 손바닥 그립엔 지지력이 아쉽다는 평
 쿠팡 최저가 확인 →
-6위 · 2명Logitech G903
+6위 · 2명Logitech G Pro X Superlight 2 (Magenta)
+사용 선수: Keria, Ucal
+추천 대안 모델
+쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
+Logitech G Pro X Superlight 260g · 무선(LIGHTSPEED) · HERO 2 센서 · 최대 32,000 DPI최저가 →
+Logitech G Pro X Superlight최저가 →
+7위 · 2명Logitech G903
 약 110g · 무선(LIGHTSPEED) · POWERPLAY 무선 충전 호환
 사용 선수: Aiming, Bdd
 무선 충전 패드와 조합하면 충전 자체를 신경 쓸 필요 없음
@@ -6014,14 +6049,8 @@ Logitech G Pro X2 Superstrike무선 · 인덕티브 방식 햅틱 트리거(가�
 경량화 트렌드와 반대 — 110g은 요즘 기준 무거움
 구형 모델
 쿠팡 최저가 확인 →
-7위 · 1명Logitech G Pro Gaming Mouse
+8위 · 1명Logitech G Pro Gaming Mouse
 사용 선수: TheShy
-추천 대안 모델
-쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
-Logitech G Pro X Superlight 260g · 무선(LIGHTSPEED) · HERO 2 센서 · 최대 32,000 DPI최저가 →
-Logitech G Pro X Superlight최저가 →
-8위 · 1명Logitech G Pro X Superlight 2 (Magenta)
-사용 선수: Ucal
 추천 대안 모델
 쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
 Logitech G Pro X Superlight 260g · 무선(LIGHTSPEED) · HERO 2 센서 · 최대 32,000 DPI최저가 →
@@ -6040,11 +6069,11 @@ Logitech G Pro X Superlight 260g · 무선(LIGHTSPEED) · HERO 2 센서 · 최�
 Logitech G Pro X Superlight최저가 →
 자주 묻는 질문
 LCK 프로게이머가 가장 많이 쓰는 마우스는?
-Logitech G Pro X Superlight 2입니다. 마우스 정보가 확인된 47명 중 16명(34%)이 사용합니다.
+Logitech G Pro X Superlight 2입니다. 마우스 정보가 확인된 48명 중 16명(33%)이 사용합니다.
 마우스 사용률 2·3위는?
-2위 Logitech G Pro Wireless(5명), 3위 Logitech G Pro X Superlight(4명)입니다.
+2위 Logitech G Pro Wireless(6명), 3위 Logitech G Pro X Superlight(4명)입니다.
 데이터는 언제 기준인가요?
-2026-08 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
+2026-12 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
 프로가 쓰는 마우스를 그대로 사도 되나요?
 프로 사용률은 많이 검증된 모델이라는 뜻이지 누구에게나 맞는다는 뜻은 아닙니다. 손 크기·그립·예산에 맞는지 먼저 확인하세요.
 
@@ -6055,16 +6084,16 @@ https://dugout26.github.io/prosetup/guides/headset.html
 
 LoL 홈 › 장비 랭킹 › 헤드셋
 프로게이머 헤드셋 추천 — LCK 선수 사용률 순위 (2027)
-LCK 선수 33명의 헤드셋 데이터를 집계했습니다.
-1위는 Logitech G PRO X 2 Lightspeed(5명, 15%). 프로 사용률 순서대로 스펙·장단점·구매 링크를 정리했습니다.
+LCK 선수 35명의 헤드셋 데이터를 집계했습니다.
+1위는 Logitech G PRO X 2 Lightspeed(5명, 14%). 프로 사용률 순서대로 스펙·장단점·구매 링크를 정리했습니다.
 전체 랭킹키보드마우스헤드셋모니터마우스패드
-사용률 TOP5 헤드셋 헤드셋 데이터가 있는 33명 기준
+사용률 TOP5 헤드셋 헤드셋 데이터가 있는 35명 기준
 #제품사용률
-1Logitech G PRO X 2 Lightspeed무선(LIGHTSPEED/블루투스) · 50mm 그래핀 드라이버 · Blue VO!CE 마이크Aiming, Andil, Cuzz 외 25명15%최저가 →
-2Logitech G733무선(LIGHTSPEED) · 약 278g · 서스펜션 헤드밴드 · RGBdeokdam, Lucid, Peter 외 14명12%최저가 →
-3Razer BlackShark V3 Pro무선 · 착탈식 마이크 · 상위 라인 최신 세대Caliste, Delight, Viper 외 14명12%최저가 →
+1Logitech G PRO X 2 Lightspeed무선(LIGHTSPEED/블루투스) · 50mm 그래핀 드라이버 · Blue VO!CE 마이크Aiming, Andil, Cuzz 외 25명14%최저가 →
+2Logitech G733무선(LIGHTSPEED) · 약 278g · 서스펜션 헤드밴드 · RGBdeokdam, Lucid, Peter 외 14명11%최저가 →
+3Razer BlackShark V3 Pro무선 · 착탈식 마이크 · 상위 라인 최신 세대Caliste, Delight, Viper 외 14명11%최저가 →
 4Razer BlackShark V2 Pro무선 · 50mm 드라이버 · THX 공간음향 · 착탈식 마이크Faker, Inspired, Ucal3명9%최저가 →
-5HyperX Cloud Flight S무선 · 30시간급 배터리 · Qi 무선 충전 지원Kingen, Taeyoon2명6%최저가 →
+5ASTRO A50Bdd, Canyon2명6%최저가 →
 순위별 상세
 1위 · 5명Logitech G PRO X 2 Lightspeed
 무선(LIGHTSPEED/블루투스) · 50mm 그래핀 드라이버 · Blue VO!CE 마이크
@@ -6100,22 +6129,22 @@ V2 Pro 대비 착용감·음향 개선
 추천 대안 모델
 후속 모델이 나와 구형은 재고 소진 시 품절될 수 있어요. 같은 계열 최신 모델을 함께 확인해 보세요.
 Razer BlackShark V3 Pro무선 · 착탈식 마이크 · 상위 라인 최신 세대최저가 →
-5위 · 2명HyperX Cloud Flight S
+5위 · 2명ASTRO A50
+사용 선수: Bdd, Canyon
+쿠팡 최저가 확인 →
+6위 · 2명HyperX Cloud Flight S
 무선 · 30시간급 배터리 · Qi 무선 충전 지원
 사용 선수: Kingen, Taeyoon
 무선 충전 패드에 올려두면 충전 관리가 쉬움
 배터리 지속시간이 길다
 구형 모델이라 신품 유통이 줄어드는 중
 쿠팡 최저가 확인 →
-6위 · 2명Razer Hammerhead Pro V2
+7위 · 2명Razer Hammerhead Pro V2
 사용 선수: Tarzan, TheShy
 추천 대안 모델
 쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
 Razer BlackShark V3 Pro무선 · 착탈식 마이크 · 상위 라인 최신 세대최저가 →
 Razer BlackShark V2 Pro무선 · 50mm 드라이버 · THX 공간음향 · 착탈식 마이크최저가 →
-7위 · 1명ASTRO A50
-사용 선수: Bdd
-쿠팡 최저가 확인 →
 8위 · 1명Alienware AW510H
 사용 선수: Elk
 추천 대안 모델
@@ -6130,11 +6159,11 @@ Logitech G733무선(LIGHTSPEED) · 약 278g · 서스펜션 헤드밴드 · RGB�
 쿠팡 최저가 확인 →
 자주 묻는 질문
 LCK 프로게이머가 가장 많이 쓰는 헤드셋은?
-Logitech G PRO X 2 Lightspeed입니다. 헤드셋 정보가 확인된 33명 중 5명(15%)이 사용합니다.
+Logitech G PRO X 2 Lightspeed입니다. 헤드셋 정보가 확인된 35명 중 5명(14%)이 사용합니다.
 헤드셋 사용률 2·3위는?
 2위 Logitech G733(4명), 3위 Razer BlackShark V3 Pro(4명)입니다.
 데이터는 언제 기준인가요?
-2026-08 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
+2026-12 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
 프로가 쓰는 헤드셋를 그대로 사도 되나요?
 프로 사용률은 많이 검증된 모델이라는 뜻이지 누구에게나 맞는다는 뜻은 아닙니다. 손 크기·그립·예산에 맞는지 먼저 확인하세요.
 
@@ -6145,14 +6174,14 @@ https://dugout26.github.io/prosetup/guides/monitor.html
 
 LoL 홈 › 장비 랭킹 › 모니터
 프로게이머 모니터 추천 — LCK 선수 사용 모니터 순위 (2027)
-LCK 선수 24명의 모니터 데이터를 집계했습니다.
-1위는 LG UltraGear 25GR75FG(12명, 50%). 프로 사용률 순서대로 스펙·장단점·구매 링크를 정리했습니다.
+LCK 선수 26명의 모니터 데이터를 집계했습니다.
+1위는 LG UltraGear 25GR75FG(12명, 46%). 프로 사용률 순서대로 스펙·장단점·구매 링크를 정리했습니다.
 전체 랭킹키보드마우스헤드셋모니터마우스패드
-사용률 TOP5 모니터 모니터 데이터가 있는 24명 기준
+사용률 TOP5 모니터 모니터 데이터가 있는 26명 기준
 #제품사용률
-1LG UltraGear 25GR75FG24.5인치 · FHD · 360Hz · IPSAiming, Andil, Caliste 외 912명50%대안최저가 →
-2Alienware AW2518HHans Sama, Inspired2명8%대안최저가 →
-3HP X27iKingen, Taeyoon2명8%대안최저가 →
+1LG UltraGear 25GR75FG24.5인치 · FHD · 360Hz · IPSAiming, Andil, Caliste 외 912명46%대안최저가 →
+2HP X27iKingen, Pyosik, Taeyoon3명12%대안최저가 →
+3Alienware AW2518HHans Sama, Inspired2명8%대안최저가 →
 4ZOWIE XL2566X+24.5인치 · FHD · 400Hz · TN · DyAc 2Bin, Knight2명8%최저가 →
 5AOC AG251FZ2ECaps1명4%대안최저가 →
 순위별 상세
@@ -6167,14 +6196,14 @@ FHD 해상도라 작업용 겸용에는 아쉬움
 쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
 ZOWIE XL2566X+24.5인치 · FHD · 400Hz · TN · DyAc 2최저가 →
 ASUS TUF Gaming VG259QM24.5인치 · FHD · 280Hz · Fast IPS최저가 →
-2위 · 2명Alienware AW2518H
-사용 선수: Hans Sama, Inspired
+2위 · 3명HP X27i
+사용 선수: Kingen, Pyosik, Taeyoon
 추천 대안 모델
 쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
 ZOWIE XL2566X+24.5인치 · FHD · 400Hz · TN · DyAc 2최저가 →
 ASUS TUF Gaming VG259QM24.5인치 · FHD · 280Hz · Fast IPS최저가 →
-3위 · 2명HP X27i
-사용 선수: Kingen, Taeyoon
+3위 · 2명Alienware AW2518H
+사용 선수: Hans Sama, Inspired
 추천 대안 모델
 쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
 ZOWIE XL2566X+24.5인치 · FHD · 400Hz · TN · DyAc 2최저가 →
@@ -6208,23 +6237,22 @@ ASUS TUF Gaming VG279QM (280Hz)27인치 · FHD · 280Hz · Fast IPS · G-SYNC �
 27인치에 FHD라 픽셀 밀도가 낮음
 구형 모델이라 재고가 줄어드는 중
 쿠팡 최저가 확인 →
-9위 · 1명Alienware AW2521H
+9위 · 1명ASUS TUF VG259QM
+사용 선수: Canyon
+쿠팡 최저가 확인 →
+10위 · 1명Alienware AW2521H
 사용 선수: CoreJJ
 추천 대안 모델
 쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
 ZOWIE XL2566X+24.5인치 · FHD · 400Hz · TN · DyAc 2최저가 →
 ASUS TUF Gaming VG259QM24.5인치 · FHD · 280Hz · Fast IPS최저가 →
-10위 · 1명ZOWIE XL2586X+
-24.1인치 · FHD · 600Hz · TN · DyAc 2
-사용 선수: Kanavi
-쿠팡 최저가 확인 →
 자주 묻는 질문
 LCK 프로게이머가 가장 많이 쓰는 모니터는?
-LG UltraGear 25GR75FG입니다. 모니터 정보가 확인된 24명 중 12명(50%)이 사용합니다.
+LG UltraGear 25GR75FG입니다. 모니터 정보가 확인된 26명 중 12명(46%)이 사용합니다.
 모니터 사용률 2·3위는?
-2위 Alienware AW2518H(2명), 3위 HP X27i(2명)입니다.
+2위 HP X27i(3명), 3위 Alienware AW2518H(2명)입니다.
 데이터는 언제 기준인가요?
-2026-08 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
+2026-12 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
 프로가 쓰는 모니터를 그대로 사도 되나요?
 프로 사용률은 많이 검증된 모델이라는 뜻이지 누구에게나 맞는다는 뜻은 아닙니다. 손 크기·그립·예산에 맞는지 먼저 확인하세요.
 
@@ -6235,16 +6263,16 @@ https://dugout26.github.io/prosetup/guides/mousepad.html
 
 LoL 홈 › 장비 랭킹 › 마우스패드
 프로게이머 마우스패드 추천 — LCK 선수 사용 순위 (2027)
-LCK 선수 40명의 마우스패드 데이터를 집계했습니다.
+LCK 선수 41명의 마우스패드 데이터를 집계했습니다.
 1위는 Razer Gigantus V2(9명, 22%). 프로 사용률 순서대로 스펙·장단점·구매 링크를 정리했습니다.
 전체 랭킹키보드마우스헤드셋모니터마우스패드
-사용률 TOP5 마우스패드 마우스패드 데이터가 있는 40명 기준
+사용률 TOP5 마우스패드 마우스패드 데이터가 있는 41명 기준
 #제품사용률
 1Razer Gigantus V2천 재질 · 두께 3mm · 다양한 사이즈Caliste, Delight, Faker 외 69명22%최저가 →
 2Logitech G740천 재질 · 두께 5mm · 약 460x400mmCanyon, Cuzz, Duro 외 36명15%최저가 →
 3Logitech G840장패드(약 900x400mm) · 천 재질 · 두께 3mmAiming, Clozer, Inspired 외 36명15%최저가 →
 4Logitech G640천 재질 · 두께 3mm · 약 460x400mmBdd, Caps, deokdam 외 25명12%최저가 →
-5SteelSeries QcK Performance Speed천 재질 · 스피드 표면 · 두께 3mmDoran, Oner2명5%최저가 →
+5Logitech G PowerPlayPyosik, Taeyoon2명5%최저가 →
 순위별 상세
 1위 · 9명Razer Gigantus V2
 천 재질 · 두께 3mm · 다양한 사이즈
@@ -6276,41 +6304,41 @@ LCK 선수 40명의 마우스패드 데이터를 집계했습니다.
 쿠션감은 G740보다 덜함
 오래 쓰면 표면이 닳아 미끄러워짐
 쿠팡 최저가 확인 →
-5위 · 2명SteelSeries QcK Performance Speed
+5위 · 2명Logitech G PowerPlay
+사용 선수: Pyosik, Taeyoon
+쿠팡 최저가 확인 →
+6위 · 2명SteelSeries QcK Performance Speed
 천 재질 · 스피드 표면 · 두께 3mm
 사용 선수: Doran, Oner
 표면 마찰이 낮아 빠른 에임 전환에 유리
 QcK 시리즈 특유의 검증된 내구성
 정지력이 약해 저감도 유저에겐 미끄럽게 느껴질 수 있음
 쿠팡 최저가 확인 →
-6위 · 1명Artisan Ninja FX Zero Soft
+7위 · 1명Artisan Ninja FX Zero Soft
 사용 선수: Viper
 쿠팡 최저가 확인 →
-7위 · 1명BOB PAD Balance - Giant
+8위 · 1명BOB PAD Balance - Giant
 사용 선수: Peter
 추천 대안 모델
 쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
 Razer Gigantus V2천 재질 · 두께 3mm · 다양한 사이즈최저가 →
 Logitech G740천 재질 · 두께 5mm · 약 460x400mm최저가 →
-8위 · 1명Corsair MM300
+9위 · 1명Corsair MM300
 사용 선수: BrokenBlade
 추천 대안 모델
 쿠팡 정식 판매 리스팅이 확인되지 않아, 같은 종류에서 프로 사용률이 높은 제품을 대신 소개합니다.
 Corsair MM300 Extended최저가 →
 Razer Gigantus V2천 재질 · 두께 3mm · 다양한 사이즈최저가 →
-9위 · 1명Corsair MM300 Extended
+10위 · 1명Corsair MM300 Extended
 사용 선수: Lehends
-쿠팡 최저가 확인 →
-10위 · 1명Logitech G PowerPlay
-사용 선수: Taeyoon
 쿠팡 최저가 확인 →
 자주 묻는 질문
 LCK 프로게이머가 가장 많이 쓰는 마우스패드는?
-Razer Gigantus V2입니다. 마우스패드 정보가 확인된 40명 중 9명(22%)이 사용합니다.
+Razer Gigantus V2입니다. 마우스패드 정보가 확인된 41명 중 9명(22%)이 사용합니다.
 마우스패드 사용률 2·3위는?
 2위 Logitech G740(6명), 3위 Logitech G840(6명)입니다.
 데이터는 언제 기준인가요?
-2026-08 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
+2026-12 확인 기준이며, 로스터·장비 변경 시 갱신합니다. 출처는 각 선수 페이지에 표기합니다.
 프로가 쓰는 마우스패드를 그대로 사도 되나요?
 프로 사용률은 많이 검증된 모델이라는 뜻이지 누구에게나 맞는다는 뜻은 아닙니다. 손 크기·그립·예산에 맞는지 먼저 확인하세요.
 
@@ -6693,7 +6721,7 @@ LoL 홈 › 2027 이적시장
 2026-11-26 08:30 — 제우스 T1 입단 오피셜(11/25, 3년, T1 로스터 완성)·타나토스 BNK 피어엑스 입단 오피셜(2028년까지) 반영. 제우스 JDG 썰 2건 무산 처리
 2026-11-25 00:10 — ✅ 오피셜 4건: 캐니언 HLE 입단(11/24) · 젠지 시우·샤벨·클라우드 영입, 2027 로스터 완성(11/24) · T1 코치진(김강희 감독) 발표 · 🟠 썰 2건(제우스 T1 25일 오피셜 예정설 — 인벤) · 듀로 젠지 이탈 언급(인벤 기사, 공식 발표 전) · 막힘: 아카라이브(403), 펨코·디시 목록 파싱 실패
 2026-11-22 20:35 — 새 오피셜 없음 · 🟠 썰 4건(시우 젠지·KRX·이적료 매각설, 루시드 젠지 — 에펨코리아·인벤) · 제우스 T1·기인/캐니언 한화 공식 발표 아직 없음 · 막힘: arca.live·PTT(403), 디시 갤러리 구버전
-🔴 오피셜
+오피셜
 2026-12-01Haetae심수현영입T1 (2군) → 키움 DRX · 키움 DRX 2027 선수단 합류 확정(해태·루시드·스카웃·바이퍼·듀로 5인)출처
 2026-12-01Lucid최용혁마우스: Logitech G Pro X2 Superstrike이적디플러스 기아 → 키움 DRX · 키움 DRX 2027 선수단 합류 확정(해태·루시드·스카웃·바이퍼·듀로 5인)출처
 2026-12-01Scout이예찬마우스: Razer Viper 8KHz영입FA (前 NS) → 키움 DRX · 키움 DRX 2027 선수단 합류 확정(해태·루시드·스카웃·바이퍼·듀로 5인)출처
@@ -6722,7 +6750,7 @@ LoL 홈 › 2027 이적시장
 2026-11-19Bluffing박규용이적한화생명e스포츠 → DN SOOPers · DN 수퍼스 합류 · 2028년까지 · 구단 공식 SNS 발표를 인벤이 보도출처
 2026-11-19ShowMaker허수마우스: Logitech G Pro X2 Superstrike재계약디플러스 기아 → 디플러스 기아 · 디플러스 기아 공식 SNS 발표(11/19)를 인벤이 보도 · 계약기간 미공개출처
 2026-11-19Smash신금재마우스: Logitech G Pro X Superlight 2재계약디플러스 기아 → 디플러스 기아 · 디플러스 기아 공식 SNS 발표(11/19)를 인벤이 보도 · 계약기간 미공개출처
-2026-11-19Pyosik홍창현영입FA → 농심 레드포스 · 농심 레드포스 공식 SNS 발표(11/19)를 인벤이 보도 · 계약기간 미공개출처
+2026-11-19Pyosik홍창현마우스: Logitech G Pro Wireless영입FA → 농심 레드포스 · 농심 레드포스 공식 SNS 발표(11/19)를 인벤이 보도 · 계약기간 미공개출처
 2026-11-19Andil문관빈마우스: Logitech G Pro X Superlight 2 (White)영입FA → 농심 레드포스 · 농심 레드포스 공식 SNS 발표(11/19)를 인벤이 보도 · 계약기간 미공개출처
 2026-11-18SeTab송경진영입FA → 한진 브리온 · 한진 브리온 합류 · 구단 공식 X 발표(WELCOME SETAB) · 1군·CL 구분과 계약기간은 발표문에 없음출처
 2026-11-18Lucy현수훈재계약농심 레드포스 LCK CL → 농심 레드포스 LCK CL (2군) · LCK CL 팀 원거리 딜러 · 2027년까지 계약 · 구단 공식 X 발표출처
@@ -6755,7 +6783,7 @@ LoL 홈 › 2027 이적시장
 2026-11-17Sylvie이승복방출kt 롤스터 → FA · 계약 종료 · FA 전환출처
 2026-11-17Pollu오동규방출kt 롤스터 → FA · 계약 종료 · FA 전환출처
 2026-11-17VicLa이대광재계약BNK 피어엑스 · 2027 시즌 동행 · 주장 선임 (계약기간 미공개)출처
-2026-11-17Pyosik홍창현방출DN SOOPers → FA · 계약 종료 · FA 전환출처
+2026-11-17Pyosik홍창현마우스: Logitech G Pro Wireless방출DN SOOPers → FA · 계약 종료 · FA 전환출처
 2026-11-17Sharvel김단우방출DN SOOPers → FA · 계약 종료 · FA 전환출처
 2026-11-17Clozer이주현마우스: ROCCAT Kone Pure Ultra방출DN SOOPers → FA · 계약 종료 · FA 전환출처
 2026-11-17Life방출DN SOOPers → FA · 계약 종료 · FA 전환출처
@@ -6771,7 +6799,7 @@ LoL 홈 › 2027 이적시장
 2026-02-27Lucid최용혁마우스: Logitech G Pro X2 Superstrike재계약디플러스 기아 · 2027년까지 연장출처
 2026PerfecT이승민마우스: Logitech G PRO X Superlight 2재계약kt 롤스터 · 2028년까지 연장출처
 2026Bdd곽보성마우스: Logitech G903재계약kt 롤스터 · 2028년까지 연장출처
-🟡 매체 보도 기자·매체 기사 · 오피셜이 뜨면 옮깁니다
+매체 보도 기자·매체 기사 · 오피셜이 뜨면 옮깁니다
 2026-11-25Viper박도현마우스: Logitech G Pro X3 SUPERSTRIKE오피셜 확정BLG (LPL) → 키움 DRX"Viper and Scout Reportedly Set to Join DRX for the 2027 LCK Season" (제목 기준, 본문 미확인) · KRX 구단 발표 전Strafe 확인 2026-11-25 11:40
 2026-11-25Scout이예찬마우스: Razer Viper 8KHz오피셜 확정FA → 키움 DRX"Viper and Scout Reportedly Set to Join DRX for the 2027 LCK Season" (제목 기준, 본문 미확인) · KRX 구단 발표 전Strafe 확인 2026-11-25 11:40
 2026-11-20Duro주민규마우스: Logitech G Pro X Superlight 2오피셜 확정젠지 → 키움 DRXOSEN '듀로 주민규 DRX 전격 이적' 단독 · 인벤은 '영입했다는 보도가 나오기도 했다'로 전함 · 공식 발표 전OSEN (단독) · 인벤 인용 · 인벤(11/24 젠지 로스터 오피셜 기사: "듀로 주민규를 보내고 유망주 위주로 빈자리를 채운 젠지") 확인 2026-11-25 00:10
@@ -6795,7 +6823,7 @@ LoL 홈 › 2027 이적시장
 2026-11Taeyoon김태윤마우스: Logitech G Pro Wireless오피셜 확정BNK 피어엑스 → kt 롤스터BNK와 계약 종료 오피셜(2026-11-17, 인벤) · KT는 11/17 고스트·에포트 등과 계약 종료(바텀 공석) · KT 입단은 공식 발표 전 · KT 영입 오피셜(11/25)로 확정Sheep Esports 확인 2026-11
 2026-11Kellin김형규오피셜 확정BNK 피어엑스 → kt 롤스터BNK와 계약 종료 오피셜(2026-11-17, 인벤) · KT는 11/17 고스트·에포트 등과 계약 종료(바텀 공석) · KT 입단은 공식 발표 전 · KT 영입 오피셜(11/20)로 확정Sheep Esports 확인 2026-11
 2026-11Noah오현택오피셜 확정FA(前 GIANTX) → BNK 피어엑스BNK 영입 오피셜(11/20)로 확정Sheep Esports 확인 2026-11
-🟠 커뮤니티·썰 미확인 · 작성자·원문 링크·확인 시각 표기
+커뮤니티·썰 미확인 · 작성자·원문 링크·확인 시각 표기
 2026-11-24Siwoo전시우마우스: Logitech G Pro X2 Superstrike무산디플러스 기아 → HLE (한화 최초 플랜설)'썰쟁이들이 풀은게 한화 최초플랜이 시우 다년' 작성자 추측 · 시우 젠지행 오피셜로 무산 · 미확인시스템지원 (에펨코리아 LoL 게시판, 11/24 23:18) 확인 2026-11-25 11:40
 2026-11-25Zeus최우제마우스: Razer Viper V3 Pro오피셜 확정한화생명e스포츠 → T1제목만 제시, 본문은 "ㅇㅇ" 한 줄 — 근거 없음 · 미확인 · JDG행 썰과 충돌일반 게시글 (인벤 LoL·e스포츠 이야기, 제목 '제우스 25일 오후7시 오피셜 예정') 확인 2026-11-25 00:10
 2026-11-25Zeus최우제마우스: Razer Viper V3 Pro오피셜 확정한화생명e스포츠 → T1본문 "걍 내일 성대하게 해주는듯" — 근거 없음 · 미확인 · JDG행 썰과 충돌일반 게시글 (인벤 LoL·e스포츠 이야기, 제목 '제우스 이미 티원로스터에 올라왔다네') 확인 2026-11-25 00:10
@@ -6811,7 +6839,7 @@ LoL 홈 › 2027 이적시장
 2026-11-20Cloud문현호오피셜 확정T1 아카데미 → 젠지'클라우드가 … 젠지 입단 썰이 있는데 진짜임??' 질문 글 · 미확인신상혁 (인벤 LoL 게시판) 확인 2026-11-21 10:30
 2026-11-19Cloud문현호오피셜 확정T1 아카데미 → 젠지본문은 "였는데 감사합니다 썰쟁이시여" 한 줄뿐이라 구체 내용은 확인 못 함 · 썰쟁이 전언으로 보임 · 클라우드 HLE·KRX·DK행 썰과 충돌 · 구단 발표 없음김종무 (에펨코리아 LoL 게시판, "내가 들은 썰 젠지 클라우드", 11/19 22:10) 확인 2026-11-19 22:30
 2026-11-19Smash신금재마우스: Logitech G Pro X Superlight 2무산디플러스 기아 → kt 롤스터"오늘 스매쉬 소식으로 KT 협상이 크게 진전된 듯, 며칠 내 기자 보도가 나올 수 있다"는 작성자 추측 · 본문 근거는 이미지 2장 · 스매쉬 DK 잔류·KRX행 썰과 충돌레넥톤멋쉬룸 (에펨코리아 LoL 게시판, "타율높은 썰쟁이 피셜로 보면 kt는", 11/19 22:04) 확인 2026-11-19 22:30
-2026-11-19Pyosik홍창현오피셜 확정DN SOOPers → 농심 레드포스제목은 "오피셜"이나 본문은 킹켄·표식·칼릭스·데프트·안딜 명단뿐이고 공식 발표 링크 없음 · 농심 공식 발표는 확인 못 함Only88848 (인벤 LoL·e스포츠 이야기, "오피셜) 농심 킹표칼뎊안 ㅇㅇ", 11/19 20:24) 확인 2026-11-19 22:30
+2026-11-19Pyosik홍창현마우스: Logitech G Pro Wireless오피셜 확정DN SOOPers → 농심 레드포스제목은 "오피셜"이나 본문은 킹켄·표식·칼릭스·데프트·안딜 명단뿐이고 공식 발표 링크 없음 · 농심 공식 발표는 확인 못 함Only88848 (인벤 LoL·e스포츠 이야기, "오피셜) 농심 킹표칼뎊안 ㅇㅇ", 11/19 20:24) 확인 2026-11-19 22:30
 2026-11-19Andil문관빈마우스: Logitech G Pro X Superlight 2 (White)오피셜 확정키움 DRX → 농심 레드포스제목은 "오피셜"이나 본문은 킹켄·표식·칼릭스·데프트·안딜 명단뿐이고 공식 발표 링크 없음 · 농심 공식 발표는 확인 못 함Only88848 (인벤 LoL·e스포츠 이야기, "오피셜) 농심 킹표칼뎊안 ㅇㅇ", 11/19 20:24) 확인 2026-11-19 22:30
 2026-11-19Duro김수환마우스: Logitech G Pro X Superlight 2썰·미확인젠지 → 미정'썰쟁이 피셜로는 듀로↔시우 교환' — 젠지가 시우를 잡으려 듀로를 내보낼 수밖에 없다는 주장(작성자 추측 포함) · 구단 발표 전빵셔틀드랍 (인벤 LoL·e스포츠 이야기, 11/19 19:25) 확인 2026-11-19 20:30
 2026-11-19Siwoo전시우마우스: Logitech G Pro X2 Superstrike오피셜 확정디플러스 기아 → 젠지'시우 루시드 젠지 갈 것 같다' 유튜브 쇼츠 링크 공유 · 근거 없는 의견글 · 시우 젠지행은 Sheep Esports 소식통 보도와 방향 일치창원밀면 (인벤 LoL·e스포츠 이야기, 11/19 20:21) 확인 2026-11-19 20:30
@@ -6885,7 +6913,7 @@ LoL 홈 › 2027 이적시장
 2026-11-18Ghost장용준썰·미확인kt 롤스터 → 미정 (코치 전향설)'에포트 휴식설, 고스트는 코치행설'(클갤 유동) — 정리글 인용 · 어느 팀 코치인지는 언급 없음ㅌㄹㅁㄹ (에펨코리아 LoL 게시판, 찌라시 정리글, 11/18 07:00) 확인 2026-11-18 08:50
 2026-11-18Clear송현민썰·미확인BNK 피어엑스 → LPL (입단 테스트설)'클리어 LPL 입단 테스트설도'(희찬전트) — 정리글 인용 · 클리어 NAVI(LEC)행 썰과 충돌ㅌㄹㅁㄹ (에펨코리아 LoL 게시판, 찌라시 정리글, 11/18 07:00) 확인 2026-11-18 08:50
 2026-11-17Doran최현준마우스: Razer Viper V3 Pro무산T1 → T1 (재계약 추측)제목 "ㅌㅇ 사실상 ㅈㄱㅇ 확정"(T1 재계약 확정으로 읽힘) — 글은 선수 이름을 밝히지 않았고, T1에서 계약이 끝난 선수가 도란뿐이라 도란 재계약으로 읽히지만 해석은 추정 · 한화의 ㅈㅇㅅ(제우스) 영입 시도가 틀어졌다는 취지 · 출처는 "지인"이라고만 밝힌 익명 글(추천 다수), 근거 제시 없음 · T1 발표 없음 · 제우스 T1 복귀 썰, 도란 상호해지설·KRX행 썰과 충돌ㅇㅇ(1.251) (디시 리그 오브 레전드 갤러리, 지인발 초성 글, 11/17) 확인 2026-11-17 23:26
-2026-11-16Pyosik홍창현오피셜 확정DN SOOPers → 농심 레드포스기사의 2027 예상 라인업에 농심 정글로 기재(킹겐·표식·데프트·안딜) · 근거 설명 없음 · 미확인 · DNS와는 11/17 계약 종료 오피셜 · 에펨코리아 백지헌,(11/17 21:05, https://www.fmkorea.com/10567050109): "다른 썰쟁이들과 크로스체크 된 썰"이라며 본문에 "농 식"이라고만 적음(캡처 첨부) — 댓글은 농심·표식으로 읽고 "아무도 부정하지 않고 엇갈리지도 않는 썰"이라는 반응 · 해석은 추정, 구단 발표 없음COOL-STYLE 潮流生活網 Lison (대만 매체, 한국 커뮤니티 썰 인용) · 백지헌, (에펨코리아 LoL 게시판, 11/17) · 마리마리모 (에펨코리아 LoL 게시판, 찌라시 통합 팀 현황 정리글, 11/18 15:33) 확인 2026-11-17 23:05
+2026-11-16Pyosik홍창현마우스: Logitech G Pro Wireless오피셜 확정DN SOOPers → 농심 레드포스기사의 2027 예상 라인업에 농심 정글로 기재(킹겐·표식·데프트·안딜) · 근거 설명 없음 · 미확인 · DNS와는 11/17 계약 종료 오피셜 · 에펨코리아 백지헌,(11/17 21:05, https://www.fmkorea.com/10567050109): "다른 썰쟁이들과 크로스체크 된 썰"이라며 본문에 "농 식"이라고만 적음(캡처 첨부) — 댓글은 농심·표식으로 읽고 "아무도 부정하지 않고 엇갈리지도 않는 썰"이라는 반응 · 해석은 추정, 구단 발표 없음COOL-STYLE 潮流生活網 Lison (대만 매체, 한국 커뮤니티 썰 인용) · 백지헌, (에펨코리아 LoL 게시판, 11/17) · 마리마리모 (에펨코리아 LoL 게시판, 찌라시 통합 팀 현황 정리글, 11/18 15:33) 확인 2026-11-17 23:05
 2026-11-17Delight유환중마우스: Logitech G Pro Wireless썰·미확인한화생명e스포츠 → 미정 (HLE 서포터 교체설)"물어봤을 때 한화 서폿 바뀐다고 했다"는 글 — 글쓴이도 루머 신뢰도는 모르겠다고 단서 · 후임 후보로 커리어·클라우드를 거론하며 "스클(스매쉬·클라우드) 폭 가는 게 진짜면 커리어밖에 안 남음"이라고 적음('폭'은 BNK 피어엑스로 읽히지만 글에 설명 없음) · 딜라이트 행선지는 "모르겠네" · HLE와 2027년까지 계약 중 · 미확인 · 에펨코리아 찬희·술술술월(11/17 18:31~18:38): 딜라이트 상호해지 썰이 "계속 나온다"고 언급 — 원 썰 출처·근거 없음, 글쓴이도 "모르겠다"고 적음 · 구단 발표 없음프리모 (에펨코리아 LoL 게시판) · 찬희·술술술월 (에펨코리아 LoL 게시판, 11/17) 확인 2026-11-17 18:58
 2026-11-16Diable남대근마우스: Logitech G Pro X Superlight썰·미확인농심 레드포스 → JDG (LPL)LPL 스토브리그 글에서 '비공식 루머'로 JDG 디아블을 언급 · 세부 내용 없음 · 미확인 · Sheep의 'LPL로 옮길 수 있다' 보도와 같은 방향 · 농심과는 11/17 계약 종료 오피셜오너는최고야 (에펨코리아 LoL 게시판, 썰/루머 · '공원좌' 글 전달) 확인 2026-11-17 17:05
 2026-11-16Hoya윤용호썰·미확인NIP (LPL) → WBG (LPL)LPL 스토브리그 글에서 '비공식 루머'로 WBG 호야를 언급 · 세부 내용 없음 · 미확인 · 인벤의 'LPL 잔류 유력' 보도와 같은 방향 · T1 접촉 썰과 충돌오너는최고야 (에펨코리아 LoL 게시판, 썰/루머 · '공원좌' 글 전달) 확인 2026-11-17 17:05
@@ -6971,7 +6999,7 @@ deokdam서대길 · DN SOOPers만료 명단에 없음 · 2027 계약 공식 확�
 Oner오너 · T12028년까지 계약 근거Logitech G Pro X Superlight 2최저가 →SteelSeries Apex Pro TKL Gen 3최저가 →
 Faker페이커 · T12029년까지 계약 근거Razer Viper V3 Pro Faker Edition최저가 →Razer Huntsman V3 Pro최저가 →
 Peyz페이즈 · T12028년까지 계약 근거Logitech G Pro WirelessLogitech G Pro X
-Keria케리아 · T12029년까지 계약 근거Logitech G Pro X2 Superstrike최저가 →Corsair K70 RGB MK.2최저가 →
+Keria케리아 · T12029년까지 계약 근거Logitech G Pro X Superlight 2 (Magenta)Corsair K70 RGB MK.2최저가 →
 Chovy쵸비 · 젠지2027년까지 계약 근거Logitech G Pro X Superlight 2최저가 →Logitech G715최저가 →
 Ruler룰러 · 젠지2027년까지 계약 근거Logitech G305최저가 →Logitech G Pro X TKL최저가 →
 Zeka김건우 · 한화생명e스포츠2027년까지 계약 근거Logitech G PRO X Superlight 2최저가 →Razer BlackWidow V3 Pro최저가 →
@@ -6995,7 +7023,7 @@ Raptor전어진 · kt 롤스터영입 오피셜(2026-11-19) · 계약기간 미�
 Bluffing박규용 · DN SOOPers영입 오피셜(2026-11-19) · 2028년까지 근거확인 중확인 중
 ShowMaker허수 · 디플러스 기아재계약 오피셜(2026-11-19) 근거Logitech G Pro X2 Superstrike최저가 →Logitech G715최저가 →
 Smash신금재 · 디플러스 기아재계약 오피셜(2026-11-19) 근거Logitech G Pro X Superlight 2최저가 →Logitech G Pro X
-Pyosik홍창현 · 농심 레드포스영입 오피셜(2026-11-19) 근거확인 중확인 중
+Pyosik홍창현 · 농심 레드포스영입 오피셜(2026-11-19) 근거Logitech G Pro WirelessLogitech G810
 Andil문관빈 · 농심 레드포스영입 오피셜(2026-11-19) 근거Logitech G Pro X Superlight 2 (White)최저가 →Logitech G Pro X TKL Rapid최저가 →
 Doran도란 · 디플러스 기아영입 오피셜(2026-11-20) 근거Razer Viper V3 Pro최저가 →SteelSeries Apex Pro TKL Gen 3최저가 →
 Kanavi서진혁 · 디플러스 기아영입 오피셜(2026-11-20) 근거Logitech G PRO X Superlight 2 White최저가 →Logitech G PRO X TKL White최저가 →
@@ -7016,7 +7044,7 @@ Career오형석 · 한화생명e스포츠영입 오피셜(2026-11-28) 근거확�
 Mowgli이재하 · 감독한화생명e스포츠2027 감독 선임(코치 3년 → 감독 승격, 게임와이 인용)출처
 cvMax김대호 · 감독디플러스 기아2027 동행 오피셜(2026-11-19, 구단 SNS)출처
 Lira남태유 · 코치BNK 피어엑스2027 재계약 오피셜(구단 X)출처
-🟡 보도는 매체명이 확인된 기사, 🟠 썰은 작성자·원문 링크가 있는 커뮤니티·방송 발언만 싣습니다.
+보도는 매체명이 확인된 기사, 썰은 작성자·원문 링크가 있는 커뮤니티·방송 발언만 싣습니다.
 둘 다 해당 출처의 주장이며 구단 공식 발표 전까지 확정이 아닙니다. 사생활·비방성 글은 싣지 않습니다. 삭제 요청은 제보하기로 보내주세요.
 
 
