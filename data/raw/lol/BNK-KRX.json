@@ -1,6 +1,6 @@
 {
   "roster_check_2027": {"checked": "2026-12-01", "note": "2026-12-01 KRX: Haetae(신규·탑)·Lucid(DK→KRX)·Scout(FA→KRX)·Viper(BLG→KRX)·Duro(FA→KRX) 합류 확정(정수 확인) → 5인 완성, 기존 장비 값 유지. 2026-11-20 BNK: Noah(오현택) 영입 오피셜(구단 발표, 1년·2027-11-15까지) → 신규 추가·원딜. BNK 공석: 서포터 · KRX: 2027 LCK 선수단 오피셜 없음(12/1 기준, 12/4 발표 예고 보도만). 2026-11-25 BNK: Thanatos(박승규) 영입 오피셜(2028년까지, 신규 추가·탑). 2026-11-18 BNK: Vincenzo 영입 오피셜(구단 X, 2028년까지, 포지션 미명시·정글 추정) → 신규 추가. 2026-11-17 FA 개장. BNK: Clear·Raptor·Taeyoon·Kellin 계약 종료 오피셜, KRX: Frog·Willer·Ucal·Aiming·Andil 계약 종료 오피셜 → FA 블록(INTL.json INTLFA)으로 이동, 장비 값 유지. BNK 2027 계약 확인: VicLa(재계약·주장, 2026-11-17 오피셜) · KRX 2027 선수단 미발표. 루머 미반영."},
-  "as_of": "2026-08-05",
+  "as_of": "2026-12-09",
   "BNK": {
     "team_name": "BNK FEARX",
     "roster_note": "2026-04-30 Diable(NS행)-Taeyoon 트레이드로 주전 원딜은 Taeyoon",
@@ -44,7 +44,7 @@
          "monitor": null,
          "headset": {"value": "Razer BlackShark V2", "source": "https://settingsinfo.com/person/scout/", "confidence": "medium"},
          "mousepad": {"value": "Razer Gigantus V2", "source": "https://settingsinfo.com/person/scout/", "confidence": "medium"}},
-       "settings": {"dpi": null, "in_game_sens": null, "resolution": null}},
+       "settings": {"dpi": null, "in_game_sens": null, "resolution": {"value": "1920x1080", "source": "https://prosettings.net/lists/league-of-legends/", "confidence": "low", "note": "목록 표(날짜 없음) 2026-12-09 확인"}}},
       {"nickname": "Viper", "name_kr": "박도현", "role": "adc",
        "gear": {
          "mouse": {"value": "Logitech G Pro X3 SUPERSTRIKE", "source": "https://prosettings.net/players/viper/", "confidence": "medium"},

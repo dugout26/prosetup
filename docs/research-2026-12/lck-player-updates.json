@@ -1,0 +1,249 @@
+{
+ "checked": "2026-12-09",
+ "updates": [
+  {
+   "team": "T1",
+   "nickname": "Keria",
+   "field": "gear.mouse",
+   "old": "Logitech G Pro X2 Superstrike",
+   "new": "Logitech G PRO X Superlight 2 Magenta",
+   "source": "https://specs.gg/Keria",
+   "note": "specs.gg 'Updated December 2026'. prosettings.net 목록 표는 G Pro X2 SUPERSTRIKE Lunar Eclipse로 상충"
+  },
+  {
+   "team": "NS",
+   "nickname": "Pyosik",
+   "field": "gear.mouse",
+   "old": null,
+   "new": "Logitech G Pro Wireless",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "NS",
+   "nickname": "Pyosik",
+   "field": "gear.keyboard",
+   "old": null,
+   "new": "Logitech G810",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "NS",
+   "nickname": "Pyosik",
+   "field": "gear.monitor",
+   "old": null,
+   "new": "HP X27i",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "NS",
+   "nickname": "Pyosik",
+   "field": "gear.headset",
+   "old": null,
+   "new": "Logitech G PRO X 2 Headset Black",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "NS",
+   "nickname": "Pyosik",
+   "field": "gear.mousepad",
+   "old": null,
+   "new": "Logitech G PowerPlay",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "NS",
+   "nickname": "Pyosik",
+   "field": "settings.dpi",
+   "old": null,
+   "new": 800,
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "NS",
+   "nickname": "Pyosik",
+   "field": "settings.in_game_sens",
+   "old": null,
+   "new": 100,
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "NS",
+   "nickname": "Pyosik",
+   "field": "settings.resolution",
+   "old": null,
+   "new": "1920x1080",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "NS",
+   "nickname": "Kingen",
+   "field": "settings.resolution",
+   "old": null,
+   "new": "1920x1080",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "KRX",
+   "nickname": "Scout",
+   "field": "settings.resolution",
+   "old": null,
+   "new": "1920x1080",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음); 표의 팀 표기는 DRX"
+  },
+  {
+   "team": "HLE",
+   "nickname": "Canyon",
+   "field": "gear.monitor",
+   "old": null,
+   "new": "ASUS TUF VG259QM",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음); specs.gg/Canyon은 대회 지급 HP OMEN 25 표기라 미사용"
+  },
+  {
+   "team": "HLE",
+   "nickname": "Canyon",
+   "field": "gear.headset",
+   "old": null,
+   "new": "ASTRO A50",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "DK",
+   "nickname": "Delight",
+   "field": "gear.keyboard",
+   "old": "Razer Huntsman V3 Pro TKL",
+   "new": "Logitech G Pro X TKL Keyboard Black",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "DK",
+   "nickname": "Delight",
+   "field": "gear.mousepad",
+   "old": "Razer Gigantus V2",
+   "new": "Logitech G640 Black",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "KRX",
+   "nickname": "Viper",
+   "field": "gear.mousepad",
+   "old": "Artisan Ninja FX Zero Soft",
+   "new": "ZOWIE G-SR-SE ROUGE II",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "KRX",
+   "nickname": "Duro",
+   "field": "gear.mouse",
+   "old": "Logitech G Pro X Superlight 2",
+   "new": "Logitech G903",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음); 표의 팀 표기는 DRX"
+  },
+  {
+   "team": "KRX",
+   "nickname": "Duro",
+   "field": "gear.keyboard",
+   "old": "Logitech G Pro X TKL",
+   "new": "Logitech G513",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "KRX",
+   "nickname": "Duro",
+   "field": "gear.mousepad",
+   "old": "Logitech G740",
+   "new": "Logitech G PowerPlay",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "KT",
+   "nickname": "PerfecT",
+   "field": "gear.mouse",
+   "old": "Logitech G PRO X Superlight 2",
+   "new": "Logitech G Pro X Superlight Black",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "KT",
+   "nickname": "PerfecT",
+   "field": "gear.keyboard",
+   "old": "Logitech G PRO X TKL",
+   "new": "SteelSeries Apex Pro TKL (2023)",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  },
+  {
+   "team": "KT",
+   "nickname": "PerfecT",
+   "field": "gear.headset",
+   "old": "Logitech G PRO X 2 Lightspeed",
+   "new": "Logitech G733 Black",
+   "source": "https://prosettings.net/lists/league-of-legends/",
+   "note": "prosettings.net 목록 표(날짜 열 없음)"
+  }
+ ],
+ "verified_same": 146,
+ "blocked": [
+  {
+   "url": "https://prosettings.net/players/peyz/",
+   "reason": "HTTP 404"
+  },
+  {
+   "url": "https://specs.gg/Peyz",
+   "reason": "HTTP 404. prosettings.net 목록 표에도 Peyz 장비 행 없음(댓글에만 언급). Peyz 필드는 채우지 않음"
+  },
+  {
+   "url": "https://specs.gg/Calix",
+   "reason": "HTTP 404"
+  },
+  {
+   "url": "https://specs.gg/Sharvel",
+   "reason": "HTTP 404"
+  },
+  {
+   "url": "https://specs.gg/Smash",
+   "reason": "PUBG 선수 페이지(동명이인). LoL 선수와 다른 사람이라 미사용"
+  },
+  {
+   "url": "https://specs.gg/Deft",
+   "reason": "Valorant 선수 페이지(동명이인). 미사용"
+  },
+  {
+   "url": "https://specs.gg/Teddy",
+   "reason": "PUBG 선수 페이지(동명이인). 미사용"
+  },
+  {
+   "url": "https://specs.gg/Taeyoon",
+   "reason": "PUBG 선수 페이지(동명이인). 미사용"
+  },
+  {
+   "url": "https://specs.gg/deokdam",
+   "reason": "HTTP 404"
+  }
+ ],
+ "notes": [
+  "specs.gg 선수 페이지의 모니터/헤드셋 HP OMEN 25·Sennheiser HMD 300 PRO는 대회 지급 장비 표기라 값으로 쓰지 않음(기존 방침).",
+  "prosettings.net 목록 표는 날짜가 없고 specs.gg(Updated December 2026)와 상충하는 곳이 있음: Zeus 마우스·키보드, Faker 마우스·DPI, Oner 마우스·키보드, Gumayusi 전부, Bdd, Zeka 마우스·패드, Chovy 마우스·패드, Kiin·Canyon 키보드·패드. 이들은 현재 값이 specs.gg와 같아 제안하지 않음.",
+  "specs.gg Canyon·Kiin·Cuzz 페이지는 같은 구성(Superlight 2 / Pro X TKL / G740)이 반복돼 선수별 실측인지 불확실.",
+  "소속 불일치: specs.gg Kanavi=Top Esports, Cuzz=KT Rolster, Doran=T1; 목록 표 Taeyoon=FEARX, Scout·Duro=DRX. 로스터 필드는 이 조사 범위 밖이라 수정 제안 안 함.",
+  "확인한 선수(26명): Bdd, Canyon, Chovy, Cuzz, Delight, Doran, Duro, Faker, Gumayusi, Kanavi, Keria, Kiin, Kingen, Lucid, Oner, PerfecT, Pyosik, Ruler, Scout, ShowMaker, Siwoo, Taeyoon, Ucal, Viper, Zeka, Zeus. 이번에 값을 못 얻은 미확인 선수는 Peyz·Calix·Deft·Smash·Teddy·deokdam·Sharvel 및 BNK/BRO/DNS 무데이터 선수 다수."
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "roster_check_2027": {"checked": "2026-12-01", "note": "2026-11-24 GEN: Duro 결별 오피셜(계약 2027년까지였으나 조기 종료) → INTLFA로 이동, 장비 값 유지 → GEN 2027: 시우·샤벨·쵸비·룰러·클라우드. 2026-11-25 T1: Zeus(FA→T1, 3년) 영입 오피셜(2027 T1 Announcement) → INTLFA에서 T1 탑으로 이동, 장비 값 유지 → 오너·페이커·페이즈·케리아와 5인 완성. 2026-11-24 GEN: Siwoo(DK→GEN)·Sharvel(INTLFA→GEN) 영입 오피셜, Cloud 신규 추가(서포터) → 시우·샤벨·클라우드 합류로 쵸비·룰러와 5인(Duro 결별은 이번 갱신에서 반영). 2026-11-19 T1 Doran 결별 오피셜 → INTLFA로 이동. 2026-11-17 FA 개장. GEN: Kiin·Canyon 계약 종료 오피셜 → FA 블록(INTL.json INTLFA)으로 이동, 장비 값 유지. T1 2027 계약 확인: Oner, Faker, Peyz, Keria / 탑 공석(Doran 결별) · GEN 2027 계약 확인: Chovy, Ruler, Duro / 공석: 탑·정글. 루머 미반영."},
-  "as_of": "2026-08-05",
+  "as_of": "2026-12-09",
   "notes": {
     "roster": "T1 2026: 도란/오너/페이커/페이즈/케리아 (구마유시 HLE행, Peyz 영입). GEN 2026: 기인/캐니언/쵸비/룰러/두로 (전원 유지).",
     "monitor_headset": "specs.gg의 일괄 표기(HP OMEN 25/Sennheiser HMD 300 PRO)는 대회 지급 장비라 null 처리. T1 공식 헤드셋 파트너는 SteelSeries이나 선수별 모델 미확인."
@@ -39,7 +39,7 @@
        "settings": {"dpi": null, "in_game_sens": null, "resolution": null}},
       {"nickname": "Keria", "name_kr": "케리아", "role": "support",
        "gear": {
-         "mouse": {"value": "Logitech G Pro X2 Superstrike", "source": "https://prosettings.net/players/keria/", "confidence": "medium", "note": "2026-07 업데이트 기준"},
+         "mouse": {"value": "Logitech G PRO X Superlight 2 (Magenta)", "source": "https://specs.gg/Keria", "confidence": "medium", "note": "specs.gg 'Updated December 2026' 기준(이전 표기: Logitech G Pro X2 Superstrike)"},
          "keyboard": {"value": "Corsair K70 RGB MK.2", "source": "https://prosettings.net/players/keria/", "confidence": "medium"},
          "monitor": null, "headset": null,
          "mousepad": {"value": "Razer Goliathus Speed Cosmic", "source": "https://prosettings.net/players/keria/", "confidence": "medium"}},
