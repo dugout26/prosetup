@@ -209,6 +209,7 @@ def main_nav(canonical):
     return "".join(f'<a href="{u}"{cur_attr if i == cur else ""}>{n}</a>' for i, (n, u, _) in enumerate(items))
 
 def page(g, title, desc, body, canonical, jsonld=None, noindex=False, crumbs=None):
+    body = re.sub('[\U0001F300-\U0001FAFF\u2705\u2B50] ?', '', body)   # 데이터 문구 속 이모지는 화면에 내지 않는다(unslop)
     blocks = [] if not jsonld else (jsonld if isinstance(jsonld, list) else [jsonld])
     if crumbs:
         blocks.append({"@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -520,7 +521,7 @@ def build_submit(g, missing):
 {miss_html}
 
 <section><h2>제보 보내기</h2>
-<div class="tipbox" style="border-color:rgba(232,195,107,.4)">
+<div class="tipbox">
 <b style="font-size:15px">방법 1 — 구글 폼 (권장)</b><br>
 셋업 <b>사진·영상을 직접 첨부</b>할 수 있어 확인이 빠릅니다. 구글 로그인이 필요합니다.
 <div><a class="mailbtn" href="{GFORM_URL}" target="_blank" rel="noopener">구글 폼으로 제보하기</a></div>
@@ -1130,7 +1131,7 @@ def build_game(g):
             extra_html = X.player_extra(g, p, code, teams, tmeta) if has_any else ""
             empty_html = ("" if has_any else
                           '<p class="note">아직 공개된 장비 정보가 확인되지 않았습니다. '
-                          f'<a href="{gurl(g, "submit.html")}" style="color:var(--gold)">알고 계시면 제보해주세요.</a></p>')
+                          f'<a href="{gurl(g, "submit.html")}">알고 계시면 제보해주세요.</a></p>')
             purl = gurl(g, "players", f"{slug}.html")
             person = {"@type": "Person", "@id": f"{purl}#player-{slug}", "name": who, "url": purl,
                       "affiliation": {"@type": "SportsTeam", "name": tinfo["kr"]},
@@ -2186,6 +2187,11 @@ def build():
     print(f"  [policy] 색인 {len(urls)} · noindex {len(thin)} · 가이드 {n_guides}")
     lastmod = stamp_lastmod()
     build_llms()
+    lt = ROOT / "llms.txt"
+    lt.write_text(lt.read_text(encoding="utf-8").rstrip() + "\n\n## 가이드·통계·정책\n\n" +
+                  "".join(f"- [{t}]({BASE_URL}/guides/{sl}.html): {d}\n" for sl, t, d in gmeta) +
+                  f"- [통계]({BASE_URL}/stats.html): LCK DPI·VCT eDPI 분포, 장비 점유율\n"
+                  f"- [개인정보처리방침]({BASE_URL}/privacy.html)\n- [문의]({BASE_URL}/contact.html)\n", encoding="utf-8")
     build_rss(urls, lastmod)
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
