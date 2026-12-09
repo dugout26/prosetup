@@ -241,10 +241,11 @@ details.faq p { font-size: 15px; color: var(--tx2); margin-top: 8px; }
 .guidelist b { display: block; font-size: 16px; font-weight: 700; line-height: 1.4; }
 .guidelist span { display: block; font-size: 14px; color: var(--mut); margin-top: 4px; line-height: 1.6; }
 .guidelist li a:hover b { text-decoration: underline; text-decoration-color: var(--acc); text-underline-offset: 3px; }
-nav.gnav, nav.gnav.sm { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 16px 0; font-size: 14px; }
-nav.gnav a { color: var(--tx2); padding: 4px 0; border-bottom: 1px solid transparent; }
-nav.gnav a:hover { color: var(--tx); } nav.gnav a.on { color: var(--tx); font-weight: 700; border-bottom-color: var(--acc); }
-nav.gnav a.hot { color: var(--acc-ink); }
+.rel { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; margin: 16px 0; font-size: 14px; }
+.rel b { font-weight: 500; color: var(--mut); }
+.rel a { color: var(--tx2); padding: 4px 0; border-bottom: 1px solid transparent; transition: color var(--d-fast, .15s) var(--ease, ease), border-color var(--d-fast, .15s) var(--ease, ease); }
+.rel a:hover { color: var(--tx); } .rel a.on { color: var(--tx); font-weight: 700; border-bottom-color: var(--acc); }
+.rel a:focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
 
 /* 가이드 본문 */
 .prose { max-width: 38em; }

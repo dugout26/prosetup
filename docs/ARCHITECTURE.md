@@ -20,12 +20,17 @@
 | 장비 | `/gear/`, `/gear/*` | "제품 쓰는 프로". 제원·사용 선수·같은 카테고리 비교 |
 | 가이드 | `/guides/`(목록), `/guides/*` 25편+ | 고르는 법. 통계 근거 |
 | 랭킹·통계 | `/rankings.html`, `/stats.html` | 사용률 순위, DPI·eDPI 분포 |
-| 도구 | `/tools/sens.html` | 감도 변환기 |
+| 도구 | `/tools/`(목록), `/tools/sens.html` | 감도 변환기. 상단 '도구' 탭의 도착점 |
 | 이적시장 | `/stove-2027.html` | 오피셜·루머 |
 | 정보 | `/about.html`, `/data.html`, `/privacy.html`, `/contact.html`, `/submit.html` | 신뢰·정책. 모든 바닥글에 개인정보처리방침·문의 링크 |
 | 루트 | `dugout26.github.io/` | 소개 허브(별도 저장소). 프로셋업으로 안내하는 진짜 페이지 |
 
 기존 URL은 모두 유지(바뀌는 URL 없음). 새 URL: `/guides/`, `/stats.html`, `/privacy.html`, `/contact.html`, 가이드 18편.
+
+## 메뉴 규칙 (12/09 정리, `build.py` `section_of`)
+- 상단 메뉴 하나만(선수·장비·가이드·통계·도구). aria-current는 주소로 정한다: `/`·`/rankings`·`/players`·`/teams`·`/valorant/`(가이드 제외)·`/stove-*` → 선수, `/gear` → 장비, `/guides`·`/valorant/guides` → 가이드(발로란트 장비 순위 글도 가이드), `/stats` → 통계, `/tools` → 도구. 소개·정책·제보·404는 켜지 않는다.
+- 게임 전환(LoL/발로란트)은 선수 영역에서만. 이적시장은 선수 영역 '관련 링크'(홈·랭킹)와 홈 배너.
+- 옛 보조 메뉴(`nav.gnav`)는 없다. 하위 이동은 본문 `div.rel`(관련 링크)·브레드크럼. 검사: `python3 scripts/check_nav.py`.
 
 ## 페이지 유형별 필수 섹션 (검색 의도 기준)
 - **선수**("페이커 마우스", "쵸비 DPI", "발로란트 감도"): 한 줄 요약(장비·DPI) → 장비 5종(출처·확인 시점·신뢰도) → 인게임 세팅 → 감도 환산(LoL: 같은 포지션 평균 대비, VCT: eDPI·360° cm·VCT 평균 대비) → 같은 장비 쓰는 선수 → 팀 동료 비교 → FAQ → 출처. 장비 1건도 없으면 noindex.

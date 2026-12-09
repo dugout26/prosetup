@@ -181,32 +181,46 @@ def gurl(g, *parts):
 def gdir(g):
     return ROOT / g["path"] if g["path"] else ROOT
 
-def gnav_html(cur_key):
+def section_of(canonical):
+    """주소 → 상단 메뉴 섹션. 소개·정책·제보·404는 None(어느 탭도 켜지 않는다)."""
+    p = canonical[len(BASE_URL):]
+    if p.startswith("/tools"): return "tools"
+    if p.startswith("/gear"): return "gear"
+    if p.startswith(("/guides", "/valorant/guides")): return "guides"
+    if p.startswith("/stats"): return "stats"
+    if p in ("", "/", "/index.html", "/rankings.html", "/valorant/", "/valorant/index.html", "/valorant/rankings.html") \
+            or p.startswith(("/players/", "/teams/", "/valorant/players/", "/valorant/teams/", "/stove")):
+        return "players"
+    return None
+
+def gnav_html(cur_key, canonical):
+    """게임 전환(LoL/발로란트). 선수 영역에서만 낸다. 이적시장은 영역 안 '관련 링크'로 옮겼다."""
+    if section_of(canonical) != "players":
+        return ""
     links = ""
     for k in GAMES_CFG["order"]:
         g = GAMES_CFG["games"][k]
         cls = " class=\"on\"" if k == cur_key else ""
         links += f'<a{cls} href="{gurl(g, "")}">{esc(g["nav"])}</a>'
-    tr = load_json("data/transfers.json") or {}
-    for k in GAMES_CFG["order"]:
-        if k in tr and not k.startswith("_"):
-            g = GAMES_CFG["games"][k]
-            cls = ' class="on"' if cur_key == "stove" else ""
-            links += f'<a{cls} href="{gurl(dict(g, key=k), "stove-" + tr[k]["season"] + ".html")}">{esc(g["league"])} 이적시장</a>'
     return f'<nav class="seg" aria-label="게임 선택">{links}</nav>'
 
+def rel_links(items, label="관련 링크"):
+    """페이지 안 하위 이동. items=[(href, text, on)]. 메뉴(nav)가 아니라 본문 링크 묶음."""
+    a = "".join(f'<a{" class=on" if on else ""} href="{u}">{l}</a>' for u, l, on in items)
+    lab = f'<b>{label}</b>' if label else ""
+    return f'<div class="rel" role="group" aria-label="{label or "관련 링크"}">{lab}{a}</div>'
+
+def stove_link(g):
+    tr = (load_json("data/transfers.json") or {}).get(g["key"])
+    return (gurl(g, "stove-" + tr["season"] + ".html"), f'{g["league"]} {tr["season"]} 이적시장', False) if tr else None
+
 def main_nav(canonical):
-    path = canonical[len(BASE_URL):]
-    items = [("선수", BASE_URL + "/", lambda p: p in ("/", "") or p.startswith(("/players", "/teams", "/valorant", "/stove"))),
-             ("장비", BASE_URL + "/gear/", lambda p: p.startswith("/gear")),
-             ("가이드", BASE_URL + "/guides/", lambda p: p.startswith("/guides")),
-             ("통계", BASE_URL + "/stats.html", lambda p: p.startswith(("/stats", "/rankings"))),
-             ("도구", BASE_URL + "/tools/sens.html", lambda p: p.startswith("/tools"))]
-    cur = next((i for i, (_, _, f) in enumerate(items) if f(path)), -1)
-    if path.startswith("/valorant/guides") or path.startswith("/valorant/rankings"):
-        cur = 3 if "rankings" in path else 2
-    cur_attr = ' aria-current="page"'
-    return "".join(f'<a href="{u}"{cur_attr if i == cur else ""}>{n}</a>' for i, (n, u, _) in enumerate(items))
+    cur = section_of(canonical)
+    items = [("선수", BASE_URL + "/", "players"), ("장비", BASE_URL + "/gear/", "gear"),
+             ("가이드", BASE_URL + "/guides/", "guides"), ("통계", BASE_URL + "/stats.html", "stats"),
+             ("도구", BASE_URL + "/tools/", "tools")]
+    on = ' aria-current="page"'
+    return "".join(f'<a href="{u}"{on if k == cur else ""}>{n}</a>' for n, u, k in items)
 
 def page(g, title, desc, body, canonical, jsonld=None, noindex=False, crumbs=None):
     body = re.sub('[\U0001F300-\U0001FAFF\u2705\u2B50] ?', '', body)   # 데이터 문구 속 이모지는 화면에 내지 않는다(unslop)
@@ -265,7 +279,7 @@ def page(g, title, desc, body, canonical, jsonld=None, noindex=False, crumbs=Non
 <div class="wrap">
 <header class="top"><div class="in"><a href="{BASE_URL}/" class="logo">{LOGO_SVG}프로셋업</a>
 <nav class="mainnav" aria-label="주요 메뉴">{main_nav(canonical)}</nav></div></header>
-{gnav_html(g["key"])}
+{gnav_html(g["key"], canonical)}
 <p class="disc">{DISC}</p>
 <div class="updated">{game_status(g)}</div>
 <main>
@@ -620,7 +634,7 @@ def build_rankings(g, teams, usage, known):
 <h1>{esc(g['league'])} 프로들이 가장 많이 쓰는 장비는?</h1>
 <p class="sub">{total_players}명의 확인된 장비 데이터를 집계한 실사용 순위입니다.
 사용률은 해당 장비 정보가 확인된 선수 수 대비 비율이며, 같은 모델의 색상판은 별도 항목입니다.</p>
-{guide_nav(g)}
+{guide_nav(g, stove=True)}
 {tables}
 {sections}"""
     jsonld = {"@context": "https://schema.org", "@type": "ItemList", "name": title,
@@ -634,10 +648,12 @@ def build_rankings(g, teams, usage, known):
                    encoding="utf-8")
     return gurl(g, "rankings.html")
 
-def guide_nav(g, cur=None):
-    links = "".join(f'<a{" class=on" if k == cur else ""} href="{gurl(g, "guides", k + ".html")}">{l}</a>'
-                    for k, l in GUIDE_CATS)
-    return f'<nav class="gnav sm"><a href="{gurl(g, "rankings.html")}"{" class=on" if cur == "rank" else ""}>전체 랭킹</a>{links}</nav>'
+def guide_nav(g, cur=None, stove=False):
+    items = [(gurl(g, "rankings.html"), "전체 랭킹", cur == "rank")] + \
+            [(gurl(g, "guides", k + ".html"), l, k == cur) for k, l in GUIDE_CATS]
+    if stove and stove_link(g):
+        items.append(stove_link(g))
+    return rel_links(items)
 
 GUIDE_TITLES = {
     "keyboard": "프로게이머 키보드 추천 — {league} 선수 사용률 순위",
@@ -1033,7 +1049,7 @@ def build_transfers(g, teams, tmeta):
 {log_html}
 {sections_top}
 <section><h2>팀별 {season} 라인업 <small class="h2s">초록=확정 · 파란 점선=거피셜(매체 단독·소식통) · 노랑=거취 미정</small></h2>
-<div class="lgrid">{"".join(lineup_card(c) for c in (g.get("team_order") or []) if c in teams)}</div><nav class="gnav sm">{"".join(f'<a href="{gurl(g, "teams", c.lower() + ".html")}">{esc(tmeta.get(c, {}).get("kr", c))}</a>' for c in (g.get("team_order") or []) if c in teams)}</nav></section>
+<div class="lgrid">{"".join(lineup_card(c) for c in (g.get("team_order") or []) if c in teams)}</div>{rel_links([(gurl(g, "teams", c.lower() + ".html"), esc(tmeta.get(c, {}).get("kr", c)), False) for c in (g.get("team_order") or []) if c in teams], "팀 페이지")}</section>
 <section><h2>FA 대상·거취 미정 ({len(pend_list)}명)</h2>{table(pend_list)}</section>
 <section><h2>{season} 계약 확인 ({len(stay_list)}명)</h2>{table(stay_list)}</section>
 {sec_coach}
@@ -1225,7 +1241,7 @@ def build_game(g):
 <p class="sub" style="margin-bottom:16px">{esc(g['league'])} 선수 중 장비가 확인된 사람 수 기준입니다. 막대는 1위 대비 길이입니다.</p>
 {X.home_bars(g, usage, known)}
 <a class="more" href="{gurl(g, 'rankings.html')}">전체 순위와 구매 링크 →</a>
-{guide_nav(g)}</section>
+{guide_nav(g, stove=True)}</section>
 {stove_banner}
 <section id="teams"><h2>팀별 선수</h2>{blocks}</section>
 <section><h2>읽고 고르기</h2><ul class="guidelist">{glist}</ul>
@@ -1447,8 +1463,7 @@ def tools_nav(cur=None):
              ("accel", BASE_URL + "/guides/mouse-acceleration.html", "마우스 가속 끄기"),
              ("monitor", BASE_URL + "/guides/lol-monitor.html", "LoL 모니터 가이드"),
              ("adc", BASE_URL + "/guides/adc-mouse.html", "원딜 마우스")]
-    return '<nav class="gnav sm">' + "".join(
-        f'<a{" class=on" if k == cur else ""} href="{u}">{l}</a>' for k, u, l in items) + '</nav>'
+    return rel_links([(u, l, k == cur) for k, u, l in items])
 
 def num(v):
     try:
@@ -1535,6 +1550,31 @@ def fullset_html(g, p, slug):
 
 SENS_GAMES = [("valorant", "발로란트", 0.07), ("cs2", "CS2", 0.022), ("ow2", "오버워치 2", 0.0066),
               ("apex", "에이펙스 레전드", 0.022)]
+
+def build_tools_index():
+    """도구 목록(/tools/). 상단 '도구' 탭의 도착점."""
+    g = site_g("tools", "도구 · 계산은 브라우저에서만 처리")
+    sens = BASE_URL + "/tools/sens.html"
+    title = "도구 — 감도 변환기·eDPI 계산 | 프로셋업"
+    desc = "게임을 바꿔도 같은 감도를 유지하는 감도 변환기. cm/360 환산과 비슷한 eDPI의 VCT 프로 선수 비교를 제공합니다."
+    reads = [("dpi-edpi-explained", "DPI와 eDPI, 무엇이 다른가", "감도를 비교할 때 왜 eDPI와 cm/360을 보는지 풀어 씁니다."),
+             ("lol-mouse-sensitivity", "롤 마우스 감도 정하는 법", "LCK 선수 DPI 분포를 기준으로 시작값을 잡는 방법입니다."),
+             ("valorant-sensitivity-guide", "발로란트 감도 정하는 법", "VCT 선수 eDPI와 360° 이동 거리 기준으로 정리했습니다.")]
+    lis = "".join(f'<li><a href="{BASE_URL}/guides/{k}.html"><b>{t}</b><span>{d}</span></a></li>' for k, t, d in reads)
+    body = f"""<div class="crumb"><a href="{BASE_URL}/">홈</a> › 도구</div>
+<h1>프로셋업 도구</h1>
+<p class="sub">장비를 고른 뒤 감도를 맞출 때 쓰는 계산기입니다. 입력한 값은 서버로 보내지 않고 브라우저 안에서만 계산합니다.</p>
+<section><h2>도구</h2><ul class="guidelist">
+<li><a href="{sens}"><b>감도 변환기 · eDPI 계산기</b><span>발로란트·CS2·오버워치 2·에이펙스 레전드 사이에서 같은 cm/360이 되도록 감도를 바꾸고, eDPI가 비슷한 VCT 프로 5명과 그들의 마우스를 보여줍니다.</span></a></li>
+</ul></section>
+<section><h2>계산 전에 읽어 두면 좋은 글</h2><ul class="guidelist">{lis}</ul></section>
+{rel_links([(BASE_URL + "/gear/", "프로 사용 장비", False), (BASE_URL + "/stats.html", "DPI·eDPI 통계", False), (BASE_URL + "/guides/", "가이드 전체", False)])}"""
+    out = ROOT / "tools" / "index.html"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(page(g, title, desc, body, BASE_URL + "/tools/",
+                        {"@context": "https://schema.org", "@type": "CollectionPage", "name": "프로셋업 도구", "description": desc},
+                        crumbs=[("홈", BASE_URL + "/"), ("도구", BASE_URL + "/tools/")]), encoding="utf-8")
+    return [BASE_URL + "/tools/"]
 
 def build_sens_tool():
     g = site_g("tools", "감도 계산은 브라우저에서만 처리 · 프로 데이터: VCT 선수 eDPI")
@@ -2172,7 +2212,7 @@ def build():
     for key in GAMES_CFG["order"]:
         g = dict(GAMES_CFG["games"][key], key=key)
         urls += build_game(g)
-    urls += build_gear_pages() + build_sens_tool() + build_extra_guides()
+    urls += build_gear_pages() + build_tools_index() + build_sens_tool() + build_extra_guides()
     import buildx as X, sitestats
     S, T = sitestats.get()
     gu, gmeta = X.render_guides(S, T)
