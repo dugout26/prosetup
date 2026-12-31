@@ -17,6 +17,7 @@ ROOT = B.ROOT
 BASE = B.BASE_URL
 ISSUES = "https://github.com/dugout26/prosetup/issues/new"
 MIN_INDEX = 1000   # main 본문 글자 수(공백 제외) 미만이면 noindex
+ADSENSE_SCRIPT = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6728704748176389" crossorigin="anonymous"></script>\n'   # 색인 안 되는 얇은·안내 페이지에는 광고 스크립트를 넣지 않는다
 
 _ICONS = {
     "user": '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
@@ -631,12 +632,13 @@ def policy_pages():
     body = f"""<div class="crumb"><a href="{BASE}/">홈</a> › 개인정보처리방침</div>
 <h1>개인정보처리방침</h1>
 <p class="sub">프로셋업(이하 사이트)은 회원가입·로그인·댓글이 없는 정보 사이트입니다. 방문자에게 이름, 연락처, 계정 정보를 받지 않으며,
-아래에 적은 광고·제휴·집계 도구를 통해서만 방문 정보가 처리됩니다. 시행일 2026-12-09.</p>
+아래에 적은 광고·제휴·집계 도구를 통해서만 방문 정보가 처리됩니다. 이 방침은 루트 소개 페이지(dugout26.github.io)와 프로셋업(dugout26.github.io/prosetup/)에 함께 적용됩니다. 시행일 2027-01-01.</p>
 <section><h2>사이트가 직접 수집하는 정보</h2>
 <p>페이지를 열 때 경로, 유입 사이트의 호스트, 방문 횟수만 익명으로 집계합니다. 이 집계는 쿠키를 쓰지 않고 IP 주소와 기기 식별값을 저장하지 않습니다.
 어느 글이 읽히는지 알아 내용을 고치는 데만 씁니다. 제보 양식(구글 폼)을 통해 보낸 내용은 구글 폼 서비스에 저장되며, 정정·반영 확인 외의 목적으로 쓰지 않습니다.</p></section>
 <section><h2>구글 애드센스와 쿠키</h2>
 <p>사이트는 Google AdSense로 광고를 게재합니다. Google을 포함한 제3자 광고 공급업체는 쿠키를 사용해 이 사이트나 다른 사이트에 대한 이전 방문 기록을 바탕으로 광고를 게재할 수 있습니다.
+Google은 맞춤 광고에 DoubleClick 쿠키를 포함한 광고 쿠키를 사용합니다.
 Google의 광고 쿠키 사용으로 Google과 파트너는 방문자의 인터넷 사용 기록에 따라 광고를 게재할 수 있습니다.
 방문자는 <a href="https://adssettings.google.com" rel="noopener">Google 광고 설정</a>에서 맞춤 광고를 끄거나,
 <a href="https://www.aboutads.info" rel="noopener">www.aboutads.info</a>에서 제3자 공급업체의 맞춤 광고용 쿠키 사용을 거부할 수 있습니다.
@@ -710,7 +712,7 @@ def policy(urls):
             thin.append(u)
         elif n < MIN_INDEX:
             f.write_text(t.replace('<meta name="robots" content="max-image-preview:large">',
-                                   '<meta name="robots" content="noindex,follow">'), encoding="utf-8")
+                                   '<meta name="robots" content="noindex,follow">').replace(ADSENSE_SCRIPT, ''), encoding="utf-8")
             thin.append(u)
         else:
             keep.append(u)
